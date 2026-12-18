@@ -1,55 +1,53 @@
-# Welcome to My Portfolio 👨‍💻
-![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
+# Daniels Soares — Portfolio
 
-## 🌐 Live Demo
-[daniels-soares67-portfolio.vercel.app](https://daniels-soares67-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-en_ligne-8c52ff)](https://daniels-soares67-portfolio.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-NEVARLeVrai-181717?logo=github)](https://github.com/NEVARLeVrai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniels_Soares-0A66C2?logo=linkedin)](https://www.linkedin.com/in/daniels-soares67/)
 
-## 📝 Description
-This repository contains the source code and files for my personal portfolio website. Built with modern web technologies, the site showcases my skills, projects, and professional journey as a web developer and digital creator.
+Personal portfolio website presenting my background, skills, professional experience and projects.
 
-## 🚀 Features
-- **Responsive Design**: Fully responsive layout that works seamlessly across all devices
-- **Dark/Light Mode**: Toggle between dark and light themes for optimal viewing experience
-- **Interactive UI**: Smooth animations and transitions for an engaging user experience
-- **Project Showcase**: Detailed presentation of my work with live demos and source code links
-- **Contact Form**: Easy-to-use contact form for direct communication
+## Profile
 
-## 🛠️ Tech Stack
-- **Frontend**: HTML5, CSS3, JavaScript
-- **UI Components**: Unicons, Swiper.js
-- **Deployment**: Vercel
-- **Version Control**: Git, GitHub
+Third-year BUT MMI student at IUT de Haguenau, specialising in Web Development and Interactive Digital Devices. My work spans web development, back-end, software and application development, Android and infrastructure.
 
-## 📋 Sections
-1. **Home**: Personal introduction and quick overview of my skills
-2. **About**: Professional background, education, and experience
-3. **Skills**: Technical competencies in:
-   - Programming Languages (HTML/CSS, JavaScript, PHP, C#, Python)
-   - Development Tools (VS Code, Git, GitHub)
-   - Design Software (Adobe Photoshop, Illustrator, Figma)
-4. **Education**: Academic journey and certifications
-5. **Experience**: Professional work experience and internships
-6. **Projects**: Portfolio of completed projects with:
-   - Live demos
-   - Source code links
-   - Project descriptions
-7. **Contact**: Multiple ways to get in touch
+I am the lead developer and maintainer of **N-Zik**, an open-source Android music application. I also use structured AI-assisted development workflows (BMAD, project rules, skills and agentic tooling), with human review and testing of generated changes.
 
-## 🔧 Installation
-1. Clone the repository:
+## Portfolio features
+
+- Responsive single-page portfolio
+- French, English, German and Spanish translations
+- Dark/light theme
+- Project showcase and links to source repositories
+- Contact section
+- Deployed on Vercel
+
+## Technologies used in this website
+
+- HTML5, CSS3 and JavaScript
+- Swiper.js and Unicons
+- Git and GitHub
+- Vercel
+
+## Selected projects
+
+| Project | Description | Repository |
+| --- | --- | --- |
+| **N-Zik** | Open-source Android application for YouTube Music; lead development and maintenance. | [N-Zik-Group/N-Zik](https://github.com/N-Zik-Group/N-Zik) |
+| **N-Zik Workspace** | Shared multi-repository development environment, agent rules, skills and BMAD workflows. | [N-Zik-Workspace](https://github.com/N-Zik-Group/N-Zik-Workspace) |
+| **OmniMusique (SAE 301)** | Music sharing platform built with PHP, Twig and MySQL, including MVC structure and role management. | [SAE-301](https://github.com/BUT-DW-Projects-SOARES/SAE-301) |
+| **Slither Arena** | Modular JavaScript Snake-style game using HTML5 Canvas, AI behaviours and responsive controls. | [Game4-Slither-Arena](https://github.com/BUT-DW-Projects-SOARES/Game4-Slither-Arena) |
+
+## Run locally
+
+No build step is required. Clone the repository and open `index.html` in a browser.
+
 ```bash
 git clone https://github.com/NEVARLeVrai/Portfolio.git
+cd Portfolio
 ```
-2. Open `index.html` in your browser
 
-## 📄 License
-This project is open source and available under the [MIT License](LICENSE).
+## Contact
 
-## 🤝 Connect with Me
-- GitHub: [@NEVARLeVrai](https://github.com/NEVARLeVrai)
-- LinkedIn: [Daniels Soares](https://www.linkedin.com/in/daniels-soares67/)
-- Email: daniels-soares67@hotmail.com
-
----
-Made with ❤️ by Daniels Soares
-
+- Portfolio: https://daniels-soares67-portfolio.vercel.app/
+- GitHub: https://github.com/NEVARLeVrai
+- LinkedIn: https://www.linkedin.com/in/daniels-soares67/
