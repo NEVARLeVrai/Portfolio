@@ -292,7 +292,7 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
 }
 
 
-.main {--section-gap:clamp(56px,6vw,80px);--heading-gap:clamp(1.25rem,3vw,2rem);padding-bottom:var(--section-gap)}
+.main {--section-gap:clamp(88px,10vw,128px);--heading-gap:clamp(28px,4vw,48px);padding-bottom:var(--section-gap)}
 .home.section {min-height:100vh;min-height:100dvh}
 .main > section:not(.home) {margin-block:var(--section-gap) 0;padding-block:0}
 .main .section__subtitle {margin:.35rem auto var(--heading-gap);max-width:calc(100% - 2rem);line-height:1.55}
