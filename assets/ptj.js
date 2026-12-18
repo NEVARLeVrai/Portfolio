@@ -45,26 +45,6 @@ function linkAction() {
 }
 navLink.forEach((n) => n.addEventListener("click", linkAction));
 
-/*======================= ACCORD DES COMPÉTENCES ======================*/
-
-const skillsContent = document.getElementsByClassName("skills__content"),
-  skillsHeader = document.querySelectorAll(".skills__header");
-
-function toggleSkills() {
-  let itemClass = this.parentNode.className;
-
-  for (i = 0; i < skillsContent.length; i++) {
-    skillsContent[i].className = "skills__content skills__close";
-  }
-  if (itemClass === "skills__content skills__close") {
-    this.parentNode.className = "skills__content skills__open";
-  }
-}
-
-skillsHeader.forEach((el) => {
-  el.addEventListener("click", toggleSkills);
-});
-
 /*======================= Modal des services ===================*/
 const modalViews = document.querySelectorAll(".services__modal"),
   modalBtns = document.querySelectorAll(".services__button"),
@@ -89,18 +69,19 @@ modalCloses.forEach((modalClose) => {
 });
 
 /*======================= Swiper du portfolio ===================*/
-var swiper = new Swiper(".portfolio__container", {
-  cssMode: true,
-  loop: true,
-
-  navigation: {
-    nextEl: ".swiper-button-next",
-    prevEl: ".swiper-button-prev",
-  },
-  pagination: {
-    el: ".swiper-pagination",
-    clickable: true,
-  },
+document.querySelectorAll(".portfolio__container").forEach((container) => {
+  new Swiper(container, {
+    loop: true,
+    autoHeight: true,
+    navigation: {
+      nextEl: container.querySelector(".swiper-button-next"),
+      prevEl: container.querySelector(".swiper-button-prev"),
+    },
+    pagination: {
+      el: container.querySelector(".swiper-pagination"),
+      clickable: true,
+    },
+  });
 });
 
 /*==================== LIEN ACTIF DES SECTIONS DÉFILEMENT ====================*/
@@ -112,17 +93,8 @@ function scrollActive() {
   sections.forEach((current) => {
     const sectionHeight = current.offsetHeight;
     const sectionTop = current.offsetTop - 50;
-    sectionId = current.getAttribute("id");
-
-    if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-      document
-        .querySelector(".nav__menu a[href*=" + sectionId + "]")
-        .classList.add("active-link");
-    } else {
-      document
-        .querySelector(".nav__menu a[href*=" + sectionId + "]")
-        .classList.remove("active-link");
-    }
+    const link = document.querySelector('.nav__menu a[href="#' + current.id + '"]');
+    link?.classList.toggle("active-link", scrollY > sectionTop && scrollY <= sectionTop + sectionHeight);
   });
 }
 window.addEventListener("scroll", scrollActive);

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320">
+ <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#18152f"/><stop offset="1" stop-color="#392d57"/></linearGradient></defs>
+ <rect width="800" height="320" fill="url(#g)"/>
+ <g fill="none" stroke="#ff966b"><circle cx="634" cy="158" r="110" opacity=".21"/><circle cx="634" cy="158" r="134" opacity=".21"/><circle cx="634" cy="158" r="158" opacity=".21"/><circle cx="634" cy="158" r="182" opacity=".21"/><circle cx="634" cy="158" r="206" opacity=".21"/><circle cx="634" cy="158" r="230" opacity=".21"/><circle cx="634" cy="158" r="254" opacity=".21"/><circle cx="634" cy="158" r="278" opacity=".21"/><circle cx="634" cy="158" r="302" opacity=".21"/><circle cx="634" cy="158" r="326" opacity=".21"/><circle cx="634" cy="158" r="350" opacity=".21"/><circle cx="634" cy="158" r="374" opacity=".21"/><circle cx="634" cy="158" r="398" opacity=".21"/>
+ <circle cx="634" cy="158" r="100" fill="#211935" stroke-width="2"/>
+ <path transform="translate(564 88) scale(1.4)" d="M8 74H92M15 64A35 35 0 0 1 85 64ZM50 29V19M44 19H56" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+ <g font-family="Segoe UI,Arial,sans-serif"><text x="48" y="85" fill="#ff966b" font-size="21" letter-spacing="4">DS / 08</text>
+ <text x="46" y="174" fill="white" font-size="55" font-weight="700">Restaurant</text>
+ <text x="49" y="230" fill="#ff966b" font-size="24">C# · BTS SIO SLAM</text></g></svg>

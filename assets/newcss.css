@@ -2019,3 +2019,45 @@ body.dark-theme .language-select option {
   background-color: var(--first-color-lighter);
   border-radius: 0.5rem;
 }
+/* Same bounds and centre line for both timelines */
+.qualification__container, .skill-grid {
+  width: min(768px, calc(100% - 2.5rem));
+  margin-inline: auto;
+  grid-template-columns: minmax(0, 1fr);
+}
+.qualification__sections, .qualification__content {
+  width: 100%;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.qualification__content.services__content { padding: clamp(1rem, 4vw, 2.5rem); }
+.qualification__data {
+  grid-template-columns: minmax(0, 1fr) max-content minmax(0, 1fr);
+  column-gap: clamp(.5rem, 2vw, 1.5rem);
+  overflow-wrap: anywhere;
+}
+.skill-grid { gap: 1rem; }
+.skill-grid article { background: var(--container-color); border-radius: 1rem; padding: 1.25rem; }
+.skill-grid h3 { font-size: var(--h3-font-size); margin-bottom: .5rem; }
+.skill-grid p { line-height: 1.65; }
+@media (min-width: 640px) { .skill-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+.about__data > a { gap: .6rem; width: 100%; justify-content: center; }
+.about__container { align-items: center; }
+.project-cover { width: 100%; height: auto; border-radius: 1rem; display: block; }
+.project-links { display: flex; flex-wrap: wrap; gap: .5rem; }
+.project-links a { flex: 1 1 auto; width: auto; justify-content: center; }
+.portfolio__content { min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.portfolio__img { max-width: 100%; object-fit: contain; }
+@media (max-width: 600px) {
+  .portfolio__container { margin-inline: auto; width: calc(100% - 2.5rem); }
+  .portfolio__content { padding-inline: .75rem; }
+  .portfolio__img { height: 48vw; }
+  .portfolio__container .swiper-button-next { right: -1.15rem; }
+  .portfolio__container .swiper-button-prev { left: -1.15rem; }
+}
+
+.portfolio.section { overflow: clip; padding-bottom: 4rem; }
+.portfolio__container .swiper-slide { visibility: hidden; }
+.portfolio__container .swiper-slide-active { visibility: visible; }
+.portfolio__container .swiper-wrapper { overflow: visible; }
+.portfolio__container { clip-path: inset(-1rem -1.5rem -3rem); }
