@@ -51,3 +51,10 @@ cd Portfolio
 - Portfolio: https://daniels-soares67-portfolio.vercel.app/
 - GitHub: https://github.com/NEVARLeVrai
 - LinkedIn: https://www.linkedin.com/in/daniels-soares67/
+
+## Credits
+
+- Interface icons from [Keyline Icons](https://github.com/keyline-icons/keyline-icons) ([MIT](assets/keyline/LICENSE)).
+- GitHub and LinkedIn marks from [Bootstrap Icons](https://icons.getbootstrap.com/) ([MIT](assets/brands/LICENSE)).
+- Carousel powered by [Swiper](https://github.com/nolimits4web/swiper) (MIT).
+- Navigation and footer design based on my [N-Zik website](https://github.com/N-Zik-Group/N-Zik-Website). N-Zik screenshots and branding come from the [N-Zik project](https://github.com/N-Zik-Group).

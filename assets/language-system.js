@@ -4,6 +4,7 @@ class LanguageSystem {
         this.currentLanguage = 'fr';
         this.translations = {
             fr: {
+                'credits': 'Crédits et licences',
                 'explore': "Parcours",
                 'areas': "Réalisations",
                 'theme': "Changer de thème",
@@ -47,9 +48,6 @@ class LanguageSystem {
                 'practice-9': "Langues",
                 'practice-9-detail': "Français courant · Anglais B2",
                 'mobility': 'Permis B · Véhicule personnel',
-                'ai-title': 'Développement assisté par IA',
-                'ai-practice': 'BMAD · Règles de projet · Agents',
-                'web-title': 'Web et back-end',
                 'project-code': "Code source",
                 'demo': "Démo",
                 'project-nzik-desc': "Développeur principal et mainteneur de ce lecteur Android open source pour YouTube Music. Je travaille sur la lecture audio et l’interface en Kotlin et Jetpack Compose.",
@@ -77,9 +75,6 @@ class LanguageSystem {
                 'alt-logo': 'Logo',
                 'alt-matrix-rain': 'Pluie de code Matrix',
                 'alt-about': 'À propos de moi',
-                'alt-dev': 'Développement',
-                'alt-design': 'Design',
-                'alt-uiux': 'UX/UI',
                 'alt-pix-cert': 'Certification PIX',
                 'alt-cisco-cert': 'Certification Cisco',
                 'alt-anssi-cert': 'Certification ANSSI',
@@ -101,12 +96,6 @@ class LanguageSystem {
                 // Réalisations
                 'realisations-title': 'Ce que je peux réaliser',
                 'realisations-subtitle': "Mes domaines de création",
-                'dev-title': 'Développement<br>Digital',
-                'dev-desc': 'Création de sites web, applications et modding de jeu vidéo',
-                'design-title': 'Design<br>Créatif',
-                'design-desc': 'Design graphique, affiches & visuels pour événements, branding / logo',
-                'uiux-title': 'UX/UI Design',
-                'uiux-desc': 'Conception d\'interfaces utilisateur intuitives, expérience utilisateur optimisée, prototypage et wireframing, design responsive et adaptatif',
                 
                 // Compétences
                 'skills-title': 'Mes compétences',
@@ -198,7 +187,6 @@ class LanguageSystem {
                 
                 // Certifications
                 'certifications-title': 'Certifications',
-                'certifications-subtitle': 'Mes Certifications',
                 'cert-view': "Voir le certificat",
                 'cert-pix-title': 'Certification PIX',
                 'cert-cisco-title': "Cisco Networking Academy · Cybersecurity Essentials",
@@ -212,7 +200,6 @@ class LanguageSystem {
                 
                 // Projets
                 'projects-title': 'Projets',
-                'projects-subtitle': "Sélection de travaux personnels, universitaires et professionnels",
                 'project-view': "Voir le projet",
                 'project-personal': 'Projet Personnel',
                 'project-school': 'Projet académique · BUT MMI',
@@ -253,13 +240,12 @@ class LanguageSystem {
                 'contact-fill-all': 'Veuillez remplir tous les champs.',
                 
                 // Footer
-                'footer-title': 'Daniels.exe',
-                'footer-subtitle': "Développeur logiciel<br>Web · Android · Windows · Linux<br>Web · Android · Windows · Linux",
                 'footer-home': 'Accueil',
                 'footer-contact': 'Me Contacter',
                 'footer-secret': 'SECRET'
             },
             en: {
+                'credits': 'Credits and licenses',
                 'explore': "Background",
                 'areas': "What I build",
                 'theme': "Switch theme",
@@ -303,9 +289,6 @@ class LanguageSystem {
                 'practice-9': "Languages",
                 'practice-9-detail': "Fluent French · English B2",
                 'mobility': 'Driving licence B · Own car',
-                'ai-title': 'AI-assisted development',
-                'ai-practice': 'BMAD · Project rules · Agents',
-                'web-title': 'Web and back-end',
                 'project-code': "Source code",
                 'demo': "Demo",
                 'project-nzik-desc': "Lead developer and maintainer of this open-source Android player for YouTube Music. I work on playback and UI with Kotlin and Jetpack Compose.",
@@ -333,9 +316,6 @@ class LanguageSystem {
                 'alt-logo': 'Logo',
                 'alt-matrix-rain': 'Matrix code rain',
                 'alt-about': 'About me',
-                'alt-dev': 'Development',
-                'alt-design': 'Design',
-                'alt-uiux': 'UX/UI',
                 'alt-pix-cert': 'PIX Certification',
                 'alt-cisco-cert': 'Cisco Certification',
                 'alt-anssi-cert': 'ANSSI Certification',
@@ -357,12 +337,6 @@ class LanguageSystem {
                 // Réalisations
                 'realisations-title': 'What I can create',
                 'realisations-subtitle': "What I work on",
-                'dev-title': 'Digital<br>Development',
-                'dev-desc': 'Website creation, applications and video game modding',
-                'design-title': 'Creative<br>Design',
-                'design-desc': 'Graphic design, posters & visuals for events, branding / logo',
-                'uiux-title': 'UX/UI Design',
-                'uiux-desc': 'Intuitive user interface design, optimized user experience, prototyping and wireframing, responsive and adaptive design',
                 
                 // Compétences
                 'skills-title': 'My Skills',
@@ -454,7 +428,6 @@ class LanguageSystem {
                 
                 // Certifications
                 'certifications-title': 'Certifications',
-                'certifications-subtitle': 'My Certifications',
                 'cert-view': "View certificate",
                 'cert-pix-title': 'PIX Certification',
                 'cert-cisco-title': "Cisco Networking Academy · Cybersecurity Essentials",
@@ -468,7 +441,6 @@ class LanguageSystem {
                 
                 // Projets
                 'projects-title': 'Projects',
-                'projects-subtitle': "Selected personal, academic and professional work",
                 'project-view': "View project",
                 'project-personal': 'Personal Project',
                 'project-school': 'Academic project · BUT MMI',
@@ -509,13 +481,12 @@ class LanguageSystem {
                 'contact-fill-all': 'Please fill in all fields.',
                 
                 // Footer
-                'footer-title': 'Daniels.exe',
-                'footer-subtitle': "Software developer<br>Web · Android · Windows · Linux<br>Web · Android · Windows · Linux",
                 'footer-home': 'Home',
                 'footer-contact': 'Contact Me',
                 'footer-secret': 'SECRET'
             },
             de: {
+                'credits': 'Quellen und Lizenzen',
                 'explore': "Profil",
                 'areas': "Angebot",
                 'theme': "Design wechseln",
@@ -559,9 +530,6 @@ class LanguageSystem {
                 'practice-9': "Sprachen",
                 'practice-9-detail': "Französisch fließend · Englisch B2",
                 'mobility': 'Führerschein B · Eigenes Auto',
-                'ai-title': 'KI-gestützte Entwicklung',
-                'ai-practice': 'BMAD · Projektregeln · Agenten',
-                'web-title': 'Web und Backend',
                 'project-code': "Quellcode",
                 'demo': "Demo",
                 'project-nzik-desc': "Hauptentwickler und Maintainer dieses Open-Source-Players für YouTube Music. Audiowiedergabe und Oberfläche mit Kotlin und Jetpack Compose.",
@@ -589,9 +557,6 @@ class LanguageSystem {
                 'alt-logo': 'Logo',
                 'alt-matrix-rain': 'Matrix-Code-Regen',
                 'alt-about': 'Über mich',
-                'alt-dev': 'Entwicklung',
-                'alt-design': 'Design',
-                'alt-uiux': 'UX/UI',
                 'alt-pix-cert': 'PIX-Zertifizierung',
                 'alt-cisco-cert': 'Cisco-Zertifizierung',
                 'alt-anssi-cert': 'ANSSI-Zertifizierung',
@@ -613,12 +578,6 @@ class LanguageSystem {
                 // Réalisations
                 'realisations-title': 'Was ich erstellen kann',
                 'realisations-subtitle': "Meine Arbeitsbereiche",
-                'dev-title': 'Digitale<br>Entwicklung',
-                'dev-desc': 'Website-Erstellung, Anwendungen und Videospiel-Modding',
-                'design-title': 'Kreatives<br>Design',
-                'design-desc': 'Grafikdesign, Poster & Visuals für Events, Branding / Logo',
-                'uiux-title': 'UX/UI Design',
-                'uiux-desc': 'Intuitive Benutzeroberfläche, optimierte Benutzererfahrung, Prototyping und Wireframing, responsives und adaptives Design',
                 
                 // Compétences
                 'skills-title': 'Meine Fähigkeiten',
@@ -710,7 +669,6 @@ class LanguageSystem {
                 
                 // Certifications
                 'certifications-title': 'Zertifizierungen',
-                'certifications-subtitle': 'Meine Zertifizierungen',
                 'cert-view': "Zertifikat ansehen",
                 'cert-pix-title': 'PIX-Zertifizierung',
                 'cert-cisco-title': "Cisco Networking Academy · Cybersecurity Essentials",
@@ -724,7 +682,6 @@ class LanguageSystem {
                 
                 // Projets
                 'projects-title': 'Projekte',
-                'projects-subtitle': "Private, akademische und berufliche Projekte",
                 'project-view': "Projekt ansehen",
                 'project-personal': 'Persönliches Projekt',
                 'project-school': 'Akademisches Projekt · BUT MMI',
@@ -765,13 +722,12 @@ class LanguageSystem {
                 'contact-fill-all': 'Bitte füllen Sie alle Felder aus.',
                 
                 // Footer
-                'footer-title': 'Daniels.exe',
-                'footer-subtitle': "Softwareentwickler<br>Web · Android · Windows · Linux<br>Web · Android · Windows · Linux",
                 'footer-home': 'Startseite',
                 'footer-contact': 'Kontakt',
                 'footer-secret': 'GEHEIM'
             },
             es: {
+                'credits': 'Créditos y licencias',
                 'explore': "Perfil",
                 'areas': "Servicios",
                 'theme': "Cambiar tema",
@@ -815,9 +771,6 @@ class LanguageSystem {
                 'practice-9': "Idiomas",
                 'practice-9-detail': "Francés fluido · Inglés B2",
                 'mobility': 'Permiso B · Vehículo propio',
-                'ai-title': 'Desarrollo asistido por IA',
-                'ai-practice': 'BMAD · Reglas de proyecto · Agentes',
-                'web-title': 'Web y back-end',
                 'project-code': "Código fuente",
                 'demo': "Demo",
                 'project-nzik-desc': "Desarrollador principal y responsable del mantenimiento de este reproductor Android de código abierto para YouTube Music. Audio e interfaz con Kotlin y Jetpack Compose.",
@@ -845,9 +798,6 @@ class LanguageSystem {
                 'alt-logo': 'Logo',
                 'alt-matrix-rain': 'Lluvia de código Matrix',
                 'alt-about': 'Sobre mí',
-                'alt-dev': 'Desarrollo',
-                'alt-design': 'Diseño',
-                'alt-uiux': 'UX/UI',
                 'alt-pix-cert': 'Certificación PIX',
                 'alt-cisco-cert': 'Certificación Cisco',
                 'alt-anssi-cert': 'Certificación ANSSI',
@@ -869,12 +819,6 @@ class LanguageSystem {
                 // Réalisations
                 'realisations-title': 'Lo que puedo crear',
                 'realisations-subtitle': "Mis áreas de trabajo",
-                'dev-title': 'Desarrollo<br>Digital',
-                'dev-desc': 'Creación de sitios web, aplicaciones y modding de videojuegos',
-                'design-title': 'Diseño<br>Creativo',
-                'design-desc': 'Diseño gráfico, carteles y visuales para eventos, branding / logo',
-                'uiux-title': 'Diseño UX/UI',
-                'uiux-desc': 'Diseño de interfaz de usuario intuitiva, experiencia de usuario optimizada, prototipado y wireframing, diseño responsivo y adaptativo',
                 
                 // Compétences
                 'skills-title': 'Mis Habilidades',
@@ -966,7 +910,6 @@ class LanguageSystem {
                 
                 // Certifications
                 'certifications-title': 'Certificaciones',
-                'certifications-subtitle': 'Mis Certificaciones',
                 'cert-view': "Ver certificado",
                 'cert-pix-title': 'Certificación PIX',
                 'cert-cisco-title': "Cisco Networking Academy · Cybersecurity Essentials",
@@ -980,7 +923,6 @@ class LanguageSystem {
                 
                 // Proyectos
                 'projects-title': 'Proyectos',
-                'projects-subtitle': "Selección de proyectos personales, académicos y profesionales",
                 'project-view': "Ver proyecto",
                 'project-personal': 'Proyecto Personal',
                 'project-school': 'Proyecto académico · BUT MMI',
@@ -1021,8 +963,6 @@ class LanguageSystem {
                 'contact-fill-all': 'Por favor completa todos los campos.',
                 
                 // Footer
-                'footer-title': 'Daniels.exe',
-                'footer-subtitle': "Desarrollador de software<br>Web · Android · Windows · Linux<br>Web · Android · Windows · Linux",
                 'footer-home': 'Inicio',
                 'footer-contact': 'Contáctame',
                 'footer-secret': 'SECRETO'
@@ -1059,7 +999,7 @@ class LanguageSystem {
     }
     
     setupEventListeners() {
-        document.querySelectorAll('#languages [data-lang]').forEach(button => {
+        document.querySelectorAll('.section-dropdown [data-lang]').forEach(button => {
             button.addEventListener('click', () => this.changeLanguage(button.dataset.lang));
         });
     }
@@ -1103,6 +1043,7 @@ class LanguageSystem {
         document.documentElement.lang = this.currentLanguage;
         const lang = document.querySelector('#languages [data-lang="' + this.currentLanguage + '"]');
         document.getElementById('current-lang').textContent = lang.textContent;
+        document.getElementById('footer-language').textContent = lang.textContent;
         document.querySelectorAll('[data-label]').forEach(el => {
             el.setAttribute('aria-label', this.translateText(el.dataset.label));
         });
@@ -1133,4 +1074,4 @@ document.addEventListener('DOMContentLoaded', () => {
     if (savedLanguage && window.languageSystem.translations[savedLanguage]) {
         window.languageSystem.changeLanguage(savedLanguage);
     }
-}); 
+});

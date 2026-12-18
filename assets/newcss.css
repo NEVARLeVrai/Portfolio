@@ -167,7 +167,7 @@ html {
   scroll-behavior: smooth;
 }
 body {
-  margin: 0 0 var(--header-height) 0;
+  margin: 0;
   font-family: var(--body-font);
   font-size: var(--normal-font-size);
   background-color: var(--body-color);
@@ -582,6 +582,7 @@ img {
   display: none;
 }
 .home__scroll-button {
+  gap: .75rem;
   color: var(--first-color);
   transition: 0.3s;
 }
@@ -595,7 +596,6 @@ img {
   font-size: var(--small-font-size);
   color: var(--title-color);
   font-weight: var(--font-medium);
-  margin-right: var(--mb-0-25);
 }
 .home__scroll-arrow {
   font-size: 1.25rem;
@@ -2071,7 +2071,7 @@ body.dark-theme { --accent-ink: #c9a5ff; }
 .milestone .marker {
   width:var(--diameter);
   height:var(--diameter);
-  border-radius:50%;
+  border-radius:.5rem;
   display:grid;
   place-items:center;
   color:var(--accent-ink);

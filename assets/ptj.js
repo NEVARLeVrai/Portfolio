@@ -97,7 +97,6 @@ document.querySelectorAll('.gallery').forEach(gallery => {
   const output = gallery.querySelector('output');
   const index = gallery.querySelector('.gallery-index');
   const short = ['Pix', 'Cisco', 'ANSSI', 'PSC1'];
-  const numbers = n => String(n).padStart(2, '0');
   const jumps = originals.map((slide, i) => {
     const button = document.createElement('button');
     button.type = 'button';
@@ -109,7 +108,7 @@ document.querySelectorAll('.gallery').forEach(gallery => {
   let near = false;
   function refresh(swiper) {
     const current = swiper.realIndex;
-    output.textContent = numbers(current + 1) + ' / ' + numbers(count);
+    output.textContent = (current + 1) + '/' + count;
     jumps.forEach((button, i) => {
       const title = originals[i].querySelector('h3').textContent;
       button.title = title;
