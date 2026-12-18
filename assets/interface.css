@@ -38,7 +38,7 @@ button {border:none;background:none;cursor:pointer;color:inherit}
 #languages {left:auto;right:-16px;transform:translateY(0);min-width:144px}
 #languages[inert] {transform:translateY(-8px)}
 .home__icon {width:1.6rem;height:1.6rem}
-.home__social-icon,.home .home__subtitle,.home .home__description,.home .home__title,.home .home__scroll-button {color:#f8f6ff}
+.home__social-icon,.home .home__subtitle,.home .home__description,.home .home__title,.home .home__scroll-button {color:white}
 .about__data > a {gap:.6rem;justify-content:center}
 .about__container {align-items:center}
 #scroll-up {color:white}
@@ -78,7 +78,7 @@ button {border:none;background:none;cursor:pointer;color:inherit}
 .capability > .mini {right:1.25rem;left:auto}
 .capability strong,.capability span[data-translate] {grid-column:1/-1}
 .capability strong {font-size:1.28rem}
-.capability span[data-translate] {margin-top:.4rem;font-size:.85rem;line-height:1.45;color:#e3dafb}
+.capability span[data-translate] {margin-top:.4rem;font-size:.85rem;line-height:1.45;color:white}
 .capabilities dialog {
  margin:auto;border:1px solid var(--edge);border-radius:1.4rem;
  width:min(500px,92%);background:var(--container-color);color:var(--text-color);text-align:left;
@@ -112,7 +112,6 @@ dialog[open].leaving::backdrop {animation:veil .17s reverse both}
 
 .gallery-head,.gallery-nav,.gallery-index,.project-links {display:flex;align-items:center}
 .gallery-head {flex-direction:column;justify-content:center}
-.gallery .section__title {margin:0;color:var(--ink);font-size:clamp(1.38rem,4vw,2.4rem)}
 .gallery-nav {justify-content:center;gap:1rem;margin-top:1.25rem}
 .gallery output {font-variant-numeric:tabular-nums;font-size:.95rem;min-width:3.3rem;text-align:center}
 .gallery-index {gap:.4rem;margin-bottom:1.25rem}
@@ -153,11 +152,10 @@ dialog[open].leaving::backdrop {animation:veil .17s reverse both}
  .gallery .portfolio__content {gap:1rem}
 }
 /* Contact */
-.reach .section__title {grid-column:1/-1;text-align:center;margin-bottom:0;color:var(--ink)}
 .address {display:flex;align-items:center;gap:.65rem;font-size:.94rem}
 .address a {min-width:0;overflow-wrap:anywhere;color:var(--ink)}
 .address a:hover {text-decoration:underline}
-.reach small {position:absolute;top:100%;left:0;right:0;text-align:center;margin-top:.35rem;color:var(--ink)}
+.reach small {position:absolute;top:100%;left:0;right:0;text-align:left;margin-top:.35rem;color:var(--ink)}
 .compose {display:grid;gap:1.1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
 .compose label {font-size:.9rem;font-weight:600;color:var(--ink)}
 .compose label:nth-child(n+3),.compose button {grid-column:1/-1}
@@ -278,11 +276,6 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
 .about__container > * {min-width:0}
 @media(max-width:680px){.about__container {grid-template-columns:1fr}}
 
-/* Active headings use the button accent in both themes. */
-:is(.skills-list,.history-list) details[open] :is(summary > span[data-translate],.headline strong,.practice dt,.detail strong) {
- color:var(--first-color);
- font-weight:700;
-}
 
 @media (hover:hover) {
  :is(.button,.icon-action,.compose button,.footer-social-links a,.home__social-icon,#scroll-up):hover,
@@ -296,11 +289,23 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
 .home.section {min-height:100vh;min-height:100dvh}
 .main > section:not(.home) {margin-block:var(--section-gap) 0;padding-block:0}
 .main .section__subtitle {margin:.35rem auto var(--heading-gap);max-width:calc(100% - 2rem);line-height:1.55}
-.main .section__title {text-align:center;overflow-wrap:anywhere}
-.contact-details {position:relative;display:flex;flex-direction:column;align-items:center;gap:.8rem;margin-bottom:2.25rem}
-.contact-details .address {min-width:0;max-width:100%;text-align:center}
+.main .section__title {
+ margin:0;color:var(--ink);font-size:clamp(1.38rem,4vw,2.4rem);
+ line-height:1.25;text-align:center;overflow-wrap:anywhere;
+}
+.main .reach :is(.section__title,.section__subtitle) {text-align:left;margin-inline:0;max-width:100%}
+.contact-details {position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:.8rem;margin-bottom:2.25rem}
+.contact-details .address {min-width:0;max-width:100%;text-align:left}
 .compose textarea {min-height:145px}
 .skills-list summary:hover > span[data-translate] {color:var(--first-color)}
 @media(max-width:600px){
- .main .reach .section__subtitle {max-width:100%}
+ .main .reach .section__subtitle {text-wrap:balance}
+}
+
+/* Shared foreground and solid accent, including keyboard and hover states. */
+.main :is(.headline strong,.dialog-body h3,.skills-list summary) {color:var(--ink)}
+.main :is(.skills-list,.history-list) details:is([open],:hover,:focus-within) :is(summary > span[data-translate],.headline strong,.practice dt,.detail strong),
+.main :is(.highlight,.year,.detail time,.gallery-index [aria-current=true]) {
+ color:var(--first-color);
+ transition:none;
 }
