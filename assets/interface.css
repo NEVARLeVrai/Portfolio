@@ -153,7 +153,7 @@ dialog[open].leaving::backdrop {animation:veil .17s reverse both}
  .gallery .portfolio__content {gap:1rem}
 }
 /* Contact */
-.reach {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:1.75rem;margin-block:5rem}
+.reach {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:1.75rem;padding-block:0;margin-block:5rem}
 .reach .section__title {text-align:left;margin-bottom:.85rem;color:var(--ink)}
 .reach p {line-height:1.6;margin-bottom:1.8rem}
 .address {display:flex;align-items:center;gap:.65rem;margin-top:.7rem;font-size:.94rem}
@@ -263,13 +263,7 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
 .kl-message-square {--symbol:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPg0KICA8cGF0aCBkPSJNNiAzTDE4IDNDMTkuNjU2OSAzIDIxIDQuMzQzMSAyMSA2TDIxIDE0QzIxIDE1LjY1NjkgMTkuNjU2OSAxNyAxOCAxN0w3IDE3TDMgMjFMMyA2QzMgNC4zNDMxIDQuMzQzMSAzIDYgM1oiIGZpbGw9Im5vbmUiLz4NCjwvc3ZnPg0K")}
 
 .brand-portrait {flex:none;height:auto;fill:var(--first-color)}
-.skills-list,.history-list,.reach,.capabilities,.gallery,.about__container {
- background:var(--container-color);
- border-radius:20px;
- box-shadow:0 2px 4px rgba(0,0,0,.15);
- padding:clamp(14px,3vw,32px);
-}
-.skills-list {padding-block:clamp(6px,1.5vw,16px);column-gap:clamp(1rem,3vw,2rem)}
+.skills-list {column-gap:clamp(1rem,3vw,2rem)}
 .skills-list summary {grid-template-columns:44px minmax(0,1fr) 28px;gap:.7rem;overflow-wrap:anywhere}
 .history-list .milestone:last-child {padding-bottom:0}
 .history-list .headline,.practice,.detail {overflow-wrap:anywhere}
