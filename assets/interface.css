@@ -87,10 +87,7 @@ button {border:none;background:none;cursor:pointer;color:inherit}
 .capabilities dialog::backdrop {background:#09051999;backdrop-filter:blur(9px)}
 body:has(dialog[open]) {overflow:hidden}
 .dialog-body {padding:clamp(1.5rem,5vw,2.25rem);line-height:1.6}
-.dialog-body h3 {font-size:1.45rem;color:var(--ink);margin:1rem 0 .45rem}
-.dialog-body p+p {margin-top:1.1rem;border-left:3px solid var(--first-color);padding-left:1rem}
 #scroll-up.show-scroll {bottom:1rem}
-.dialog-body button {float:right}
 @keyframes enter {from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
 @keyframes veil {from{opacity:0}to{opacity:1}}
 dialog[open] {animation:enter .24s ease-out}
@@ -103,10 +100,10 @@ dialog[open].leaving::backdrop {animation:veil .17s reverse both}
 .skills-list i {color:var(--first-color);width:1.4rem;height:1.4rem}
 .skills-list .kl-chevron-down {width:1.05rem;height:1.05rem;transition:transform .22s}
 .skills-list [open] .kl-chevron-down {transform:rotate(180deg)}
-.skills-list summary:hover {color:var(--first-color)}
+
 .practice,.detail {overflow:hidden}
-.practice {padding-left:calc(44px + .8rem);font-size:.95rem;line-height:1.6}
-.practice p {padding-bottom:.8rem}
+.practice p+p {margin-top:.65rem}
+.practice p {text-wrap:balance}
 @media(max-width:680px){.capabilities,.skills-list {grid-template-columns:1fr}.capability {min-height:185px}}
 /* Media galleries */
 
@@ -155,7 +152,6 @@ dialog[open].leaving::backdrop {animation:veil .17s reverse both}
 .address {display:flex;align-items:center;gap:.65rem;font-size:.94rem}
 .address a {min-width:0;overflow-wrap:anywhere;color:var(--ink)}
 .address a:hover {text-decoration:underline}
-.reach small {position:absolute;top:100%;left:0;right:0;text-align:left;margin-top:.35rem;color:var(--ink)}
 .compose {display:grid;gap:1.1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
 .compose label {font-size:.9rem;font-weight:600;color:var(--ink)}
 .compose label:nth-child(n+3),.compose button {grid-column:1/-1}
@@ -232,11 +228,9 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
 .site-footer .footer-links .popover > button {min-height:44px;color:inherit}
 .about__img {height:auto;max-width:100%;align-self:center;fill:var(--first-color)}
 .practice,.detail,.dialog-body {color:var(--ink);font-size:1rem;line-height:1.65}
-.practice dt,.detail strong {display:block;font-weight:650;margin-bottom:.2rem}
-.practice dd {margin:0 0 .85rem;color:var(--text-color)}
+.practice dt,.detail strong {display:block;font-weight:700;margin-bottom:.12rem}
+.practice dd {margin:0 0 .95rem;color:var(--text-color);text-wrap:pretty}
 .detail p+p {margin-top:1rem}
-.dialog-body p+p {padding:1rem;background:var(--paper);border-radius:.5rem}
-.dialog-body h3 {margin-top:1rem}
 .capability > span.mini {height:44px;width:44px}
 .capability > span.mini i {width:24px;height:24px}
 @media(max-width:550px){
@@ -253,7 +247,7 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
 .milestone summary > .mini {justify-self:center}
 @media(max-width:640px){.milestone summary {grid-template-columns:var(--diameter) minmax(0,1fr) 28px}}
 
-.field-title {display:flex;align-items:center;gap:.5rem}
+.field-title {line-height:1.45;display:flex;align-items:center;gap:.5rem}
 .kl-user {--symbol:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPg0KICA8cGF0aCBkPSJNMTEgMTNIMTNDMTYuMzEzNyAxMyAxOSAxNS42ODYzIDE5IDE5VjIwQzE5IDIwLjU1MjMgMTguNTUyMyAyMSAxOCAyMUg2QzUuNDQ3NzIgMjEgNSAyMC41NTIzIDUgMjBWMTlDNSAxNS42ODYzIDcuNjg2MjkgMTMgMTEgMTNaTTEyIDNDMTMuNjU2OSAzIDE1IDQuMzQzMTUgMTUgNkMxNSA3LjY1Njg1IDEzLjY1NjkgOSAxMiA5QzEwLjM0MzEgOSA5IDcuNjU2ODUgOSA2QzkgNC4zNDMxNSAxMC4zNDMxIDMgMTIgM1oiLz4NCjwvc3ZnPg0K")}
 .kl-message-square {--symbol:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPg0KICA8cGF0aCBkPSJNNiAzTDE4IDNDMTkuNjU2OSAzIDIxIDQuMzQzMSAyMSA2TDIxIDE0QzIxIDE1LjY1NjkgMTkuNjU2OSAxNyAxOCAxN0w3IDE3TDMgMjFMMyA2QzMgNC4zNDMxIDQuMzQzMSAzIDYgM1oiIGZpbGw9Im5vbmUiLz4NCjwvc3ZnPg0K")}
 
@@ -286,7 +280,20 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
 
 
 .main {--section-gap:clamp(128px,15vw,192px);--heading-gap:clamp(28px,4vw,48px);padding-bottom:var(--section-gap)}
-.home.section {min-height:100vh;min-height:100dvh}
+.home.section {
+ min-height:100vh;min-height:100dvh;
+ display:grid;align-items:center;
+ padding:calc(2rem + 80px) 0 2rem;
+}
+.home .home__container {width:min(768px,calc(100% - 2.5rem));margin-inline:auto}
+.home .home__content {padding-top:0}
+.home .home__video-container {width:100%}
+.home .home__social {transform:none}
+@media(min-width:1024px){
+ .home .home__container {width:min(840px,calc(100% - 3rem));max-width:840px}
+ .home .home__content {grid-template-columns:44px minmax(0,350px) 280px;justify-content:space-between}
+}
+@media(max-width:700px){.home.section {padding:5.75rem 0 1.5rem}}
 .main > section:not(.home) {margin-block:var(--section-gap) 0;padding-block:0}
 .main .section__subtitle {margin:.35rem auto var(--heading-gap);max-width:calc(100% - 2rem);line-height:1.55}
 .main .section__title {
@@ -294,18 +301,48 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
  line-height:1.25;text-align:center;overflow-wrap:anywhere;
 }
 .main .reach .section__subtitle {max-width:100%}
-.contact-details {position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:.8rem;margin-bottom:2.25rem}
+.contact-details {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem;align-items:center;margin-bottom:2rem}
 .contact-details .address {min-width:0;max-width:100%;text-align:left}
 .compose textarea {min-height:145px}
-.skills-list summary:hover > span[data-translate] {color:var(--first-color)}
 @media(max-width:600px){
  .main .reach .section__subtitle {text-wrap:balance}
 }
 
-/* Shared foreground and solid accent, including keyboard and hover states. */
-.main :is(.headline strong,.dialog-body h3,.skills-list summary) {color:var(--ink)}
-.main :is(.skills-list,.history-list) details:is([open],:hover,:focus-within) :is(summary > span[data-translate],.headline strong,.practice dt,.detail strong),
-.main :is(.highlight,.year,.detail time,.gallery-index [aria-current=true]) {
- color:var(--first-color);
- transition:none;
+
+/* Each accordion expands independently. Keep the accent on the leading rule. */
+.skills-column {min-width:0}
+.expanded-copy {
+ background:var(--paper);
+ color:var(--ink);
+ border-left:3px solid var(--first-color);
+ border-radius:.5rem;
+ padding:.9rem 1rem;
+ line-height:1.6;
+ text-wrap:pretty;
+}
+.practice .expanded-copy {margin:0 0 .85rem}
+.practice dd:last-child {margin:0}
+.main .skills-list summary,.main .milestone .headline strong,
+.main .milestone .year,.main .headline small + small,.main .detail time,
+.main .skills-list summary:hover > span[data-translate] {color:var(--ink)}
+.main .detail time {font-weight:600;font-variant-numeric:tabular-nums}
+.main :is(.highlight,.gallery-index [aria-current=true]) {color:var(--first-color)}
+@media(max-width:680px){
+ .skills-column {display:contents}
+ .skills-column details {order:var(--position)}
+ .milestone .detail {margin:.75rem 0 0}
+}
+
+
+.dialog-heading {display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.85rem;align-items:center;margin-bottom:1.4rem}
+.dialog-heading h3 {margin:0;line-height:1.25;font-size:clamp(1.15rem,3vw,1.4rem);color:var(--ink);overflow-wrap:anywhere}
+.dialog-body p {font-weight:400;line-height:1.6;text-wrap:pretty}
+.dialog-body p+p {margin-top:.7rem;color:var(--text-color)}
+@media(max-width:620px){
+ .contact-details {grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:start;gap:.6rem}
+ .contact-details .address {flex-direction:column;align-items:flex-start;gap:.45rem;font-size:.88rem}
+ .contact-details .address a {max-width:100%}
+ .contact-details .address:last-child {align-items:flex-end;text-align:right}
+ .dialog-body {padding:1.25rem}
+ .dialog-heading {gap:.6rem}
 }

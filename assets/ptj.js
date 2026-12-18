@@ -154,22 +154,6 @@ document.querySelectorAll('.gallery').forEach(gallery => {
 });
 
 const address = document.querySelector('.address a');
-const copy = document.querySelector('[data-label=copy]');
-copy.onclick = async () => {
-  const status = document.querySelector('.reach [role=status]');
-  try {
-    await navigator.clipboard.writeText(address.textContent);
-    copy.firstElementChild.className = 'keyline kl-check';
-    status.textContent = window.languageSystem.translateText('copied');
-    setTimeout(() => {status.textContent = '';copy.firstElementChild.className = 'keyline kl-copy';},2000);
-  } catch {
-    const range = document.createRange();
-    range.selectNodeContents(address);
-    window.getSelection().removeAllRanges();
-    window.getSelection().addRange(range);
-    status.textContent = 'Ctrl + C';
-  }
-};
 document.querySelector('.compose').onsubmit = event => {
   event.preventDefault();
   const field = id => document.getElementById(id).value.trim();
