@@ -136,6 +136,7 @@ class LanguageSystem {
                 
                 // Formations
                 'education-title': 'Formations',
+                'education-subtitle': 'Du bac pro Systèmes numériques au BUT MMI',
                 'formation-but-title': "BUT MMI · 3e année",
                 'formation-but-location': 'IUT de Haguenau',
                 'formation-bts-title': 'BTS SIO · SLAM',
@@ -156,6 +157,7 @@ class LanguageSystem {
                 
                 // Expériences
                 'experience-title': 'Expériences professionnelles',
+                'experience-subtitle': 'Mes stages en développement et en informatique',
                 'exp-gaf2026-title': "Développement web et 3D",
                 'exp-gaf2026-stage': "Stage de 2e année de BUT MMI",
                 'exp-gaf2026-location': 'Game Asset Factory',
@@ -190,6 +192,7 @@ class LanguageSystem {
                 
                 // Certifications
                 'certifications-title': 'Certifications',
+                'certifications-subtitle': 'Compétences numériques, cybersécurité et premiers secours',
                 'cert-view': "Voir le certificat",
                 'cert-pix-title': 'Certification PIX',
                 'cert-cisco-title': "Cisco Networking Academy · Cybersecurity Essentials",
@@ -203,6 +206,7 @@ class LanguageSystem {
                 
                 // Projets
                 'projects-title': 'Projets',
+                'projects-subtitle': 'Projets personnels, universitaires et professionnels',
                 'project-view': "Voir le projet",
                 'project-personal': 'Projet Personnel',
                 'project-school': 'Projet académique · BUT MMI',
@@ -231,7 +235,7 @@ class LanguageSystem {
                 
                 // Contact
                 'contact-title': "Me contacter",
-                'contact-subtitle': "Une proposition de stage, d’alternance ou d’emploi ? Écrivez-moi directement ou préparez votre message ici.",
+                'contact-subtitle': 'Une proposition de stage, d’alternance ou d’emploi ?',
                 'contact-email': 'Email',
                 'contact-location': 'Localisation',
                 'contact-location-value': 'Alsace, France',
@@ -380,6 +384,7 @@ class LanguageSystem {
                 
                 // Formations
                 'education-title': 'Education',
+                'education-subtitle': 'From digital systems to multimedia and web development',
                 'formation-but-title': "BUT MMI · Year 3",
                 'formation-but-location': 'IUT de Haguenau',
                 'formation-bts-title': 'BTS SIO · SLAM',
@@ -400,6 +405,7 @@ class LanguageSystem {
                 
                 // Expériences
                 'experience-title': 'Professional Experience',
+                'experience-subtitle': 'My software development and IT internships',
                 'exp-gaf2026-title': "Web development and 3D",
                 'exp-gaf2026-stage': "Second-year BUT MMI internship",
                 'exp-gaf2026-location': 'Game Asset Factory',
@@ -434,6 +440,7 @@ class LanguageSystem {
                 
                 // Certifications
                 'certifications-title': 'Certifications',
+                'certifications-subtitle': 'Digital skills, cybersecurity and first aid',
                 'cert-view': "View certificate",
                 'cert-pix-title': 'PIX Certification',
                 'cert-cisco-title': "Cisco Networking Academy · Cybersecurity Essentials",
@@ -447,6 +454,7 @@ class LanguageSystem {
                 
                 // Projets
                 'projects-title': 'Projects',
+                'projects-subtitle': 'Personal, academic and professional projects',
                 'project-view': "View project",
                 'project-personal': 'Personal Project',
                 'project-school': 'Academic project · BUT MMI',
@@ -475,7 +483,7 @@ class LanguageSystem {
                 
                 // Contact
                 'contact-title': "Get in touch",
-                'contact-subtitle': "Have an internship, work-study position or job in mind? Email me directly or draft your message here.",
+                'contact-subtitle': 'Have an internship, work-study position or job in mind?',
                 'contact-email': 'Email',
                 'contact-location': 'Location',
                 'contact-location-value': 'Alsace, France',
@@ -624,6 +632,7 @@ class LanguageSystem {
                 
                 // Formations
                 'education-title': 'Ausbildung',
+                'education-subtitle': 'Von digitalen Systemen zur Webentwicklung',
                 'formation-but-title': "BUT MMI · 3. Jahr",
                 'formation-but-location': 'IUT de Haguenau',
                 'formation-bts-title': 'BTS SIO · SLAM',
@@ -644,6 +653,7 @@ class LanguageSystem {
                 
                 // Expériences
                 'experience-title': 'Berufserfahrung',
+                'experience-subtitle': 'Meine Praktika in der Softwareentwicklung und IT',
                 'exp-gaf2026-title': "Webentwicklung und 3D",
                 'exp-gaf2026-stage': "Praktikum im 2. Jahr des BUT MMI",
                 'exp-gaf2026-location': 'Game Asset Factory',
@@ -678,6 +688,7 @@ class LanguageSystem {
                 
                 // Certifications
                 'certifications-title': 'Zertifizierungen',
+                'certifications-subtitle': 'Digitale Kompetenzen, Cybersicherheit und Erste Hilfe',
                 'cert-view': "Zertifikat ansehen",
                 'cert-pix-title': 'PIX-Zertifizierung',
                 'cert-cisco-title': "Cisco Networking Academy · Cybersecurity Essentials",
@@ -691,6 +702,7 @@ class LanguageSystem {
                 
                 // Projets
                 'projects-title': 'Projekte',
+                'projects-subtitle': 'Private, akademische und berufliche Projekte',
                 'project-view': "Projekt ansehen",
                 'project-personal': 'Persönliches Projekt',
                 'project-school': 'Akademisches Projekt · BUT MMI',
@@ -719,7 +731,7 @@ class LanguageSystem {
                 
                 // Contact
                 'contact-title': "Kontakt",
-                'contact-subtitle': "Sie bieten ein Praktikum, ein duales Studium oder eine Stelle an? Schreiben Sie mir direkt oder bereiten Sie hier eine Nachricht vor.",
+                'contact-subtitle': 'Sie bieten ein Praktikum, ein duales Studium oder eine Stelle an?',
                 'contact-email': 'E-Mail',
                 'contact-location': 'Standort',
                 'contact-location-value': 'Elsass, Frankreich',
@@ -868,6 +880,7 @@ class LanguageSystem {
                 
                 // Formations
                 'education-title': 'Educación',
+                'education-subtitle': 'De los sistemas digitales al desarrollo web',
                 'formation-but-title': "BUT MMI · 3.er año",
                 'formation-but-location': 'IUT de Haguenau',
                 'formation-bts-title': 'BTS SIO · SLAM',
@@ -888,6 +901,7 @@ class LanguageSystem {
                 
                 // Expériences
                 'experience-title': 'Experiencia Profesional',
+                'experience-subtitle': 'Mis prácticas en desarrollo e informática',
                 'exp-gaf2026-title': "Desarrollo web y 3D",
                 'exp-gaf2026-stage': "Prácticas de 2.º año de BUT MMI",
                 'exp-gaf2026-location': 'Game Asset Factory',
@@ -922,6 +936,7 @@ class LanguageSystem {
                 
                 // Certifications
                 'certifications-title': 'Certificaciones',
+                'certifications-subtitle': 'Competencias digitales, ciberseguridad y primeros auxilios',
                 'cert-view': "Ver certificado",
                 'cert-pix-title': 'Certificación PIX',
                 'cert-cisco-title': "Cisco Networking Academy · Cybersecurity Essentials",
@@ -935,6 +950,7 @@ class LanguageSystem {
                 
                 // Proyectos
                 'projects-title': 'Proyectos',
+                'projects-subtitle': 'Proyectos personales, académicos y profesionales',
                 'project-view': "Ver proyecto",
                 'project-personal': 'Proyecto Personal',
                 'project-school': 'Proyecto académico · BUT MMI',
@@ -963,7 +979,7 @@ class LanguageSystem {
                 
                 // Contact
                 'contact-title': "Contacto",
-                'contact-subtitle': "¿Ofreces prácticas, formación dual o empleo? Escríbeme directamente o prepara tu mensaje aquí.",
+                'contact-subtitle': '¿Ofreces prácticas, formación dual o empleo?',
                 'contact-email': 'Email',
                 'contact-location': 'Ubicación',
                 'contact-location-value': 'Alsacia, Francia',
