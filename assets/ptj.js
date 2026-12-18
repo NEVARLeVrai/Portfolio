@@ -8,13 +8,6 @@ window.addEventListener('load', () => {
           document.querySelector('.typing-2').classList.add('start-typing');
       });
   }, 0);
-
-  // Charger le GIF indépendamment
-  const img = new Image();
-  img.src = 'assets/img/MatrixRainCodes.gif';
-  img.onload = () => {
-    document.querySelector('.home__background-video').src = img.src;
-  };
 });
 
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -96,7 +89,7 @@ document.querySelectorAll('.gallery').forEach(gallery => {
   const count = originals.length;
   const output = gallery.querySelector('output');
   const index = gallery.querySelector('.gallery-index');
-  const short = ['Pix', 'Cisco', 'ANSSI', 'PSC1'];
+  const short = ['Pix', 'Cisco', 'SecNum', 'Secours'];
   const jumps = originals.map((slide, i) => {
     const button = document.createElement('button');
     button.type = 'button';
@@ -111,6 +104,9 @@ document.querySelectorAll('.gallery').forEach(gallery => {
     output.textContent = (current + 1) + '/' + count;
     jumps.forEach((button, i) => {
       const title = originals[i].querySelector('h3').textContent;
+      if (count === 4 && i === 3) {
+        button.textContent = ({en:'First aid', de:'Erste Hilfe', es:'Auxilios'})[document.documentElement.lang] || short[i];
+      }
       button.title = title;
       button.setAttribute('aria-label', title);
       button.setAttribute('aria-current', String(current === i));
