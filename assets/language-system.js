@@ -234,6 +234,9 @@ class LanguageSystem {
                 // Contact
                 'contact-title': "Me contacter",
                 'contact-subtitle': 'Une proposition de stage, d’alternance ou d’emploi ?',
+                'copy': "Copier l’adresse",
+                'copied': "Adresse copiée",
+                'contact-note': "Je recherche un stage en développement logiciel. Vous pouvez me présenter votre équipe, les missions proposées et la période envisagée.",
                 'contact-email': 'Email',
                 'contact-location': 'Localisation',
                 'contact-location-value': 'Alsace, France',
@@ -480,6 +483,9 @@ class LanguageSystem {
                 // Contact
                 'contact-title': "Get in touch",
                 'contact-subtitle': 'Have an internship, work-study position or job in mind?',
+                'copy': "Copy email address",
+                'copied': "Email copied",
+                'contact-note': "I’m looking for a software development internship. Tell me about your team, the work involved and the dates you have in mind.",
                 'contact-email': 'Email',
                 'contact-location': 'Location',
                 'contact-location-value': 'Alsace, France',
@@ -726,6 +732,9 @@ class LanguageSystem {
                 // Contact
                 'contact-title': "Kontakt",
                 'contact-subtitle': 'Sie bieten ein Praktikum, ein duales Studium oder eine Stelle an?',
+                'copy': "Adresse kopieren",
+                'copied': "Adresse kopiert",
+                'contact-note': "Ich suche ein Praktikum in der Softwareentwicklung. Erzählen Sie mir gerne etwas über Ihr Team, die Aufgaben und den geplanten Zeitraum.",
                 'contact-email': 'E-Mail',
                 'contact-location': 'Standort',
                 'contact-location-value': 'Elsass, Frankreich',
@@ -972,6 +981,9 @@ class LanguageSystem {
                 // Contact
                 'contact-title': "Contacto",
                 'contact-subtitle': '¿Ofreces prácticas, formación dual o empleo?',
+                'copy': "Copiar dirección",
+                'copied': "Dirección copiada",
+                'contact-note': "Busco prácticas en desarrollo de software. Cuéntame un poco sobre tu equipo, las tareas y las fechas previstas.",
                 'contact-email': 'Email',
                 'contact-location': 'Ubicación',
                 'contact-location-value': 'Alsacia, Francia',
