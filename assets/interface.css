@@ -157,7 +157,7 @@ dialog[open].leaving::backdrop {animation:veil .17s reverse both}
 .address {display:flex;align-items:center;gap:.65rem;font-size:.94rem}
 .address a {min-width:0;overflow-wrap:anywhere;color:var(--ink)}
 .address a:hover {text-decoration:underline}
-.reach small {position:absolute;top:100%;left:0;margin-top:.35rem;color:var(--ink)}
+.reach small {position:absolute;top:100%;left:0;right:0;text-align:center;margin-top:.35rem;color:var(--ink)}
 .compose {display:grid;gap:1.1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
 .compose label {font-size:.9rem;font-weight:600;color:var(--ink)}
 .compose label:nth-child(n+3),.compose button {grid-column:1/-1}
@@ -297,11 +297,10 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
 .main > section:not(.home) {margin-block:var(--section-gap) 0;padding-block:0}
 .main .section__subtitle {margin:.35rem auto var(--heading-gap);max-width:calc(100% - 2rem);line-height:1.55}
 .main .section__title {text-align:center;overflow-wrap:anywhere}
-.contact-details {position:relative;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:2.25rem}
-.contact-details .address {min-width:0}
+.contact-details {position:relative;display:flex;flex-direction:column;align-items:center;gap:.8rem;margin-bottom:2.25rem}
+.contact-details .address {min-width:0;max-width:100%;text-align:center}
 .compose textarea {min-height:145px}
 .skills-list summary:hover > span[data-translate] {color:var(--first-color)}
 @media(max-width:600px){
- .contact-details {flex-direction:column;align-items:flex-start}
  .main .reach .section__subtitle {max-width:100%}
 }
