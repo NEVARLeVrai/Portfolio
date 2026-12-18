@@ -18,7 +18,7 @@
 - **Project gallery**. Browse screenshots, watch demonstrations and open source repositories when available. N-Zik and its development workspace appear together.
 - **Education and experience**. Expand a timeline entry to read about a course, internship or technical assignment. Dates, qualifications and specialisations remain visible when collapsed.
 - **Skills**. Explore development tools, languages and methods by topic. The site distinguishes technologies I use in projects from those I am learning in class.
-- **N-Zik ecosystem**. Explore the Android player, desktop companion, synchronised lyrics, audio visualisation and shared development tools. A separate panel explains how I run and monitor self-hosted services.
+- **N-Zik ecosystem**. Explore the Android player, desktop companion, synchronised lyrics, audio visualisation and shared development tools. A separate panel explains how I set up Nextcloud and Jellyfin for a friend on Windows using Docker Desktop and Nginx Proxy Manager.
 - **Certifications**. A separate gallery shows training dates and supporting documents where available.
 - **Contact**. Copy either email address or prepare a message in your own email app. The site has no mail server and sends nothing automatically.
 
