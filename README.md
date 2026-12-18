@@ -8,7 +8,7 @@ Personal portfolio website presenting my background, skills, professional experi
 
 ## Profile
 
-Third-year BUT MMI student at IUT de Haguenau, specialising in Web Development and Interactive Digital Devices. My work spans web development, back-end, software and application development, Android and infrastructure.
+Third-year BUT MMI student at IUT de Haguenau, specialising in Web Development and Interactive Digital Devices. I build web applications, Android apps and desktop software for Windows and Linux.
 
 I am the lead developer and maintainer of **N-Zik**, an open-source Android music application. I also use structured AI-assisted development workflows (BMAD, project rules, skills and agentic tooling), with human review and testing of generated changes.
 
@@ -24,7 +24,7 @@ I am the lead developer and maintainer of **N-Zik**, an open-source Android musi
 ## Technologies used in this website
 
 - HTML5, CSS3 and JavaScript
-- Swiper.js and Unicons
+- Swiper.js, [Keyline](https://github.com/keyline-icons/keyline-icons) and [Bootstrap Icons](https://icons.getbootstrap.com/)
 - Git and GitHub
 - Vercel
 

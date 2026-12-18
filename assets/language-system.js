@@ -4,6 +4,48 @@ class LanguageSystem {
         this.currentLanguage = 'fr';
         this.translations = {
             fr: {
+                'explore': "Parcours",
+                'areas': "Réalisations",
+                'theme': "Changer de thème",
+                'language': "Changer de langue",
+                'close': "Fermer",
+                'prev': "Précédent",
+                'next': "Suivant",
+                'copy': "Copier l’adresse",
+                'copied': "Adresse copiée",
+                'area-0-0': "Développement logiciel",
+                'area-0-1': "Applications · Architecture · Fonctionnalités",
+                'area-0-2': "Je développe des logiciels de bureau pour Windows et Linux. Je conçois de nouvelles fonctionnalités et je fais évoluer le code existant.",
+                'area-0-3': "Chez INA Schaeffler, j’ai développé une application de traçabilité des contrôles de dureté en C# et SQL.",
+                'area-1-0': "Développement web",
+                'area-1-1': "Front-end · Back-end · Full-stack",
+                'area-1-2': "Je réalise des sites et des applications web, de l’interface à la base de données.",
+                'area-1-3': "OmniMusique réunit des cours, un blog et une boutique. Les rôles déterminent qui peut gérer les contenus.",
+                'area-2-0': "Applications mobiles",
+                'area-2-1': "Android · Kotlin · Jetpack Compose",
+                'area-2-2': "Je développe des applications Android natives et j’assure leur maintenance.",
+                'area-2-3': "Sur N-Zik, je travaille sur le lecteur audio, la navigation et l’intégration des composants multimédias.",
+                'area-3-0': "Design UX/UI",
+                'area-3-1': "Interfaces · Prototypage · Expérience utilisateur",
+                'area-3-2': "Je prépare des maquettes et des prototypes dans Figma pour tester les parcours avant de développer les écrans.",
+                'area-3-3': "Pour un lecteur musical, je réfléchis notamment à la place des commandes et à l’accès à la file d’attente.",
+                'practice-0': "Android et mobile",
+                'practice-0-detail': "Architecture et maintenance de N-Zik. N-Zik Workspace regroupe les outils du projet.",
+                'practice-1': "Web et front-end",
+                'practice-2': "Back-end et logiciels de bureau",
+                'practice-2-detail': "Architecture MVC, développement d’API, intégration de services et maintenance.",
+                'practice-3': "En formation à l’IUT",
+                'practice-4': "Bases de données",
+                'practice-4-detail': "Modélisation, gestion de données et écriture de requêtes SQL.",
+                'practice-5': "Outils de développement",
+                'practice-6': "Infrastructure et systèmes",
+                'practice-6-detail': "Déploiement et maintenance de services auto-hébergés en conteneurs.",
+                'practice-7': "Développement assisté par IA",
+                'practice-7-detail': "J’utilise des agents, des règles de projet et des compétences spécialisées pour structurer le travail et relire le code.",
+                'practice-8': "Méthodes de développement",
+                'practice-8-detail': "Programmation orientée objet, modularisation, refactoring, optimisation, débogage et tests. Gestion des versions et collaboration open source avec Git.",
+                'practice-9': "Langues",
+                'practice-9-detail': "Français courant · Anglais B2",
                 'mobility': 'Permis B · Véhicule personnel',
                 'ai-title': 'Développement assisté par IA',
                 'ai-practice': 'BMAD · Règles de projet · Agents',
@@ -20,13 +62,13 @@ class LanguageSystem {
                 'nav-experience': 'Expériences',
                 'nav-certifications': 'Certifications',
                 'nav-projects': 'Projets',
-                'nav-contact': 'Me Contacter',
+                'nav-contact': "Contact",
                 
                 // Accueil
-                'home-title': 'Hey, Je suis',
+                'home-title': "Bonjour, je suis",
                 'home-name': 'Daniels Soares',
-                'home-subtitle': 'Développeur logiciel<br>Web · Full-stack · Applications',
-                'home-description': 'Étudiant en 3e année de BUT MMI, parcours Développement web et dispositifs interactifs à l’IUT de Haguenau. Je développe des solutions web, des applications et des projets logiciels, du back-end aux interfaces.',
+                'home-subtitle': "Développeur logiciel<br>Web · Android · Windows · Linux",
+                'home-description': "En 3e année de BUT MMI à l’IUT de Haguenau, je développe des applications web, mobiles et de bureau. Je recherche un stage en développement logiciel.",
                 'home-contact-btn': 'Me Contacter',
                 'home-projects-btn': 'Mes Projets',
                 'home-scroll': 'Scrollez vers le bas',
@@ -48,7 +90,7 @@ class LanguageSystem {
                 // À propos
                 'about-title': 'À propos',
                 'about-subtitle': 'Mon introduction',
-                'about-description': "Je recherche un stage et reste ouvert à une alternance ou à un emploi. Développeur principal et mainteneur de N-Zik, je travaille sur la lecture audio, l’interface et l’architecture Android. J’aime aussi concevoir des services web et travailler sous Linux.",
+                'about-description': "Je conçois des applications web et Android ainsi que des logiciels de bureau pour Windows et Linux. Développeur principal et mainteneur de N-Zik, je travaille sur la lecture audio et l’interface du lecteur. Je suis aussi ouvert à une alternance ou à un emploi.",
                 'about-projects': 'Projets',
                 'about-experience': 'an<br/>d\'experience',
                 'about-cv': 'CV',
@@ -58,7 +100,7 @@ class LanguageSystem {
                 
                 // Réalisations
                 'realisations-title': 'Ce que je peux réaliser',
-                'realisations-subtitle': 'Mes domaines de création',
+                'realisations-subtitle': "Mes domaines de création",
                 'dev-title': 'Développement<br>Digital',
                 'dev-desc': 'Création de sites web, applications et modding de jeu vidéo',
                 'design-title': 'Design<br>Créatif',
@@ -68,7 +110,7 @@ class LanguageSystem {
                 
                 // Compétences
                 'skills-title': 'Mes compétences',
-                'skills-subtitle': "Technologies et domaines de pratique",
+                'skills-subtitle': "Technologies, outils et domaines de pratique",
                 'languages-title': 'Langues',
                 'skill-french': 'Français',
                 'skill-french-level': 'C2 (langue Maternelle)',
@@ -157,9 +199,9 @@ class LanguageSystem {
                 // Certifications
                 'certifications-title': 'Certifications',
                 'certifications-subtitle': 'Mes Certifications',
-                'cert-view': 'Voir la Certification',
+                'cert-view': "Voir le certificat",
                 'cert-pix-title': 'Certification PIX',
-                'cert-cisco-title': 'Cisco Netacad - Cybersecurity Essentials',
+                'cert-cisco-title': "Cisco Networking Academy · Cybersecurity Essentials",
                 'cert-anssi-title': 'Secnum Académie - ANSSI',
                 'cert-psc1-title': 'PSC1',
                 'cert-location-rene-cassin': 'Lycée des métiers René-Cassin Strasbourg',
@@ -198,8 +240,8 @@ class LanguageSystem {
                 'project-jpo-title': "Journée portes ouvertes",
                 
                 // Contact
-                'contact-title': 'Contactez-moi par email',
-                'contact-subtitle': 'N\'hésitez pas à me contacter pour plus d\'informations par email',
+                'contact-title': "Me contacter",
+                'contact-subtitle': "Une proposition de stage, d’alternance ou d’emploi ? Écrivez-moi directement ou préparez votre message ici.",
                 'contact-email': 'Email',
                 'contact-location': 'Localisation',
                 'contact-location-value': 'Alsace, France',
@@ -207,17 +249,59 @@ class LanguageSystem {
                 'contact-lastname': 'Nom',
                 'contact-subject': 'Sujet',
                 'contact-message': 'Message',
-                'contact-send': 'Envoyer le mail',
+                'contact-send': "Ouvrir ma messagerie",
                 'contact-fill-all': 'Veuillez remplir tous les champs.',
                 
                 // Footer
                 'footer-title': 'Daniels.exe',
-                'footer-subtitle': "Développeur logiciel",
+                'footer-subtitle': "Développeur logiciel<br>Web · Android · Windows · Linux<br>Web · Android · Windows · Linux",
                 'footer-home': 'Accueil',
                 'footer-contact': 'Me Contacter',
                 'footer-secret': 'SECRET'
             },
             en: {
+                'explore': "Background",
+                'areas': "What I build",
+                'theme': "Switch theme",
+                'language': "Change language",
+                'close': "Close",
+                'prev': "Previous",
+                'next': "Next",
+                'copy': "Copy email address",
+                'copied': "Email copied",
+                'area-0-0': "Software development",
+                'area-0-1': "Applications · Architecture · Features",
+                'area-0-2': "I build desktop software for Windows and Linux, add features and maintain existing code.",
+                'area-0-3': "At INA Schaeffler I built a C# and SQL application to track hardness testing.",
+                'area-1-0': "Web development",
+                'area-1-1': "Front end · Back end · Full stack",
+                'area-1-2': "I build websites and web apps from the interface to the database.",
+                'area-1-3': "OmniMusique combines lessons, a blog and a shop. Roles control who can manage content.",
+                'area-2-0': "Mobile apps",
+                'area-2-1': "Android · Kotlin · Jetpack Compose",
+                'area-2-2': "I build and maintain native Android apps.",
+                'area-2-3': "On N-Zik I work on audio playback, navigation and media integration.",
+                'area-3-0': "UX/UI design",
+                'area-3-1': "Interfaces · Prototypes · User experience",
+                'area-3-2': "I design mockups and prototypes in Figma to test flows before building screens.",
+                'area-3-3': "For a music player, I consider control placement and access to the queue.",
+                'practice-0': "Android and mobile",
+                'practice-0-detail': "Architecture and maintenance of N-Zik. N-Zik Workspace brings together the project tools.",
+                'practice-1': "Web and front end",
+                'practice-2': "Back end and desktop software",
+                'practice-2-detail': "MVC architecture, API development, service integration and maintenance.",
+                'practice-3': "IUT coursework",
+                'practice-4': "Databases",
+                'practice-4-detail': "Data modelling, data management and SQL queries.",
+                'practice-5': "Development tools",
+                'practice-6': "Infrastructure and systems",
+                'practice-6-detail': "Deployment and maintenance of self-hosted services in containers.",
+                'practice-7': "AI-assisted development",
+                'practice-7-detail': "I use agents, project rules and specialised skills to organise development and review code.",
+                'practice-8': "Development practices",
+                'practice-8-detail': "Object-oriented programming, modularisation, refactoring, optimisation, debugging and testing. Version control and open-source collaboration with Git.",
+                'practice-9': "Languages",
+                'practice-9-detail': "Fluent French · English B2",
                 'mobility': 'Driving licence B · Own car',
                 'ai-title': 'AI-assisted development',
                 'ai-practice': 'BMAD · Project rules · Agents',
@@ -234,13 +318,13 @@ class LanguageSystem {
                 'nav-experience': 'Experience',
                 'nav-certifications': 'Certifications',
                 'nav-projects': 'Projects',
-                'nav-contact': 'Contact Me',
+                'nav-contact': "Contact",
                 
                 // Accueil
-                'home-title': 'Hey, I\'m',
+                'home-title': "Hi, I’m",
                 'home-name': 'Daniels Soares',
-                'home-subtitle': 'Software developer<br>Web · Full-stack · Applications',
-                'home-description': 'Third-year BUT MMI student in Web Development and Interactive Digital Devices at IUT de Haguenau. I build web solutions, applications and software projects, from back-end systems to user interfaces.',
+                'home-subtitle': "Software developer<br>Web · Android · Windows · Linux",
+                'home-description': "I’m a third-year BUT MMI student at IUT de Haguenau. I build web, mobile and desktop applications and am looking for a software development internship.",
                 'home-contact-btn': 'Contact Me',
                 'home-projects-btn': 'My Projects',
                 'home-scroll': 'Scroll down',
@@ -262,7 +346,7 @@ class LanguageSystem {
                 // À propos
                 'about-title': 'About',
                 'about-subtitle': 'My introduction',
-                'about-description': "I am looking for an internship and am open to work-study or employment. As lead developer and maintainer of N-Zik, I work on audio playback, UI and Android architecture. I also enjoy building web services and working with Linux.",
+                'about-description': "I build web and Android apps and desktop software for Windows and Linux. As lead developer and maintainer of N-Zik, I work on audio playback and the player interface. I’m also open to work-study and employment opportunities.",
                 'about-projects': 'Projects',
                 'about-experience': 'year<br/>of experience',
                 'about-cv': 'CV',
@@ -272,7 +356,7 @@ class LanguageSystem {
                 
                 // Réalisations
                 'realisations-title': 'What I can create',
-                'realisations-subtitle': 'My creation domains',
+                'realisations-subtitle': "What I work on",
                 'dev-title': 'Digital<br>Development',
                 'dev-desc': 'Website creation, applications and video game modding',
                 'design-title': 'Creative<br>Design',
@@ -282,7 +366,7 @@ class LanguageSystem {
                 
                 // Compétences
                 'skills-title': 'My Skills',
-                'skills-subtitle': "Technologies and areas of practice",
+                'skills-subtitle': "Technologies, tools and areas of practice",
                 'languages-title': 'Languages',
                 'skill-french': 'French',
                 'skill-french-level': 'C2 (Native language)',
@@ -371,9 +455,9 @@ class LanguageSystem {
                 // Certifications
                 'certifications-title': 'Certifications',
                 'certifications-subtitle': 'My Certifications',
-                'cert-view': 'View Certification',
+                'cert-view': "View certificate",
                 'cert-pix-title': 'PIX Certification',
-                'cert-cisco-title': 'Cisco Netacad - Cybersecurity Essentials',
+                'cert-cisco-title': "Cisco Networking Academy · Cybersecurity Essentials",
                 'cert-anssi-title': 'Secnum Academy - ANSSI',
                 'cert-psc1-title': 'PSC1',
                 'cert-location-rene-cassin': 'René-Cassin Vocational High School Strasbourg',
@@ -412,8 +496,8 @@ class LanguageSystem {
                 'project-jpo-title': "Open day",
                 
                 // Contact
-                'contact-title': 'Contact me by email',
-                'contact-subtitle': 'Don\'t hesitate to contact me for more information by email',
+                'contact-title': "Get in touch",
+                'contact-subtitle': "Have an internship, work-study position or job in mind? Email me directly or draft your message here.",
                 'contact-email': 'Email',
                 'contact-location': 'Location',
                 'contact-location-value': 'Alsace, France',
@@ -421,17 +505,59 @@ class LanguageSystem {
                 'contact-lastname': 'Last Name',
                 'contact-subject': 'Subject',
                 'contact-message': 'Message',
-                'contact-send': 'Send email',
+                'contact-send': "Open my email app",
                 'contact-fill-all': 'Please fill in all fields.',
                 
                 // Footer
                 'footer-title': 'Daniels.exe',
-                'footer-subtitle': "Software developer",
+                'footer-subtitle': "Software developer<br>Web · Android · Windows · Linux<br>Web · Android · Windows · Linux",
                 'footer-home': 'Home',
                 'footer-contact': 'Contact Me',
                 'footer-secret': 'SECRET'
             },
             de: {
+                'explore': "Profil",
+                'areas': "Angebot",
+                'theme': "Design wechseln",
+                'language': "Sprache wechseln",
+                'close': "Schließen",
+                'prev': "Zurück",
+                'next': "Weiter",
+                'copy': "Adresse kopieren",
+                'copied': "Adresse kopiert",
+                'area-0-0': "Softwareentwicklung",
+                'area-0-1': "Anwendungen · Architektur · Funktionen",
+                'area-0-2': "Ich entwickle Desktopsoftware für Windows und Linux, ergänze Funktionen und pflege bestehenden Code.",
+                'area-0-3': "Bei INA Schaeffler entwickelte ich eine C#- und SQL-Anwendung zur Rückverfolgung von Härteprüfungen.",
+                'area-1-0': "Webentwicklung",
+                'area-1-1': "Frontend · Backend · Fullstack",
+                'area-1-2': "Ich entwickle Websites und Webanwendungen von der Oberfläche bis zur Datenbank.",
+                'area-1-3': "OmniMusique verbindet Kurse, Blog und Shop. Rollen regeln die Verwaltung der Inhalte.",
+                'area-2-0': "Mobile Apps",
+                'area-2-1': "Android · Kotlin · Jetpack Compose",
+                'area-2-2': "Ich entwickle und pflege native Android-Apps.",
+                'area-2-3': "Bei N-Zik arbeite ich an Audiowiedergabe, Navigation und Medienintegration.",
+                'area-3-0': "UX/UI-Design",
+                'area-3-1': "Oberflächen · Prototypen · Nutzererlebnis",
+                'area-3-2': "Ich erstelle Entwürfe und Prototypen in Figma, um Abläufe vor der Umsetzung zu testen.",
+                'area-3-3': "Bei einem Musikplayer achte ich auf die Anordnung der Steuerung und den Zugang zur Warteschlange.",
+                'practice-0': "Android und Mobilgeräte",
+                'practice-0-detail': "Architektur und Wartung von N-Zik. N-Zik Workspace bündelt die Projektwerkzeuge.",
+                'practice-1': "Web und Frontend",
+                'practice-2': "Backend und Desktopsoftware",
+                'practice-2-detail': "MVC-Architektur, API-Entwicklung, Integration von Diensten und Wartung.",
+                'practice-3': "Im Studium",
+                'practice-4': "Datenbanken",
+                'practice-4-detail': "Datenmodellierung, Datenverwaltung und SQL-Abfragen.",
+                'practice-5': "Entwicklungswerkzeuge",
+                'practice-6': "Infrastruktur und Systeme",
+                'practice-6-detail': "Bereitstellung und Wartung selbst gehosteter Dienste in Containern.",
+                'practice-7': "KI-gestützte Entwicklung",
+                'practice-7-detail': "Ich nutze Agenten, Projektregeln und Skills zur Arbeitsplanung und Codeprüfung.",
+                'practice-8': "Entwicklungsmethoden",
+                'practice-8-detail': "Objektorientierte Programmierung, Modularisierung, Refactoring, Optimierung, Debugging und Tests. Versionsverwaltung und Open-Source-Zusammenarbeit mit Git.",
+                'practice-9': "Sprachen",
+                'practice-9-detail': "Französisch fließend · Englisch B2",
                 'mobility': 'Führerschein B · Eigenes Auto',
                 'ai-title': 'KI-gestützte Entwicklung',
                 'ai-practice': 'BMAD · Projektregeln · Agenten',
@@ -448,13 +574,13 @@ class LanguageSystem {
                 'nav-experience': 'Erfahrung',
                 'nav-certifications': 'Zertifizierungen',
                 'nav-projects': 'Projekte',
-                'nav-contact': 'Kontakt',
+                'nav-contact': "Kontakt",
                 
                 // Accueil
-                'home-title': 'Hey, ich bin',
+                'home-title': "Hallo, ich bin",
                 'home-name': 'Daniels Soares',
-                'home-subtitle': 'Softwareentwickler<br>Web · Full-Stack · Anwendungen',
-                'home-description': 'Student im dritten Jahr des BUT MMI im Studiengang Webentwicklung und interaktive digitale Systeme am IUT Haguenau. Ich entwickle Weblösungen, Anwendungen und Softwareprojekte – vom Backend bis zur Benutzeroberfläche.',
+                'home-subtitle': "Softwareentwickler<br>Web · Android · Windows · Linux",
+                'home-description': "Ich studiere im dritten Jahr BUT MMI am IUT de Haguenau. Ich entwickle Web-, Mobil- und Desktopanwendungen und suche ein Praktikum in der Softwareentwicklung.",
                 'home-contact-btn': 'Kontakt',
                 'home-projects-btn': 'Meine Projekte',
                 'home-scroll': 'Nach unten scrollen',
@@ -476,7 +602,7 @@ class LanguageSystem {
                 // À propos
                 'about-title': 'Über mich',
                 'about-subtitle': 'Meine Einführung',
-                'about-description': "Ich suche ein Praktikum und bin auch für ein duales Studium oder eine Stelle offen. Als Hauptentwickler und Maintainer von N-Zik arbeite ich an Audiowiedergabe, Oberfläche und Android-Architektur. Auch Webdienste und Linux interessieren mich.",
+                'about-description': "Ich entwickle Web- und Android-Apps sowie Desktopsoftware für Windows und Linux. Als Hauptentwickler und Maintainer von N-Zik arbeite ich an der Audiowiedergabe und der Oberfläche. Ich bin auch für ein duales Studium oder eine Stelle offen.",
                 'about-projects': 'Projekte',
                 'about-experience': 'Jahr<br/>Erfahrung',
                 'about-cv': 'Lebenslauf',
@@ -486,7 +612,7 @@ class LanguageSystem {
                 
                 // Réalisations
                 'realisations-title': 'Was ich erstellen kann',
-                'realisations-subtitle': 'Meine Erstellungsbereiche',
+                'realisations-subtitle': "Meine Arbeitsbereiche",
                 'dev-title': 'Digitale<br>Entwicklung',
                 'dev-desc': 'Website-Erstellung, Anwendungen und Videospiel-Modding',
                 'design-title': 'Kreatives<br>Design',
@@ -496,7 +622,7 @@ class LanguageSystem {
                 
                 // Compétences
                 'skills-title': 'Meine Fähigkeiten',
-                'skills-subtitle': "Technologien und Praxisbereiche",
+                'skills-subtitle': "Technologien, Werkzeuge und Praxisbereiche",
                 'languages-title': 'Sprachen',
                 'skill-french': 'Französisch',
                 'skill-french-level': 'C2 (Muttersprache)',
@@ -585,9 +711,9 @@ class LanguageSystem {
                 // Certifications
                 'certifications-title': 'Zertifizierungen',
                 'certifications-subtitle': 'Meine Zertifizierungen',
-                'cert-view': 'Zertifizierung anzeigen',
+                'cert-view': "Zertifikat ansehen",
                 'cert-pix-title': 'PIX-Zertifizierung',
-                'cert-cisco-title': 'Cisco Netacad - Cybersecurity Essentials',
+                'cert-cisco-title': "Cisco Networking Academy · Cybersecurity Essentials",
                 'cert-anssi-title': 'Secnum Académie - ANSSI',
                 'cert-psc1-title': 'PSC1',
                 'cert-location-rene-cassin': 'Berufsgymnasium René-Cassin Straßburg',
@@ -626,8 +752,8 @@ class LanguageSystem {
                 'project-jpo-title': "Tag der offenen Tür",
                 
                 // Contact
-                'contact-title': 'Kontaktieren Sie mich per E-Mail',
-                'contact-subtitle': 'Zögern Sie nicht, mich für weitere Informationen per E-Mail zu kontaktieren',
+                'contact-title': "Kontakt",
+                'contact-subtitle': "Sie bieten ein Praktikum, ein duales Studium oder eine Stelle an? Schreiben Sie mir direkt oder bereiten Sie hier eine Nachricht vor.",
                 'contact-email': 'E-Mail',
                 'contact-location': 'Standort',
                 'contact-location-value': 'Elsass, Frankreich',
@@ -635,17 +761,59 @@ class LanguageSystem {
                 'contact-lastname': 'Nachname',
                 'contact-subject': 'Betreff',
                 'contact-message': 'Nachricht',
-                'contact-send': 'E-Mail senden',
+                'contact-send': "E-Mail-Programm öffnen",
                 'contact-fill-all': 'Bitte füllen Sie alle Felder aus.',
                 
                 // Footer
                 'footer-title': 'Daniels.exe',
-                'footer-subtitle': "Softwareentwickler",
+                'footer-subtitle': "Softwareentwickler<br>Web · Android · Windows · Linux<br>Web · Android · Windows · Linux",
                 'footer-home': 'Startseite',
                 'footer-contact': 'Kontakt',
                 'footer-secret': 'GEHEIM'
             },
             es: {
+                'explore': "Perfil",
+                'areas': "Servicios",
+                'theme': "Cambiar tema",
+                'language': "Cambiar idioma",
+                'close': "Cerrar",
+                'prev': "Anterior",
+                'next': "Siguiente",
+                'copy': "Copiar dirección",
+                'copied': "Dirección copiada",
+                'area-0-0': "Desarrollo de software",
+                'area-0-1': "Aplicaciones · Arquitectura · Funciones",
+                'area-0-2': "Desarrollo software de escritorio para Windows y Linux, añado funciones y mantengo el código.",
+                'area-0-3': "En INA Schaeffler desarrollé una aplicación en C# y SQL para registrar los controles de dureza.",
+                'area-1-0': "Desarrollo web",
+                'area-1-1': "Front-end · Back-end · Full-stack",
+                'area-1-2': "Creo sitios y aplicaciones web desde la interfaz hasta la base de datos.",
+                'area-1-3': "OmniMusique reúne cursos, un blog y una tienda. Los roles controlan la gestión de contenidos.",
+                'area-2-0': "Aplicaciones móviles",
+                'area-2-1': "Android · Kotlin · Jetpack Compose",
+                'area-2-2': "Desarrollo y mantengo aplicaciones nativas para Android.",
+                'area-2-3': "En N-Zik trabajo en la reproducción de audio, la navegación y la integración multimedia.",
+                'area-3-0': "Diseño UX/UI",
+                'area-3-1': "Interfaces · Prototipos · Experiencia de usuario",
+                'area-3-2': "Preparo diseños y prototipos en Figma para probar los flujos antes de implementar las pantallas.",
+                'area-3-3': "En un reproductor musical, estudio la ubicación de los controles y el acceso a la cola.",
+                'practice-0': "Android y móvil",
+                'practice-0-detail': "Arquitectura y mantenimiento de N-Zik. N-Zik Workspace reúne las herramientas del proyecto.",
+                'practice-1': "Web y front-end",
+                'practice-2': "Back-end y escritorio",
+                'practice-2-detail': "Arquitectura MVC, desarrollo de API, integración de servicios y mantenimiento.",
+                'practice-3': "En el IUT",
+                'practice-4': "Bases de datos",
+                'practice-4-detail': "Modelado de datos, gestión y consultas SQL.",
+                'practice-5': "Herramientas de desarrollo",
+                'practice-6': "Infraestructura y sistemas",
+                'practice-6-detail': "Despliegue y mantenimiento de servicios autoalojados en contenedores.",
+                'practice-7': "Desarrollo asistido por IA",
+                'practice-7-detail': "Uso agentes, reglas del proyecto y habilidades específicas para organizar el trabajo y revisar el código.",
+                'practice-8': "Métodos de desarrollo",
+                'practice-8-detail': "Programación orientada a objetos, modularización, refactorización, optimización, depuración y pruebas. Control de versiones y colaboración de código abierto con Git.",
+                'practice-9': "Idiomas",
+                'practice-9-detail': "Francés fluido · Inglés B2",
                 'mobility': 'Permiso B · Vehículo propio',
                 'ai-title': 'Desarrollo asistido por IA',
                 'ai-practice': 'BMAD · Reglas de proyecto · Agentes',
@@ -662,13 +830,13 @@ class LanguageSystem {
                 'nav-experience': 'Experiencia',
                 'nav-certifications': 'Certificaciones',
                 'nav-projects': 'Proyectos',
-                'nav-contact': 'Contáctame',
+                'nav-contact': "Contacto",
                 
                 // Accueil
-                'home-title': 'Hola, soy',
+                'home-title': "Hola, soy",
                 'home-name': 'Daniels Soares',
-                'home-subtitle': 'Desarrollador de software<br>Web · Full-stack · Aplicaciones',
-                'home-description': 'Estudiante de tercer año del BUT MMI, especialidad en Desarrollo web y dispositivos digitales interactivos en el IUT de Haguenau. Desarrollo soluciones web, aplicaciones y proyectos de software, desde el back-end hasta las interfaces.',
+                'home-subtitle': "Desarrollador de software<br>Web · Android · Windows · Linux",
+                'home-description': "Curso el tercer año del BUT MMI en el IUT de Haguenau. Desarrollo aplicaciones web, móviles y de escritorio y busco prácticas en desarrollo de software.",
                 'home-contact-btn': 'Contáctame',
                 'home-projects-btn': 'Mis Proyectos',
                 'home-scroll': 'Desplázate hacia abajo',
@@ -690,7 +858,7 @@ class LanguageSystem {
                 // À propos
                 'about-title': 'Acerca de',
                 'about-subtitle': 'Mi introducción',
-                'about-description': "Busco prácticas y estoy abierto a la formación dual o a un empleo. Como desarrollador principal y responsable del mantenimiento de N-Zik, trabajo en la reproducción de audio, la interfaz y la arquitectura Android. También desarrollo servicios web y uso Linux.",
+                'about-description': "Desarrollo aplicaciones web y Android y software de escritorio para Windows y Linux. Como desarrollador principal y responsable del mantenimiento de N-Zik, trabajo en el audio y la interfaz. También estoy abierto a la formación dual o a un empleo.",
                 'about-projects': 'Proyectos',
                 'about-experience': 'año<br/>de experiencia',
                 'about-cv': 'CV',
@@ -700,7 +868,7 @@ class LanguageSystem {
                 
                 // Réalisations
                 'realisations-title': 'Lo que puedo crear',
-                'realisations-subtitle': 'Mis dominios de creación',
+                'realisations-subtitle': "Mis áreas de trabajo",
                 'dev-title': 'Desarrollo<br>Digital',
                 'dev-desc': 'Creación de sitios web, aplicaciones y modding de videojuegos',
                 'design-title': 'Diseño<br>Creativo',
@@ -710,7 +878,7 @@ class LanguageSystem {
                 
                 // Compétences
                 'skills-title': 'Mis Habilidades',
-                'skills-subtitle': "Tecnologías y ámbitos de práctica",
+                'skills-subtitle': "Tecnologías, herramientas y ámbitos de práctica",
                 'languages-title': 'Idiomas',
                 'skill-french': 'Francés',
                 'skill-french-level': 'C2 (Idioma nativo)',
@@ -799,9 +967,9 @@ class LanguageSystem {
                 // Certifications
                 'certifications-title': 'Certificaciones',
                 'certifications-subtitle': 'Mis Certificaciones',
-                'cert-view': 'Ver Certificación',
+                'cert-view': "Ver certificado",
                 'cert-pix-title': 'Certificación PIX',
-                'cert-cisco-title': 'Cisco Netacad - Cybersecurity Essentials',
+                'cert-cisco-title': "Cisco Networking Academy · Cybersecurity Essentials",
                 'cert-anssi-title': 'Academia Secnum - ANSSI',
                 'cert-psc1-title': 'PSC1',
                 'cert-location-rene-cassin': 'Liceo Profesional René-Cassin de Estrasburgo',
@@ -840,8 +1008,8 @@ class LanguageSystem {
                 'project-jpo-title': "Jornada de puertas abiertas",
                 
                 // Contact
-                'contact-title': 'Contáctame por email',
-                'contact-subtitle': 'No dudes en contactarme para más información por email',
+                'contact-title': "Contacto",
+                'contact-subtitle': "¿Ofreces prácticas, formación dual o empleo? Escríbeme directamente o prepara tu mensaje aquí.",
                 'contact-email': 'Email',
                 'contact-location': 'Ubicación',
                 'contact-location-value': 'Alsacia, Francia',
@@ -849,12 +1017,12 @@ class LanguageSystem {
                 'contact-lastname': 'Apellido',
                 'contact-subject': 'Asunto',
                 'contact-message': 'Mensaje',
-                'contact-send': 'Enviar email',
+                'contact-send': "Abrir mi correo",
                 'contact-fill-all': 'Por favor completa todos los campos.',
                 
                 // Footer
                 'footer-title': 'Daniels.exe',
-                'footer-subtitle': "Desarrollador de software",
+                'footer-subtitle': "Desarrollador de software<br>Web · Android · Windows · Linux<br>Web · Android · Windows · Linux",
                 'footer-home': 'Inicio',
                 'footer-contact': 'Contáctame',
                 'footer-secret': 'SECRETO'
@@ -891,32 +1059,11 @@ class LanguageSystem {
     }
     
     setupEventListeners() {
-        const languageButton = document.getElementById('language-button');
-        const languageOptions = document.getElementById('language-options');
-
-        if (languageButton && languageOptions) {
-            languageButton.addEventListener('click', (event) => {
-                event.stopPropagation();
-                languageOptions.classList.toggle('show');
-            });
-
-            document.addEventListener('click', (event) => {
-                if (!languageButton.contains(event.target) && !languageOptions.contains(event.target)) {
-                    languageOptions.classList.remove('show');
-                }
-            });
-
-            languageOptions.addEventListener('click', (event) => {
-                if (event.target.classList.contains('language-option')) {
-                    event.preventDefault();
-                    const langCode = event.target.getAttribute('data-lang');
-                    this.changeLanguage(langCode);
-                    languageOptions.classList.remove('show');
-                }
-            });
-        }
+        document.querySelectorAll('#languages [data-lang]').forEach(button => {
+            button.addEventListener('click', () => this.changeLanguage(button.dataset.lang));
+        });
     }
-    
+
     changeLanguage(langCode) {
         if (this.translations[langCode]) {
             this.currentLanguage = langCode;
@@ -953,29 +1100,15 @@ class LanguageSystem {
     }
     
     updateSpecificElements() {
-        // Mettre à jour les titres de sections
-        const sectionTitles = document.querySelectorAll('.section__title');
-        const sectionSubtitles = document.querySelectorAll('.section__subtitle');
-        
-        // Titres de sections
-        if (sectionTitles[0]) sectionTitles[0].textContent = this.translations[this.currentLanguage]['about-title'];
-        if (sectionTitles[1]) sectionTitles[1].textContent = this.translations[this.currentLanguage]['realisations-title'];
-        if (sectionTitles[2]) sectionTitles[2].textContent = this.translations[this.currentLanguage]['skills-title'];
-        if (sectionTitles[3]) sectionTitles[3].textContent = this.translations[this.currentLanguage]['education-title'];
-        if (sectionTitles[4]) sectionTitles[4].textContent = this.translations[this.currentLanguage]['experience-title'];
-        if (sectionTitles[5]) sectionTitles[5].textContent = this.translations[this.currentLanguage]['certifications-title'];
-        if (sectionTitles[6]) sectionTitles[6].textContent = this.translations[this.currentLanguage]['projects-title'];
-        if (sectionTitles[7]) sectionTitles[7].textContent = this.translations[this.currentLanguage]['contact-title'];
-        
-        // Sous-titres de sections
-        if (sectionSubtitles[0]) sectionSubtitles[0].textContent = this.translations[this.currentLanguage]['about-subtitle'];
-        if (sectionSubtitles[1]) sectionSubtitles[1].textContent = this.translations[this.currentLanguage]['realisations-subtitle'];
-        if (sectionSubtitles[2]) sectionSubtitles[2].textContent = this.translations[this.currentLanguage]['skills-subtitle'];
-        if (sectionSubtitles[3]) sectionSubtitles[3].textContent = this.translations[this.currentLanguage]['certifications-subtitle'];
-        if (sectionSubtitles[4]) sectionSubtitles[4].textContent = this.translations[this.currentLanguage]['projects-subtitle'];
-        if (sectionSubtitles[5]) sectionSubtitles[5].textContent = this.translations[this.currentLanguage]['contact-subtitle'];
+        document.documentElement.lang = this.currentLanguage;
+        const lang = document.querySelector('#languages [data-lang="' + this.currentLanguage + '"]');
+        document.getElementById('current-lang').textContent = lang.textContent;
+        document.querySelectorAll('[data-label]').forEach(el => {
+            el.setAttribute('aria-label', this.translateText(el.dataset.label));
+        });
+        document.dispatchEvent(new Event('portfolio:language'));
     }
-    
+
     addTransitionEffect() {
         // Ajouter une classe pour l'animation de transition
         document.body.classList.add('language-transition');

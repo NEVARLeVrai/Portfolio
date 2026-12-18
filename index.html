@@ -7,21 +7,17 @@
 
     <meta property="og:site_name" content="Daniels Soares · Développeur logiciel">
     <meta property="og:title" content="Daniels Soares · Développeur logiciel">
-    <meta property="og:description" content="Mon portfolio">
+    <meta property="og:description" content="Développeur logiciel · Web, Android et applications de bureau pour Windows et Linux">
     <meta property="og:url" content="https://daniels-soares67-portfolio.vercel.app/">
     <meta property="og:image" content="https://daniels-soares67-portfolio.vercel.app/assets/img/profile.webp">
-    <link rel="icon" href="https://daniels-soares67-portfolio.vercel.app/assets/img/profile.ico">
+    <link rel="icon" href="assets/keyline/code-panel.svg">
     <title>Daniels Soares · Développeur logiciel</title>
 
 
     <link rel="stylesheet" href="assets/swiper-bundle.min.css" />
 
     <link rel="stylesheet" href="assets/newcss.css" />
-    <link
-      rel="stylesheet"
-      href="https://unicons.iconscout.com/release/v4.0.8/css/line.css"
-    />
-    
+    <link rel="stylesheet" href="assets/interface.css">
     <!-- Vercel Web Analytics -->
     <script>
       window.va = window.va || function () { 
@@ -32,75 +28,36 @@
   </head>
 
   <body oncontextmenu="return false">
-    <header class="header" id="header">
-      <nav class="nav container">
-        <div class="nav-background"></div>
-
-        <div class="nav__menu" id="nav-menu">
-          <ul class="nav__list grid">
-            <li class="nav__item">
-              <a href="#Accueil" class="nav__link active-link">
-                <i class="uil uil-estate nav__icon"></i><span data-translate="nav-home">Accueil</span>
-              </a>
-            </li>
-            <li class="nav__item">
-              <a href="#À-propos" class="nav__link">
-                <i class="uil uil-user nav__icon"></i><span data-translate="nav-about">À propos</span>
-              </a>
-            </li>
-            <li class="nav__item">
-              <a href="#Compétences" class="nav__link">
-                <i class="uil uil-file-alt nav__icon"></i><span data-translate="nav-skills">Compétences</span>
-              </a>
-            </li>
-            <li class="nav__item">
-              <a href="#Formations" class="nav__link">
-                <i class="uil uil-briefcase-alt nav__icon"></i><span data-translate="nav-education">Formations</span>
-              </a>
-            </li>
-            <li class="nav__item">
-              <a href="#Expériences" class="nav__link">
-                <i class="uil uil-graduation-cap nav__icon"></i><span data-translate="nav-experience">Expériences</span>
-              </a>
-            </li>
-            <li class="nav__item">
-              <a href="#Certifications" class="nav__link">
-                <i class="uil uil-award nav__icon"></i><span data-translate="nav-certifications">Certifications</span>
-              </a>
-            </li>
-            <li class="nav__item">
-              <a href="#Projets" class="nav__link">
-                <i class="uil uil-scenery nav__icon"></i><span data-translate="nav-projects">Projets</span>
-              </a>
-            </li>
-            <li class="nav__item">
-              <a href="#Me-Contacter" class="nav__link">
-                <i class="uil uil-message nav__icon"></i><span data-translate="nav-contact">Me Contacter</span>
-              </a>
-            </li>
-          </ul>
-          <i class="uil uil-times nav__close" id="nav-close"></i>
-        </div>
-        <div class="nav__btns">
-          <!-- Bouton de changement de thème -->
-          <i class="uil uil-moon change-theme" id="theme-button"></i>
-
-          <!-- Bouton de changement de langue -->
-          <div class="language-selector-container">
-            <i class="uil uil-globe" id="language-button"></i>
-            <div class="language-options" id="language-options">
-              <a href="#" class="language-option" data-lang="fr">FR</a>
-              <a href="#" class="language-option" data-lang="en">EN</a>
-              <a href="#" class="language-option" data-lang="de">DE</a>
-              <a href="#" class="language-option" data-lang="es">ES</a>
-            </div>
+    <header class="site-header" id="header">
+      <a class="brand" href="#Accueil"><img src="assets/img/moi.webp" width="36" height="36" alt="Daniels Soares"><b>Daniels Soares</b></a>
+      <nav class="header-nav">
+        <a href="#Accueil" class="home-text" data-translate="nav-home">Accueil</a>
+        <div class="popover">
+          <button type="button" aria-controls="sections" aria-expanded="false"><span data-translate="explore">Parcours</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></button>
+          <div class="section-dropdown" id="sections" inert>
+            <a href="#À-propos" data-translate="nav-about">À propos</a>
+            <a href="#Réalisations" data-translate="areas">Réalisations</a>
+            <a href="#Compétences" data-translate="nav-skills">Compétences</a>
+            <a href="#Formations" data-translate="nav-education">Formations</a>
+            <a href="#Expériences" data-translate="nav-experience">Expériences</a>
+            <a href="#Certifications" data-translate="nav-certifications">Certifications</a>
           </div>
         </div>
-
-        <div class="nav__toggle" id="nav-toggle">
-          <i class="uil uil-apps"></i>
-        </div>
+        <a href="#Projets" data-translate="nav-projects">Projets</a>
+        <a href="#Me-Contacter" data-translate="nav-contact">Contact</a>
       </nav>
+      <div class="right-icons">
+        <button id="theme-button" type="button" data-label="theme" aria-label="Changer de thème"><i aria-hidden="true" class="keyline kl-sun"></i></button>
+        <div class="popover">
+          <button type="button" aria-label="Changer de langue" data-label="language" aria-controls="languages" aria-expanded="false"><i aria-hidden="true" class="keyline kl-globe"></i><span id="current-lang">Français</span></button>
+          <div id="languages" class="section-dropdown" inert>
+            <button type="button" data-lang="fr">Français</button>
+            <button type="button" data-lang="en">English</button>
+            <button type="button" data-lang="de">Deutsch</button>
+            <button type="button" data-lang="es">Español</button>
+          </div>
+        </div>
+      </div>
     </header>
     <!-- main-->
 
@@ -124,17 +81,17 @@
               <a
                 href="https://github.com/NEVARLeVrai"
                 target="_blank"
-                class="home__social-icon"
+                aria-label="GitHub" class="home__social-icon github"
               >
-                <i class="uil uil-github-alt home__icon"></i>
+                <i aria-hidden="true" class="keyline kl-github home__icon"></i>
               </a>
 
               <a
               href="https://www.linkedin.com/in/daniels-soares67/"
               target="_blank"
-              class="home__social-icon"
+              aria-label="LinkedIn" class="home__social-icon linkedin"
             >
-              <i class="uil uil-linkedin-alt home__icon"></i>
+              <i aria-hidden="true" class="keyline kl-linkedin home__icon"></i>
             </a>  
             </div>
             <div class="home__img">
@@ -170,25 +127,25 @@
             </div>
             <div class="home__data">
               <h1 class="home__title">
-                <span data-translate="home-title">Hey, Je suis</span> <br><span class="highlight">Daniels Soares</span>
+                <span data-translate="home-title">Bonjour, je suis</span> <br><span class="highlight">Daniels Soares</span>
               </h1>
               <br>
               
               <h3 class="home__subtitle">
-                <span class="typing" data-translate="home-subtitle">Développeur logiciel<br>Web · Full-stack · Applications</span>
+                <span class="typing" data-translate="home-subtitle">Développeur logiciel<br>Web · Android · Windows · Linux</span>
               </h3>
               
               <p class="home__description">
-                <span class="typing-2" data-translate="home-description">Étudiant en 3e année de BUT MMI, parcours Développement web et dispositifs interactifs à l’IUT de Haguenau. Je développe des solutions web, des applications et des projets logiciels, du back-end aux interfaces.</span>
+                <span class="typing-2" data-translate="home-description">En 3e année de BUT MMI à l’IUT de Haguenau, je développe des applications web, mobiles et de bureau. Je recherche un stage en développement logiciel.</span>
               </p>
               
               <div class="home__buttons">
                 <a href="#Me-Contacter" class="button button--flex button--small portfolio__button">
-                  <span data-translate="home-contact-btn">Me Contacter</span> <i class="uil uil-message button__icon"></i>
+                  <span data-translate="home-contact-btn">Me Contacter</span> <i aria-hidden="true" class="keyline kl-send button__icon"></i>
                 </a>
-                
+
                 <a href="#Projets" class="button button--flex button--small portfolio__button">
-                  <span data-translate="home-projects-btn">Mes Projets</span> <i class="uil uil-arrow-right button__icon"></i>
+                  <span data-translate="home-projects-btn">Mes Projets</span> <i aria-hidden="true" class="keyline kl-arrow-right button__icon"></i>
                 </a>
               </div>
             </div>
@@ -196,9 +153,9 @@
 
           <div class="home__scroll">
             <a href="#À-propos" class="home__scroll-button button--flex">
-              <i class="uil uil-mouse-alt home__scroll-mouse"></i>
+              <i aria-hidden="true" class="keyline kl-mouse home__scroll-mouse"></i>
               <span class="home__scroll-name" data-translate="home-scroll">Scrollez vers le bas</span>
-              <i class="uil uil-arrow-down home__scroll-arrow"></i>
+              <i aria-hidden="true" class="keyline kl-arrow-down home__scroll-arrow"></i>
             </a>
           </div>
         </div>
@@ -217,7 +174,7 @@
           <div class="about__img"><i aria-hidden="true" class="keyline kl-code-panel"></i></div>
 
           <div class="about__data">
-            <p class="about__description" data-translate="about-description">Je recherche un stage et reste ouvert à une alternance ou à un emploi. Développeur principal et mainteneur de N-Zik, je travaille sur la lecture audio, l’interface et l’architecture Android. J’aime aussi concevoir des services web et travailler sous Linux.</p>
+            <p class="about__description" data-translate="about-description">Je conçois des applications web et Android ainsi que des logiciels de bureau pour Windows et Linux. Développeur principal et mainteneur de N-Zik, je travaille sur la lecture audio et l’interface du lecteur. Je suis aussi ouvert à une alternance ou à un emploi.</p>
 
             <a class="button button--flex" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1glNtnyar1Ll7NDn7uW5zG9CCCmBWKrn5/view">
               <i aria-hidden="true" class="keyline kl-file-text"></i>
@@ -234,75 +191,59 @@
           <h2 class="section__title" data-translate="realisations-title">Ce que je peux réaliser</h2>
           <span class="section__subtitle" data-translate="realisations-subtitle">Mes domaines de création</span>
 
-          <div class="realisations__container container grid">
-            <!-- Développement -->
-            <div class="realisations__content">
-              <div class="realisations__card">
-                <img src="assets/img/digital.webp" alt="Développement" class="realisations__card-bg services__button button--link" data-translate="alt-dev">
-                <div>
-                  <i class="uil uil-code-branch realisations__icon"></i>
-                  <h3 class="realisations__title" data-translate="dev-title">Développement<br>Digital</h3>
-                </div>
+          <div class="capabilities">
+            <button type="button" class="capability" aria-haspopup="dialog" aria-controls="area-0">
+              <img src="assets/img/resto.jpg" alt="" loading="lazy">
+              <i aria-hidden="true" class="keyline kl-app-window"></i><i aria-hidden="true" class="keyline kl-arrow-up-right"></i>
+              <strong data-translate="area-0-0">Développement logiciel</strong><span data-translate="area-0-1">Applications · Architecture · Fonctionnalités</span>
+            </button>
+            <dialog id="area-0" aria-labelledby="heading-0">
+              <div class="dialog-body">
+                <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i aria-hidden="true" class="keyline kl-x"></i></button><i aria-hidden="true" class="keyline kl-app-window"></i>
+                <h3 id="heading-0" data-translate="area-0-0">Développement logiciel</h3>
+                <p data-translate="area-0-2">Je développe des logiciels de bureau pour Windows et Linux. Je conçois de nouvelles fonctionnalités et je fais évoluer le code existant.</p>
+                <p data-translate="area-0-3">Chez INA Schaeffler, j’ai développé une application de traçabilité des contrôles de dureté en C# et SQL.</p>
               </div>
-              <div class="services__modal">
-                <div class="services__modal-content">
-                  <h4 class="services__modal-title" data-translate="dev-title">Développement Digital</h4>
-                  <i class="uil uil-times services__modal-close"></i>
-                  <ul class="services__modal-services grid">
-                    <li class="services__modal-service">
-                      <i class="uil uil-check-circle services__modal-icon"></i>
-                      <p data-translate="dev-desc">Création de sites web, applications et modding de jeu vidéo</p>
-                    </li>
-                  </ul>
-                </div>
+            </dialog>
+            <button type="button" class="capability" aria-haspopup="dialog" aria-controls="area-1">
+              <img src="assets/img/sae.jpg" alt="" loading="lazy">
+              <i aria-hidden="true" class="keyline kl-globe"></i><i aria-hidden="true" class="keyline kl-arrow-up-right"></i>
+              <strong data-translate="area-1-0">Développement web</strong><span data-translate="area-1-1">Front-end · Back-end · Full-stack</span>
+            </button>
+            <dialog id="area-1" aria-labelledby="heading-1">
+              <div class="dialog-body">
+                <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i aria-hidden="true" class="keyline kl-x"></i></button><i aria-hidden="true" class="keyline kl-globe"></i>
+                <h3 id="heading-1" data-translate="area-1-0">Développement web</h3>
+                <p data-translate="area-1-2">Je réalise des sites et des applications web, de l’interface à la base de données.</p>
+                <p data-translate="area-1-3">OmniMusique réunit des cours, un blog et une boutique. Les rôles déterminent qui peut gérer les contenus.</p>
               </div>
-            </div>
-
-            <!-- Design -->
-            <div class="realisations__content">
-              <div class="realisations__card">
-                <img src="assets/img/design.webp" alt="Design" class="realisations__card-bg services__button button--link" data-translate="alt-design">
-                <div>
-                  <i class="uil uil-palette realisations__icon"></i>
-                  <h3 class="realisations__title" data-translate="design-title">Design<br>Créatif</h3>
-                </div>
+            </dialog>
+            <button type="button" class="capability" aria-haspopup="dialog" aria-controls="area-2">
+              <span class="phones"><img src="assets/img/library.webp" alt=""><img src="assets/img/mobile.webp" alt=""><img src="assets/img/player.webp" alt=""></span>
+              <i aria-hidden="true" class="keyline kl-smartphone"></i><i aria-hidden="true" class="keyline kl-arrow-up-right"></i>
+              <strong data-translate="area-2-0">Applications mobiles</strong><span data-translate="area-2-1">Android · Kotlin · Jetpack Compose</span>
+            </button>
+            <dialog id="area-2" aria-labelledby="heading-2">
+              <div class="dialog-body">
+                <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i aria-hidden="true" class="keyline kl-x"></i></button><i aria-hidden="true" class="keyline kl-smartphone"></i>
+                <h3 id="heading-2" data-translate="area-2-0">Applications mobiles</h3>
+                <p data-translate="area-2-2">Je développe des applications Android natives et j’assure leur maintenance.</p>
+                <p data-translate="area-2-3">Sur N-Zik, je travaille sur le lecteur audio, la navigation et l’intégration des composants multimédias.</p>
               </div>
-              <div class="services__modal">
-                <div class="services__modal-content">
-                  <h4 class="services__modal-title" data-translate="design-title">Design Créatif</h4>
-                  <i class="uil uil-times services__modal-close"></i>
-                  <ul class="services__modal-services grid">
-                    <li class="services__modal-service">
-                      <i class="uil uil-check-circle services__modal-icon"></i>
-                      <p data-translate="design-desc">Design graphique, affiches & visuels pour événements, branding / logo</p>
-                    </li>
-                  </ul>
-                </div>
+            </dialog>
+            <button type="button" class="capability" aria-haspopup="dialog" aria-controls="area-3">
+              <img src="assets/img/ui.webp" alt="" loading="lazy">
+              <i aria-hidden="true" class="keyline kl-panels-top-left"></i><i aria-hidden="true" class="keyline kl-arrow-up-right"></i>
+              <strong data-translate="area-3-0">Design UX/UI</strong><span data-translate="area-3-1">Interfaces · Prototypage · Expérience utilisateur</span>
+            </button>
+            <dialog id="area-3" aria-labelledby="heading-3">
+              <div class="dialog-body">
+                <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i aria-hidden="true" class="keyline kl-x"></i></button><i aria-hidden="true" class="keyline kl-panels-top-left"></i>
+                <h3 id="heading-3" data-translate="area-3-0">Design UX/UI</h3>
+                <p data-translate="area-3-2">Je prépare des maquettes et des prototypes dans Figma pour tester les parcours avant de développer les écrans.</p>
+                <p data-translate="area-3-3">Pour un lecteur musical, je réfléchis notamment à la place des commandes et à l’accès à la file d’attente.</p>
               </div>
-            </div>
-
-            <!-- UX/UI -->
-            <div class="realisations__content">
-              <div class="realisations__card">
-                <img src="assets/img/UI-UX.webp" alt="UX/UI" class="realisations__card-bg services__button button--link" data-translate="alt-uiux">
-                <div>
-                  <i class="uil uil-browser realisations__icon"></i>
-                  <h3 class="realisations__title" data-translate="uiux-title">UX/UI Design</h3>
-                </div>
-              </div>
-              <div class="services__modal">
-                <div class="services__modal-content">
-                  <h4 class="services__modal-title" data-translate="uiux-title">UX/UI Design</h4>
-                  <i class="uil uil-times services__modal-close"></i>
-                  <ul class="services__modal-services grid">
-                    <li class="services__modal-service">
-                      <i class="uil uil-check-circle services__modal-icon"></i>
-                      <p data-translate="uiux-desc">Conception d'interfaces utilisateur intuitives, expérience utilisateur optimisée, prototypage et wireframing, design responsive et adaptatif</p>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
+            </dialog>
           </div>
         </section>
 
@@ -311,15 +252,49 @@
       <section class="skills section" id="Compétences">
         <br><br>
         <h2 class="section__title" data-translate="skills-title">Mes compétences</h2>
-        <span class="section__subtitle" data-translate="skills-subtitle">Technologies et domaines de pratique</span>
+        <span class="section__subtitle" data-translate="skills-subtitle">Technologies, outils et domaines de pratique</span>
 
-        <div class="skill-grid container grid">
-          <article><i aria-hidden="true" class="keyline kl-smartphone"></i><h3>Android</h3><p>Kotlin · Jetpack Compose · Android Studio<br>N-Zik · Open source</p></article>
-          <article><i aria-hidden="true" class="keyline kl-code-xml"></i><h3 data-translate="web-title">Web et back-end</h3><p>HTML · CSS · JavaScript · PHP · Twig<br>C# / .NET · Python · SQL Server · MySQL</p></article>
-          <article><i aria-hidden="true" class="keyline kl-graduation-cap"></i><h3 data-translate="learning">En formation à l’IUT</h3><p>Symfony · Tailwind CSS</p></article>
-          <article><i aria-hidden="true" class="keyline kl-server"></i><h3 data-translate="tools-title">Outils et infrastructure</h3><p>Linux · Docker · Git · GitHub · VirtualBox<br>VS Code · Figma · WordPress · Office</p></article>
-          <article><i aria-hidden="true" class="keyline kl-brain-circuit"></i><h3 data-translate="ai-title">Développement assisté par IA</h3><p data-translate="ai-practice">BMAD · Règles de projet · Agents</p></article>
-          <article><i aria-hidden="true" class="keyline kl-language"></i><h3 data-translate="languages-title">Langues</h3><p><span data-translate="skill-french">Français</span> · <span data-translate="skill-english">Anglais</span> B2</p></article>
+        <div class="skills-list">
+          <details>
+            <summary><i aria-hidden="true" class="keyline kl-smartphone"></i><span data-translate="practice-0">Android et mobile</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <div class="practice"><p>Kotlin · Jetpack Compose · Android Studio<br>Media3 / ExoPlayer · MediaCodec · FFmpeg · Protobuf</p><p data-translate="practice-0-detail">Architecture et maintenance de N-Zik. N-Zik Workspace regroupe les outils du projet.</p></div>
+          </details>
+          <details>
+            <summary><i aria-hidden="true" class="keyline kl-code-xml"></i><span data-translate="practice-1">Web et front-end</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <div class="practice"><p>HTML5 · CSS3 · JavaScript · PHP · Twig · WordPress</p></div>
+          </details>
+          <details>
+            <summary><i aria-hidden="true" class="keyline kl-app-window"></i><span data-translate="practice-2">Back-end et logiciels de bureau</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <div class="practice"><p>Windows · Linux · C# / .NET · Python · PHP · JavaScript</p><p data-translate="practice-2-detail">Architecture MVC, développement d’API, intégration de services et maintenance.</p></div>
+          </details>
+          <details>
+            <summary><i aria-hidden="true" class="keyline kl-graduation-cap"></i><span data-translate="practice-3">En formation à l’IUT</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <div class="practice"><p>Symfony · Tailwind CSS</p></div>
+          </details>
+          <details>
+            <summary><i aria-hidden="true" class="keyline kl-database"></i><span data-translate="practice-4">Bases de données</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <div class="practice"><p>SQL · MySQL · Microsoft SQL Server</p><p data-translate="practice-4-detail">Modélisation, gestion de données et écriture de requêtes SQL.</p></div>
+          </details>
+          <details>
+            <summary><i aria-hidden="true" class="keyline kl-laptop"></i><span data-translate="practice-5">Outils de développement</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <div class="practice"><p>Git · GitHub · VS Code · Android Studio · Figma · VirtualBox · Microsoft Office</p></div>
+          </details>
+          <details>
+            <summary><i aria-hidden="true" class="keyline kl-server"></i><span data-translate="practice-6">Infrastructure et systèmes</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <div class="practice"><p>Linux (Debian, CachyOS) · Windows · Docker · Docker Desktop · Dockge · Nginx Proxy Manager · CasaOS</p><p data-translate="practice-6-detail">Déploiement et maintenance de services auto-hébergés en conteneurs.</p><p>Jellyfin · Nextcloud AIO · AdGuard Home · WireGuard / WG-Easy · Uptime Kuma</p></div>
+          </details>
+          <details>
+            <summary><i aria-hidden="true" class="keyline kl-brain-circuit"></i><span data-translate="practice-7">Développement assisté par IA</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <div class="practice"><p>BMAD · OpenCode · Gemini · AGENTS.md</p><p data-translate="practice-7-detail">J’utilise des agents, des règles de projet et des compétences spécialisées pour structurer le travail et relire le code.</p></div>
+          </details>
+          <details>
+            <summary><i aria-hidden="true" class="keyline kl-git-branch"></i><span data-translate="practice-8">Méthodes de développement</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <div class="practice"><p data-translate="practice-8-detail">Programmation orientée objet, modularisation, refactoring, optimisation, débogage et tests. Gestion des versions et collaboration open source avec Git.</p></div>
+          </details>
+          <details>
+            <summary><i aria-hidden="true" class="keyline kl-language"></i><span data-translate="practice-9">Langues</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <div class="practice"><p data-translate="practice-9-detail">Français courant · Anglais B2</p></div>
+          </details>
         </div>
       </section>
 
@@ -453,12 +428,16 @@
 
     <!--=================== Certification ===================-->
     <section class="portfolio section" id="Certifications">
-      <br><br>
-      <h2 class="section__title" data-translate="certifications-title">Certifications</h2>
-      <span class="section__subtitle" data-translate="certifications-subtitle">Mes Certifications</span>
-
-      <div class="portfolio__container container swiper-container">
-        <div class="swiper-wrapper">
+      <div class="gallery">
+        <div class="gallery-head">
+          <h2 class="section__title" data-translate="certifications-title">Certifications</h2>
+          <div class="gallery-nav">
+            <output aria-live="polite"></output><button type="button" class="icon-action" data-label="prev" aria-label="Précédent"><i aria-hidden="true" class="keyline kl-arrow-left"></i></button><button type="button" class="icon-action" data-label="next" aria-label="Suivant"><i aria-hidden="true" class="keyline kl-arrow-right"></i></button>
+          </div>
+        </div>
+        <div class="gallery-index"></div>
+        <div class="portfolio__container swiper-container">
+          <div class="swiper-wrapper">
 
           <!-- ------------------------portfollio 4-------------------- -->
           <div class="portfolio__content grid swiper-slide">
@@ -471,8 +450,8 @@
                 class="button button--flex button--small portfolio__button"
                 target="_blank"
               >
-                <span data-translate="cert-view">Voir la Certification</span>
-                <i class="uil uil-external-link-alt button__icon"></i>
+                <span data-translate="cert-view">Voir le certificat</span>
+                <i aria-hidden="true" class="keyline kl-arrow-up-right button__icon"></i>
               </a>
             </div>
           </div>
@@ -487,8 +466,8 @@
                 class="button button--flex button--small portfolio__button"
                 target="_blank"
               >
-                <span data-translate="cert-view">Voir la Certification</span>
-                <i class="uil uil-external-link-alt button__icon"></i>
+                <span data-translate="cert-view">Voir le certificat</span>
+                <i aria-hidden="true" class="keyline kl-arrow-up-right button__icon"></i>
               </a>
             </div>
           </div>
@@ -505,8 +484,8 @@
                 class="button button--flex button--small portfolio__button"
                 target="_blank"
               >
-                <span data-translate="cert-view">Voir la Certification</span>
-                <i class="uil uil-external-link-alt button__icon"></i>
+                <span data-translate="cert-view">Voir le certificat</span>
+                <i aria-hidden="true" class="keyline kl-arrow-up-right button__icon"></i>
               </a>
             </div>
           </div>
@@ -517,28 +496,11 @@
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="cert-psc1-title">PSC1</h3>
               <p class="portfolio__description"><span data-translate="cert-location-soufflenheim">Collège Albert Camus Soufflenheim</span><Br><span data-translate="cert-obtained-in">Obtenu en</span> 2020</p>
-              <a
-                href=""
-                class="button button--flex button--small portfolio__button"
-                target="_blank"
-              >
-                <span data-translate="cert-under-construction">Under Construction</span>
-                <i class="uil uil-external-link-alt button__icon"></i>
-              </a>
+
             </div>
           </div>
-        </div>        
-
-
-          <!-- add arrows -->
-        <div class="swiper-button-next">
-          <i aria-hidden="true" class="keyline kl-chevron-right"></i>
         </div>
-        <div class="swiper-button-prev">
-          <i aria-hidden="true" class="keyline kl-chevron-left"></i>
         </div>
-        <!-- add pagination -->
-        <div class="swiper-pagination"></div>
       </div>
     </section>
 
@@ -546,18 +508,22 @@
 
     <!--=================== Portfolio ===================-->
     <section class="portfolio section" id="Projets">
-      <br><br>
-      <h2 class="section__title" data-translate="projects-title">Projets</h2>
-      <span class="section__subtitle" data-translate="projects-subtitle">Sélection de travaux personnels, universitaires et professionnels</span>
-
-      <div class="portfolio__container container swiper-container">
-        <div class="swiper-wrapper">
+      <div class="gallery">
+        <div class="gallery-head">
+          <h2 class="section__title" data-translate="projects-title">Projets</h2>
+          <div class="gallery-nav">
+            <output aria-live="polite"></output><button type="button" class="icon-action" data-label="prev" aria-label="Précédent"><i aria-hidden="true" class="keyline kl-arrow-left"></i></button><button type="button" class="icon-action" data-label="next" aria-label="Suivant"><i aria-hidden="true" class="keyline kl-arrow-right"></i></button>
+          </div>
+        </div>
+        <div class="gallery-index"></div>
+        <div class="portfolio__container swiper-container">
+          <div class="swiper-wrapper">
           <article class="portfolio__content grid swiper-slide">
-            <video class="project-cover" controls playsinline preload="none" aria-label="N-Zik" poster="assets/img/n-zik-banner.png" src="https://n-zik.vercel.app/videos/home.mp4"></video>
+            <div class="banner-frame"><img class="project-cover" src="assets/img/n-zik-banner.png" alt="N-Zik"></div>
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-nzik-title">N-Zik</h3>
               <p class="portfolio__description"><span data-translate="project-nzik-desc">Développeur principal et mainteneur de ce lecteur Android open source pour YouTube Music. Je travaille sur la lecture audio et l’interface en Kotlin et Jetpack Compose.</span></p>
-              <div class="project-links"><a href="https://github.com/N-Zik-Group/N-Zik" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a></div>
+              <div class="project-links"><a href="https://github.com/N-Zik-Group/N-Zik" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
@@ -565,7 +531,7 @@
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-sae-title">OmniMusique</h3>
               <p class="portfolio__description"><span data-translate="project-sae-desc">Cours de musique, partitions et instruments d’occasion. Gestion des rôles et administration avec PHP, Twig et MySQL.</span></p>
-              <div class="project-links"><a href="https://github.com/BUT-DW-Projects-SOARES/SAE-301" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a></div>
+              <div class="project-links"><a href="https://github.com/BUT-DW-Projects-SOARES/SAE-301" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
@@ -573,168 +539,86 @@
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-slither-title">Slither Arena</h3>
               <p class="portfolio__description"><span data-translate="project-slither-desc">Jeu de type Snake dans le navigateur. Gestion des collisions et des adversaires contrôlés par IA avec JavaScript et Canvas.</span></p>
-              <div class="project-links"><a href="https://github.com/BUT-DW-Projects-SOARES/Game4-Slither-Arena" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a></div>
+              <div class="project-links"><a href="https://github.com/BUT-DW-Projects-SOARES/Game4-Slither-Arena" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
-            <img class="project-cover" alt="N-Zik Workspace" src="assets/img/n-zik-banner.png">
+            <div class="banner-frame"><img class="project-cover" alt="N-Zik Workspace" src="assets/img/n-zik-banner.png"></div>
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-workspace-title">N-Zik Workspace</h3>
               <p class="portfolio__description"><span data-translate="project-workspace-desc">Règles de projet, outils partagés et méthode BMAD pour assister le développement des dépôts N-Zik avec l’IA.</span></p>
-              <div class="project-links"><a href="https://github.com/N-Zik-Group/N-Zik-Workspace" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a></div>
+              <div class="project-links"><a href="https://github.com/N-Zik-Group/N-Zik-Workspace" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
-            <iframe class="project-cover" title="Game Asset Factory · BTS SIO SLAM · 2025" data-video="https://drive.google.com/file/d/1Oio1C2yCtQwIcudkvIANilakSlMXD7cw/preview" allow="fullscreen" allowfullscreen></iframe>
+            <div class="movie"><img src="assets/img/gaf.jpg" alt="" loading="eager"><iframe class="project-cover" title="Game Asset Factory · BTS SIO SLAM · 2025" data-video="https://drive.google.com/file/d/1Oio1C2yCtQwIcudkvIANilakSlMXD7cw/preview" allow="fullscreen" allowfullscreen></iframe></div>
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-gaf-title">Game Asset Factory</h3>
               <p class="portfolio__description"><span data-translate="project-gaf-period">Refonte du site pendant mon stage de BTS SIO SLAM, de janvier à février 2025.</span></p>
-              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/GAF-website" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/1Oio1C2yCtQwIcudkvIANilakSlMXD7cw/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a></div>
+              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/GAF-website" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a><a href="https://drive.google.com/file/d/1Oio1C2yCtQwIcudkvIANilakSlMXD7cw/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
-            <iframe class="project-cover" title="Crédit Céleste · C# · SQL Server" data-video="https://drive.google.com/file/d/1MkzlUtXvOM9z61xxrMJf3Qk6h2nYMSxn/preview" allow="fullscreen" allowfullscreen></iframe>
+            <div class="movie"><img src="assets/img/celeste.jpg" alt="" loading="eager"><iframe class="project-cover" title="Crédit Céleste · C# · SQL Server" data-video="https://drive.google.com/file/d/1MkzlUtXvOM9z61xxrMJf3Qk6h2nYMSxn/preview" allow="fullscreen" allowfullscreen></iframe></div>
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-celeste-title">Crédit Céleste</h3>
               <p class="portfolio__description">BTS SIO SLAM · C# · SQL Server</p>
-              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/CreditCeleste-Daniels" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/1MkzlUtXvOM9z61xxrMJf3Qk6h2nYMSxn/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a><a href="https://drive.google.com/drive/folders/15jT02QkfnUY6n2PAxfqLlduV58vRaiwm?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span></a></div>
+              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/CreditCeleste-Daniels" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a><a href="https://drive.google.com/file/d/1MkzlUtXvOM9z61xxrMJf3Qk6h2nYMSxn/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a><a href="https://drive.google.com/drive/folders/15jT02QkfnUY6n2PAxfqLlduV58vRaiwm?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
-            <iframe class="project-cover" title="La Criée · PHP · CodeIgniter · MySQL" data-video="https://drive.google.com/file/d/1yurOLRkR04YHIsxvHDTMq5Kz65Ie5AbJ/preview" allow="fullscreen" allowfullscreen></iframe>
+            <div class="movie"><img src="assets/img/criee.jpg" alt="" loading="eager"><iframe class="project-cover" title="La Criée · PHP · CodeIgniter · MySQL" data-video="https://drive.google.com/file/d/1yurOLRkR04YHIsxvHDTMq5Kz65Ie5AbJ/preview" allow="fullscreen" allowfullscreen></iframe></div>
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-criee-title">La Criée</h3>
               <p class="portfolio__description">BTS SIO SLAM · PHP · CodeIgniter · MySQL</p>
-              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/Contexte-Criee-Daniels" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/1yurOLRkR04YHIsxvHDTMq5Kz65Ie5AbJ/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a><a href="https://drive.google.com/drive/folders/1nA8EuG93ZEMqo_PSFK-JWvWollhF8cXT?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span></a></div>
+              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/Contexte-Criee-Daniels" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a><a href="https://drive.google.com/file/d/1yurOLRkR04YHIsxvHDTMq5Kz65Ie5AbJ/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a><a href="https://drive.google.com/drive/folders/1nA8EuG93ZEMqo_PSFK-JWvWollhF8cXT?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
-            <iframe class="project-cover" title="Restaurant · C# · BTS SIO SLAM" data-video="https://drive.google.com/file/d/1fFCrQcsCMYHOlGN8UIOcifQkBlMAksjL/preview" allow="fullscreen" allowfullscreen></iframe>
+            <div class="movie"><img src="assets/img/resto.jpg" alt="" loading="eager"><iframe class="project-cover" title="Restaurant · C# · BTS SIO SLAM" data-video="https://drive.google.com/file/d/1fFCrQcsCMYHOlGN8UIOcifQkBlMAksjL/preview" allow="fullscreen" allowfullscreen></iframe></div>
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-resto-title">Gestion de restaurant</h3>
               <p class="portfolio__description">BTS SIO SLAM · C#</p>
-              <div class="project-links"><a href="https://drive.google.com/file/d/1fFCrQcsCMYHOlGN8UIOcifQkBlMAksjL/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a><a href="https://drive.google.com/drive/folders/14f8kJEFnR1SUeUlmk4mBtLyEkMSCAaiz?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span></a></div>
+              <div class="project-links"><a href="https://drive.google.com/file/d/1fFCrQcsCMYHOlGN8UIOcifQkBlMAksjL/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a><a href="https://drive.google.com/drive/folders/14f8kJEFnR1SUeUlmk4mBtLyEkMSCAaiz?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
-            <iframe class="project-cover" title="Le Fournil Alsacien · PHP · CodeIgniter" data-video="https://drive.google.com/file/d/11yeFM64m3vwl3hHqbk00yRsjmHBlhOsG/preview" allow="fullscreen" allowfullscreen></iframe>
+            <div class="movie"><img src="assets/img/fournil.jpg" alt="" loading="eager"><iframe class="project-cover" title="Le Fournil Alsacien · PHP · CodeIgniter" data-video="https://drive.google.com/file/d/11yeFM64m3vwl3hHqbk00yRsjmHBlhOsG/preview" allow="fullscreen" allowfullscreen></iframe></div>
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-boulangerie-title">Le Fournil Alsacien</h3>
               <p class="portfolio__description">BTS SIO SLAM · PHP · CodeIgniter</p>
-              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/Fournil-Alsacien-CodeIgniter318" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/11yeFM64m3vwl3hHqbk00yRsjmHBlhOsG/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a><a href="https://drive.google.com/drive/folders/1IKwT-lK4BpVdc1iXyLsZChqxfy_nqUzB?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span></a></div>
+              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/Fournil-Alsacien-CodeIgniter318" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a><a href="https://drive.google.com/file/d/11yeFM64m3vwl3hHqbk00yRsjmHBlhOsG/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a><a href="https://drive.google.com/drive/folders/1IKwT-lK4BpVdc1iXyLsZChqxfy_nqUzB?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
-            <iframe class="project-cover" title="JPO · HTML · CSS · PHP" data-video="https://drive.google.com/file/d/1jRpeJR8wqO81AIXnP7uLWpT9QWLIb3jV/preview" allow="fullscreen" allowfullscreen></iframe>
+            <div class="movie"><img src="assets/img/jpo.jpg" alt="" loading="eager"><iframe class="project-cover" title="JPO · HTML · CSS · PHP" data-video="https://drive.google.com/file/d/1jRpeJR8wqO81AIXnP7uLWpT9QWLIb3jV/preview" allow="fullscreen" allowfullscreen></iframe></div>
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-jpo-title">Journée portes ouvertes</h3>
               <p class="portfolio__description">BTS SIO SLAM · HTML · CSS · PHP</p>
-              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/JPO" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/1jRpeJR8wqO81AIXnP7uLWpT9QWLIb3jV/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a><a href="https://drive.google.com/drive/folders/1CqTBLqHXKsiex1TkUeReT7TYoqOS8YhJ?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span></a></div>
+              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/JPO" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a><a href="https://drive.google.com/file/d/1jRpeJR8wqO81AIXnP7uLWpT9QWLIb3jV/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a><a href="https://drive.google.com/drive/folders/1CqTBLqHXKsiex1TkUeReT7TYoqOS8YhJ?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a></div>
             </div>
           </article>
         </div>
-        <!-- add arrows -->
-        <div class="swiper-button-next">
-          <i aria-hidden="true" class="keyline kl-chevron-right"></i>
         </div>
-        <div class="swiper-button-prev">
-          <i aria-hidden="true" class="keyline kl-chevron-left"></i>
-        </div>
-        <!-- add pagination -->
-        <div class="swiper-pagination"></div>
       </div>
     </section>
 
     <!--===================== Contact Me =====================-->
-    <section class="contact section" id="Me-Contacter">
-      <h2 class="section__title" data-translate="contact-title">Contactez-moi par email</h2>
-      <span class="section__subtitle" data-translate="contact-subtitle">N'hésitez pas à me contacter pour plus d'informations par email</span>
-
-      <div class="container grid">
-        <div class="contact__info">
-          <div class="contact__information">
-            <i class="uil uil-envelope-minus contact__icon"></i>
-            <div>
-              <h3 class="contact__title" data-translate="contact-email">Email</h3>
-              <span class="contact__subtitle">daniels-soares67@hotmail.com</span>
-            </div>
-          </div>
-
-          <div class="contact__information">
-            <i class="uil uil-map-marker contact__icon"></i>
-            <div>
-              <h3 class="contact__title" data-translate="contact-location">Localisation</h3>
-              <span class="contact__subtitle" data-translate="contact-location-value">Alsace, France</span>
-            </div>
-          </div>
-        </div>
-
-        <form action="" class="contact__form grid">
-          <div class="contact__inputs grid">
-            <div class="contact__content">
-              <label for="firstname" class="contact__label" data-translate="contact-firstname">Prénom</label>
-              <div class="contact__input-wrapper">
-                <i class="uil uil-user contact__input-icon"></i>
-                <input type="text" class="contact__input" id="firstname" required />
-              </div>
-            </div>
-
-            <div class="contact__content">
-              <label for="lastname" class="contact__label" data-translate="contact-lastname">Nom</label>
-              <div class="contact__input-wrapper">
-                <i class="uil uil-user contact__input-icon"></i>
-                <input type="text" class="contact__input" id="lastname" required />
-              </div>
-            </div>
-
-            <div class="contact__content">
-              <label for="subject" class="contact__label" data-translate="contact-subject">Sujet</label>
-              <div class="contact__input-wrapper">
-                <i class="uil uil-file-alt contact__input-icon"></i>
-                <input type="text" class="contact__input" id="subject" required />
-              </div>
-            </div>
-          </div>
-
-          <div class="contact__content">
-            <label for="message" class="contact__label" data-translate="contact-message">Message</label>
-            <div class="contact__input-wrapper">
-              <i class="uil uil-message contact__input-icon"></i>
-              <textarea name="message" id="message" cols="0" rows="7" class="contact__input" required></textarea>
-            </div>
-          </div>
-          <div>
-            <a href="#" class="button button--flex button--small portfolio__button" id="sendEmail">
-              <span data-translate="contact-send">Envoyer le mail</span>
-              <i class="uil uil-message button__icon"></i>
-            </a>
-          </div>
-
-        </form>
-        
-        <script>
-          document.getElementById('sendEmail').addEventListener('click', function(event) {
-            event.preventDefault();
-            const firstname = document.getElementById('firstname').value;
-            const lastname = document.getElementById('lastname').value;
-            const subject = document.getElementById('subject').value;
-            const message = document.getElementById('message').value;
-        
-            if (!firstname || !lastname || !subject || !message) {
-              alert(window.languageSystem ? window.languageSystem.translateText('contact-fill-all') : "Please fill in all fields.");
-              return;
-            }
-
-            const name = `${firstname} ${lastname}`;
-            const email = 'daniels-soares67@hotmail.com';
-            const formattedSubject = `${subject} - Par: ${name}`;
-            const mailtoLink = `mailto:${email}?subject=${encodeURIComponent(formattedSubject)}&body=${encodeURIComponent(message)}`;
-        
-            window.location.href = mailtoLink;
-          });
-        </script>
+    <section class="reach section" id="Me-Contacter">
+      <div>
+        <h2 class="section__title" data-translate="contact-title">Me contacter</h2>
+        <p data-translate="contact-subtitle">Une proposition de stage, d’alternance ou d’emploi ? Écrivez-moi directement ou préparez votre message ici.</p>
+        <div class="address"><i aria-hidden="true" class="keyline kl-mail"></i><a href="mailto:daniels-soares67@hotmail.com">daniels-soares67@hotmail.com</a><button type="button" class="icon-action" data-label="copy" aria-label="Copier l’adresse"><i aria-hidden="true" class="keyline kl-copy"></i></button></div>
+        <div class="address"><i aria-hidden="true" class="keyline kl-map-pin"></i><span data-translate="contact-location-value">Alsace, France</span></div>
+        <small role="status"></small>
       </div>
-      <br><br><br><br>
+      <form class="compose">
+        <label><span data-translate="contact-firstname">Prénom</span><input id="firstname" autocomplete="given-name" required></label>
+        <label><span data-translate="contact-lastname">Nom</span><input id="lastname" autocomplete="family-name" required></label>
+        <label><span data-translate="contact-subject">Sujet</span><input id="subject" required></label>
+        <label><span data-translate="contact-message">Message</span><textarea id="message" rows="4" required></textarea></label>
+        <button type="submit"><span data-translate="contact-send">Ouvrir ma messagerie</span><i aria-hidden="true" class="keyline kl-send"></i></button>
+      </form>
     </section>
   </main>
 
@@ -745,7 +629,7 @@
         <div>
           <img src="assets/img/profile.webp" alt="Daniels Soares" class="footer__img" data-translate="alt-footer-profile">
           <h1 class="footer__title" data-translate="footer-title">Daniels.exe</h1>
-          <span class="footer__subtitle" data-translate="footer-subtitle">Développeur logiciel<br> Application et Web</span>
+          <span class="footer__subtitle" data-translate="footer-subtitle">Développeur logiciel<br>Web · Android · Windows · Linux<br>Web · Android · Windows · Linux</span>
         </div>
 
         <ul class="footer__links">
@@ -759,11 +643,13 @@
             <a href="#Accueil" id="toggleFontButton" class="footer__link" data-translate="footer-secret">SECRET</a>
           </li>
         </ul>
+      </div>
+    </div>
   </footer>
 
   <!--================== SCROLL TOP ==================-->
-  <a href="#" class="scrollup" id="scroll-up">
-    <i class="uil uil-arrow-up scrollup__icon"></i>
+  <a href="#Accueil" aria-label="Accueil" class="scrollup" id="scroll-up">
+    <i aria-hidden="true" class="keyline kl-arrow-up scrollup__icon"></i>
   </a>
 
 
@@ -789,7 +675,6 @@
 
 
   <script type="text/javascript" src="assets/swiper-bundle.min.js"></script>
-  <script src="https://kit.fontawesome.com/2205d59d52.js" crossorigin="anonymous"></script>
   <script src="assets/ptj.js"></script>
   <script src="assets/language-system.js"></script>
 

@@ -2019,30 +2019,6 @@ body.dark-theme .language-select option {
   background-color: var(--first-color-lighter);
   border-radius: 0.5rem;
 }
-.skill-grid { width:min(768px, calc(100% - 2.5rem)); margin-inline:auto; grid-template-columns:minmax(0,1fr); gap: 1rem 2rem; }
-.skill-grid p { line-height: 1.65; }
-@media (min-width: 640px) { .skill-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
-.about__data > a { gap: .6rem; width: 100%; justify-content: center; }
-.about__container { align-items: center; }
-.project-cover { width: 100%; height: auto; border-radius: 1rem; display: block; }
-.project-links { display: flex; flex-wrap: wrap; gap: .5rem; }
-.project-links a { flex: 1 1 auto; width: auto; justify-content: center; }
-.portfolio__content { min-width: 0; grid-template-columns: minmax(0, 1fr); }
-.portfolio__img { max-width: 100%; object-fit: contain; }
-@media (max-width: 600px) {
-  .portfolio__container { margin-inline: auto; width: calc(100% - 2.5rem); }
-  .portfolio__content { padding-inline: .75rem; }
-
-  .portfolio__container .swiper-button-next { right: -1.15rem; }
-  .portfolio__container .swiper-button-prev { left: -1.15rem; }
-}
-
-.portfolio.section { overflow: clip; padding-bottom: 4rem; }
-.portfolio__container .swiper-slide { visibility: hidden; }
-.portfolio__container .swiper-slide-active { visibility: visible; }
-.portfolio__container .swiper-wrapper { overflow: visible; }
-.portfolio__container { clip-path: inset(-1rem -1.5rem -3rem); }
-
 /* Keyline stroke icons inherit the active theme. */
 :root { --accent-ink: #6825ab; }
 body.dark-theme { --accent-ink: #c9a5ff; }
@@ -2056,37 +2032,6 @@ body.dark-theme { --accent-ink: #c9a5ff; }
   vertical-align:middle;
 }
 .about__img .keyline { width:100%; height:auto; aspect-ratio:1; color:var(--accent-ink); }
-.skill-grid article {
-  display:grid;
-  grid-template-columns: auto 1fr;
-  align-content:start;
-  align-items:center;
-  gap:.35rem 1rem;
-  padding:1rem 0;
-}
-.skill-grid h3 { margin:0; font-size:1.1rem; line-height:1.3; }
-.skill-grid p { grid-column:2; font-size:.96rem; }
-.skill-grid .keyline {
-  grid-row:1 / 3;
-  align-self:start;
-  width:1.75rem;
-  height:1.75rem;
-  color:var(--accent-ink);
-}
-.portfolio__container .keyline { width:1.7rem; height:1.7rem; color:var(--accent-ink); }
-.portfolio__content :is(.portfolio__img,.project-cover) {
-  display:block;
-  width:100%;
-  height:auto;
-  aspect-ratio:16/9;
-  border:0;
-  border-radius:1rem;
-  object-fit:contain;
-  background:var(--container-color);
-}
-.portfolio__content iframe.project-cover { background:#151515; }
-.portfolio__content video.project-cover { background:#151515; object-fit:contain; }
-
 .mobility { display:flex; gap:.6rem; align-items:center; justify-content:center; margin-top:1rem; font-size:.95rem; }
 .mobility i {color:var(--accent-ink)}
 .history { padding-top:6rem; }
@@ -2155,22 +2100,41 @@ body.dark-theme { --accent-ink: #c9a5ff; }
   .milestone summary > i {grid-row:1 / 3;grid-column:3;}
   .milestone .detail {margin:.65rem 0 0 calc(var(--diameter) + .9rem);}
 }
+.kl-app-window { --symbol:url("keyline/app-window.svg"); }
+.kl-arrow-down { --symbol:url("keyline/arrow-down.svg"); }
+.kl-arrow-left { --symbol:url("keyline/arrow-left.svg"); }
+.kl-arrow-right { --symbol:url("keyline/arrow-right.svg"); }
+.kl-arrow-up { --symbol:url("keyline/arrow-up.svg"); }
+.kl-arrow-up-right { --symbol:url("keyline/arrow-up-right.svg"); }
 .kl-box { --symbol:url("keyline/box.svg"); }
 .kl-braces { --symbol:url("keyline/braces.svg"); }
 .kl-brain-circuit { --symbol:url("keyline/brain-circuit.svg"); }
 .kl-car { --symbol:url("keyline/car.svg"); }
+.kl-check { --symbol:url("keyline/check.svg"); }
 .kl-chevron-down { --symbol:url("keyline/chevron-down.svg"); }
-.kl-chevron-left { --symbol:url("keyline/chevron-left.svg"); }
-.kl-chevron-right { --symbol:url("keyline/chevron-right.svg"); }
 .kl-code-panel { --symbol:url("keyline/code-panel.svg"); }
 .kl-code-xml { --symbol:url("keyline/code-xml.svg"); }
+.kl-copy { --symbol:url("keyline/copy.svg"); }
 .kl-cpu { --symbol:url("keyline/cpu.svg"); }
 .kl-database { --symbol:url("keyline/database.svg"); }
 .kl-file-text { --symbol:url("keyline/file-text.svg"); }
+.kl-git-branch { --symbol:url("keyline/git-branch.svg"); }
+.kl-github { --symbol:url("brands/github.svg"); }
+.kl-globe { --symbol:url("keyline/globe.svg"); }
 .kl-graduation-cap { --symbol:url("keyline/graduation-cap.svg"); }
 .kl-headset { --symbol:url("keyline/headset.svg"); }
 .kl-language { --symbol:url("keyline/language.svg"); }
+.kl-laptop { --symbol:url("keyline/laptop.svg"); }
+.kl-linkedin { --symbol:url("brands/linkedin.svg"); }
+.kl-mail { --symbol:url("keyline/mail.svg"); }
+.kl-map-pin { --symbol:url("keyline/map-pin.svg"); }
+.kl-moon { --symbol:url("keyline/moon.svg"); }
+.kl-mouse { --symbol:url("keyline/mouse.svg"); }
 .kl-network { --symbol:url("keyline/network.svg"); }
+.kl-panels-top-left { --symbol:url("keyline/panels-top-left.svg"); }
+.kl-send { --symbol:url("keyline/send.svg"); }
 .kl-server { --symbol:url("keyline/server.svg"); }
 .kl-smartphone { --symbol:url("keyline/smartphone.svg"); }
+.kl-sun { --symbol:url("keyline/sun.svg"); }
 .kl-wrench { --symbol:url("keyline/wrench.svg"); }
+.kl-x { --symbol:url("keyline/x.svg"); }
