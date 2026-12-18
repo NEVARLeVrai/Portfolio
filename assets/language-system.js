@@ -4,7 +4,30 @@ class LanguageSystem {
         this.currentLanguage = 'fr';
         this.translations = {
             fr: {
+                'Drive': 'Google Drive',
                 'credits': 'Crédits et licences',
+                'eco-title': "Écosystème et projets techniques",
+                'eco-sub': "Du lecteur N-Zik aux services que j’héberge",
+                'eco-0': "N-Zik sur mobile et ordinateur",
+                'eco-0-0': "Je développe et maintiens le lecteur Android, de la lecture audio à la navigation dans la bibliothèque.",
+                'eco-0-1': "Je travaille sur le compagnon Windows et Linux. Après avoir associé le téléphone, on peut parcourir sa bibliothèque et gérer la file d’attente sur ordinateur.",
+                'eco-0-2': "Le site présente les fonctionnalités, les versions et les téléchargements.",
+                'eco-1': "Bibliothèques de N-Zik",
+                'eco-1-0': "Synchronisation des paroles avec la musique, mot par mot.",
+                'eco-1-1': "Affichage de barres, d’ondes et de particules qui réagissent au son.",
+                'eco-1-2': "Partage du titre en cours sur le profil Discord depuis Android.",
+                'eco-2': "Infrastructure personnelle",
+                'eco-2-0': "Je déploie et mets à jour mes services en conteneurs avec Dockge. Je gère leur accès avec Nginx Proxy Manager.",
+                'eco-2-1': "Je synchronise mes fichiers avec Nextcloud et diffuse mes médias avec Jellyfin. Uptime Kuma surveille la disponibilité des services.",
+                'eco-3': "Ma méthode de développement",
+                'eco-3-0': "Je partage les conventions de code entre les dépôts. Avec la méthode BMAD, je découpe chaque fonctionnalité en tâches vérifiables.",
+                'eco-3-1': "Je donne aux assistants les règles du projet et le périmètre de la tâche. Je relis les modifications et teste le comportement avant publication.",
+                'eco-nav': "Écosystème",
+                'credit-0': "Polices",
+                'credit-1': "Icônes",
+                'credit-2': "Carrousels",
+                'credit-3': "Navigation et visuels",
+                'licenses-link': "Consulter les licences sur GitHub",
                 'explore': "Parcours",
                 'areas': "Réalisations",
                 'theme': "Changer de thème",
@@ -52,7 +75,6 @@ class LanguageSystem {
                 'project-code': "Code source",
                 'demo': "Démo",
                 'project-nzik-desc': "Développeur principal et mainteneur de ce lecteur Android open source pour YouTube Music. Je travaille sur la lecture audio et l’interface en Kotlin et Jetpack Compose.",
-                'learning': "En formation à l’IUT",
                 // Navigation
                 'nav-home': 'Accueil',
                 'nav-about': 'À propos',
@@ -62,10 +84,9 @@ class LanguageSystem {
                 'nav-certifications': 'Certifications',
                 'nav-projects': 'Projets',
                 'nav-contact': "Contact",
-                
+
                 // Accueil
                 'home-title': "Bonjour, je suis",
-                'home-name': 'Daniels Soares',
                 'home-subtitle': "Développeur logiciel<br>Web · Android · Windows · Linux",
                 'home-description': "Étudiant en troisième année à Haguenau, je développe des applications pour le web, les téléphones et les ordinateurs. Je recherche un stage en développement logiciel.",
                 'home-contact-btn': 'Me Contacter',
@@ -75,63 +96,21 @@ class LanguageSystem {
                 // Alts
                 'alt-logo': 'Logo',
                 'alt-matrix-rain': 'Pluie de code Matrix',
-                'alt-about': 'À propos de moi',
-                'alt-pix-cert': 'Certification PIX',
-                'alt-cisco-cert': 'Certification Cisco',
-                'alt-anssi-cert': 'Certification ANSSI',
-                'alt-psc1-cert': 'Certification PSC1',
-                'alt-nzik-project': 'Projet N-Zik',
-                'alt-footer-profile': 'Photo de profil Daniels Soares',
-                
+
                 // À propos
                 'about-title': 'À propos',
                 'about-subtitle': "Présentation",
                 'about-description': "Je conçois des applications web et Android ainsi que des logiciels de bureau pour Windows et Linux. Développeur principal et mainteneur de N-Zik, je travaille sur la lecture audio et l’interface du lecteur. Je suis aussi ouvert à une alternance ou à un emploi.",
-                'about-projects': 'Projets',
-                'about-experience': 'an<br/>d\'experience',
-                'about-cv': "Voir mon curriculum vitæ",
-                'modal-redirect': 'Vous serez redirigé',
-                'gdrive-cv': 'Tout est stocké sur mon GDrive',
-                'modal-view': 'Le visualiser',
-                
+                'about-cv': "CV",
+
                 // Réalisations
                 'realisations-title': 'Ce que je peux réaliser',
                 'realisations-subtitle': "Mes domaines de développement",
-                
+
                 // Compétences
                 'skills-title': "Compétences techniques et méthodes",
                 'skills-subtitle': "Ouvrez une rubrique pour découvrir mes outils et mes pratiques.",
-                'languages-title': 'Langues',
-                'skill-french': 'Français',
-                'skill-french-level': 'C2 (langue Maternelle)',
-                'skill-english': 'Anglais',
-                'skill-english-level': 'B2',
-                'dev-languages-title': 'Langages et Développement',
-                'skill-html-css': 'HTML / CSS',
-                'skill-js': 'JavaScript',
-                'skill-php-mysql': 'PHP / MySQL',
-                'skill-csharp': 'C#',
-                'skill-python': 'Python',
-                'skill-vb-batch': 'VB / Batch',
-                'skill-sql': 'SQL',
-                'skill-kotlin': 'Kotlin / Jetpack Compose',
-                'skill-cpp': 'Symfony',
-                'skill-java': 'Tailwind CSS',
-                'skill-level-advanced': 'Avancé',
-                'skill-level-intermediate': 'Intermédiaire',
-                'skill-level-basic': 'Pratiqué en formation',
-                'tools-title': "Outils et infrastructure",
-                'tool-adobe': 'Adobe Photoshop / Illustrator',
-                'tool-canva-figma': 'Canva / Figma',
-                'tool-wordpress': 'WordPress',
-                'tool-vs': 'Visual Studio / Visual Studio Code',
-                'tool-git': 'GitHub / Git',
-                'tool-vm': 'VirtualBox / VM Ware',
-                'tool-office': 'Suite Office / Google Workspace',
-                'tool-game-engine': 'Unity / Unreal Engine',
-                'tool-android-studio': 'Android Studio',
-                'gdrive-skills': 'Le tableau des compétences est disponible sur mon GDrive',
-                
+
                 // Formations
                 'education-title': 'Formations',
                 'placement': "Stage",
@@ -150,20 +129,13 @@ class LanguageSystem {
                 'formation-but-location': "Institut universitaire de technologie de Haguenau",
                 'formation-bts-title': "Services informatiques aux organisations",
                 'formation-bts-location': 'Lycée René-Cassin · Strasbourg',
-                'formation-permis-title': 'Permis de conduire',
                 'formation-bac-title': "Systèmes numériques",
                 'formation-bac-location': 'Lycée Philippe-Charles Goulden · Bischwiller',
-                'education-but': 'BUT MMI - 3e année, Développement web et dispositifs interactifs',
                 'education-but-desc': "Je prépare le bachelor universitaire de technologie. Je recherche un stage en développement logiciel pour ma troisième année.",
-                'education-bts': 'BTS SIO Option SLAM:',
                 'education-bts-desc': "J’ai appris à concevoir des applications, à gérer des bases de données et à maintenir des logiciels.",
-                'education-permis': 'Permis de conduire :',
-                'education-permis-desc': 'Obtention Permis de conduire B',
-                'education-bac': 'Bac pro Systèmes numériques',
                 'education-bac-desc': "Installation de postes de travail, configuration de réseaux et dépannage informatique.",
                 'education-bac-mention': "Mention très bien",
-                'modal-more': 'Voir plus',
-                
+
                 // Expériences
                 'experience-title': 'Expériences professionnelles',
                 'experience-subtitle': 'Mes stages en développement et en informatique',
@@ -191,14 +163,13 @@ class LanguageSystem {
                 'exp-siemens-title': "Support informatique et C++",
                 'exp-siemens-stage': "Stage en baccalauréat professionnel, filière systèmes numériques",
                 'exp-siemens-location': 'Siemens · Haguenau',
-                'experience-details': 'Détails du stage :',
                 'experience-1-desc': "J’ai modernisé le site de l’entreprise et mis en place un accès à distance et un espace de stockage sécurisé.",
                 'experience-2-desc': "J’ai créé une application pour retrouver les résultats des contrôles de dureté réalisés après le traitement thermique des pièces.",
                 'experience-3-desc': "Préparation et dépannage de postes de travail, réparation d’ordinateurs et installation personnalisée de Windows.",
                 'experience-4-desc': "J’ai préparé, installé et dépanné les postes de travail des salariés.",
                 'experience-5-desc': "J’ai installé Windows, configuré des ordinateurs et aidé les clients à résoudre leurs problèmes informatiques.",
                 'experience-6-desc': "J’ai préparé et dépanné des postes de travail et participé à des travaux de programmation en C++.",
-                
+
                 // Certifications
                 'certifications-title': 'Certifications',
                 'certifications-subtitle': 'Compétences numériques, cybersécurité et premiers secours',
@@ -211,8 +182,7 @@ class LanguageSystem {
                 'cert-location-soufflenheim': "Collège Albert Camus · Soufflenheim",
                 'cert-obtained': "Date de validation",
                 'cert-obtained-in': "Année de formation",
-                'cert-under-construction': 'En construction',
-                
+
                 // Projets
                 'projects-title': 'Projets',
                 'project-purpose-4': "Site des journées portes ouvertes",
@@ -221,14 +191,7 @@ class LanguageSystem {
                 'project-purpose-1': "Vente de poissons aux enchères",
                 'project-purpose-0': "Simulation bancaire",
                 'projects-subtitle': 'Projets personnels, universitaires et professionnels',
-                'project-view': "Voir le projet",
-                'project-personal': 'Projet Personnel',
-                'project-school': 'Projet académique · BUT MMI',
-                'project-stage': 'Projet de stage',
-                'project-started': 'Commencé le',
-                'project-finished': 'Finis le',
                 'project-gaf-period': "J’ai refait le site de Game Asset Factory pendant mon stage de janvier à février 2025.",
-                'project-school-rene-cassin': 'Lycée des métiers René-Cassin Strasbourg',
                 'project-nzik-title': "N-Zik",
                 'project-workspace-title': "N-Zik Workspace",
                 'project-workspace-desc': "Je regroupe les outils et les consignes de N-Zik au même endroit pour faciliter le travail sur les différentes applications.",
@@ -238,38 +201,52 @@ class LanguageSystem {
                 'project-slither-desc': "Un jeu de serpent dans le navigateur. JavaScript gère les collisions et les déplacements des adversaires contrôlés par l’ordinateur.",
                 'project-gaf-title': "Game Asset Factory",
                 'project-criee-title': "La Criée",
-                'project-view-codeigniter': 'Voir la Version CodeIgniter318',
                 'project-celeste-title': "Crédit Céleste",
-                'project-view-tp': 'Voir le TP',
                 'project-resto-title': "Gestion de restaurant",
-                'project-view-tp-resto': 'Voir le TP Restaurant',
                 'project-boulangerie-title': "Le Fournil Alsacien",
-                'project-view-html': 'Voir la Version HTML/CSS/PHP',
                 'project-jpo-title': "Journée portes ouvertes",
-                
+
                 // Contact
                 'contact-title': "Me contacter",
                 'contact-subtitle': 'Une proposition de stage, d’alternance ou d’emploi ?',
                 'copy': "Copier l’adresse",
                 'copied': "Adresse copiée",
                 'contact-note': "Je recherche un stage en développement logiciel. Vous pouvez me présenter votre équipe, les missions proposées et la période envisagée.",
-                'contact-email': 'Email',
-                'contact-location': 'Localisation',
                 'contact-location-value': 'Alsace, France',
                 'contact-firstname': 'Prénom',
                 'contact-lastname': 'Nom',
                 'contact-subject': 'Sujet',
                 'contact-message': 'Message',
                 'contact-send': "Ouvrir ma messagerie",
-                'contact-fill-all': 'Veuillez remplir tous les champs.',
-                
+
                 // Footer
-                'footer-home': 'Accueil',
-                'footer-contact': 'Me Contacter',
                 'footer-secret': 'SECRET'
             },
             en: {
+                'Drive': 'Google Drive',
                 'credits': 'Credits and licenses',
+                'eco-title': "Ecosystem and technical projects",
+                'eco-sub': "From the N-Zik player to the services I host",
+                'eco-0': "N-Zik on mobile and desktop",
+                'eco-0-0': "I develop and maintain the Android player, from audio playback to library navigation.",
+                'eco-0-1': "I work on the Windows and Linux companion. After pairing a phone, you can browse its library and manage the queue from your computer.",
+                'eco-0-2': "The website presents features, releases and downloads.",
+                'eco-1': "N-Zik libraries",
+                'eco-1-0': "Synchronises lyrics with the music, word by word.",
+                'eco-1-1': "Displays bars, waves and particles that react to audio.",
+                'eco-1-2': "Shares the current track on a Discord profile from Android.",
+                'eco-2': "Self-hosted services",
+                'eco-2-0': "I deploy and update containers with Dockge and manage access with Nginx Proxy Manager.",
+                'eco-2-1': "I use Nextcloud for file sync, Jellyfin for streaming and Uptime Kuma for availability checks.",
+                'eco-3': "How I develop software",
+                'eco-3-0': "I share coding conventions across repositories and use the BMAD method to break features into testable tasks.",
+                'eco-3-1': "I give assistants the project rules and task scope. I review changes and test the behaviour before release.",
+                'eco-nav': "Ecosystem",
+                'credit-0': "Fonts",
+                'credit-1': "Icons",
+                'credit-2': "Galleries",
+                'credit-3': "Navigation and artwork",
+                'licenses-link': "View licenses on GitHub",
                 'explore': "Background",
                 'areas': "What I build",
                 'theme': "Switch theme",
@@ -317,7 +294,6 @@ class LanguageSystem {
                 'project-code': "Source code",
                 'demo': "Demo",
                 'project-nzik-desc': "Lead developer and maintainer of this open-source Android player for YouTube Music. I work on playback and UI with Kotlin and Jetpack Compose.",
-                'learning': "IUT coursework",
                 // Navigation
                 'nav-home': 'Home',
                 'nav-about': 'About',
@@ -327,10 +303,9 @@ class LanguageSystem {
                 'nav-certifications': 'Certifications',
                 'nav-projects': 'Projects',
                 'nav-contact': "Contact",
-                
+
                 // Accueil
                 'home-title': "Hi, I’m",
-                'home-name': 'Daniels Soares',
                 'home-subtitle': "Software developer<br>Web · Android · Windows · Linux",
                 'home-description': "I’m a third-year student in Haguenau. I build web, mobile and desktop applications and am looking for a software development internship.",
                 'home-contact-btn': 'Contact Me',
@@ -340,63 +315,21 @@ class LanguageSystem {
                 // Alts
                 'alt-logo': 'Logo',
                 'alt-matrix-rain': 'Matrix code rain',
-                'alt-about': 'About me',
-                'alt-pix-cert': 'PIX Certification',
-                'alt-cisco-cert': 'Cisco Certification',
-                'alt-anssi-cert': 'ANSSI Certification',
-                'alt-psc1-cert': 'PSC1 Certification',
-                'alt-nzik-project': 'N-Zik Project',
-                'alt-footer-profile': 'Daniels Soares profile picture',
-                
+
                 // À propos
                 'about-title': 'About',
                 'about-subtitle': 'My introduction',
                 'about-description': "I build web and Android apps and desktop software for Windows and Linux. As lead developer and maintainer of N-Zik, I work on audio playback and the player interface. I’m also open to work-study and employment opportunities.",
-                'about-projects': 'Projects',
-                'about-experience': 'year<br/>of experience',
                 'about-cv': "View my résumé",
-                'modal-redirect': 'You will be redirected',
-                'gdrive-cv': 'Everything is stored on my GDrive',
-                'modal-view': 'View it',
-                
+
                 // Réalisations
                 'realisations-title': 'What I can create',
                 'realisations-subtitle': "What I work on",
-                
+
                 // Compétences
                 'skills-title': 'My Skills',
                 'skills-subtitle': "Technologies, tools and areas of practice",
-                'languages-title': 'Languages',
-                'skill-french': 'French',
-                'skill-french-level': 'C2 (Native language)',
-                'skill-english': 'English',
-                'skill-english-level': 'B2',
-                'dev-languages-title': 'Languages and Development',
-                'skill-html-css': 'HTML / CSS',
-                'skill-js': 'JavaScript',
-                'skill-php-mysql': 'PHP / MySQL',
-                'skill-csharp': 'C#',
-                'skill-python': 'Python',
-                'skill-vb-batch': 'VB / Batch',
-                'skill-sql': 'SQL',
-                'skill-kotlin': 'Kotlin / Jetpack Compose',
-                'skill-cpp': 'Symfony',
-                'skill-java': 'Tailwind CSS',
-                'skill-level-advanced': 'Advanced',
-                'skill-level-intermediate': 'Intermediate',
-                'skill-level-basic': 'Used in coursework',
-                'tools-title': "Tools and infrastructure",
-                'tool-adobe': 'Adobe Photoshop / Illustrator',
-                'tool-canva-figma': 'Canva / Figma',
-                'tool-wordpress': 'WordPress',
-                'tool-vs': 'Visual Studio / Visual Studio Code',
-                'tool-git': 'GitHub / Git',
-                'tool-vm': 'VirtualBox / VM Ware',
-                'tool-office': 'Office Suite / Google Workspace',
-                'tool-game-engine': 'Unity / Unreal Engine',
-                'tool-android-studio': 'Android Studio',
-                'gdrive-skills': 'The skills table is available on my GDrive',
-                
+
                 // Formations
                 'education-title': 'Education',
                 'placement': "Internship",
@@ -415,20 +348,13 @@ class LanguageSystem {
                 'formation-but-location': "Haguenau University Institute of Technology",
                 'formation-bts-title': "Information technology services",
                 'formation-bts-location': 'René-Cassin Vocational High School<Br>Strasbourg',
-                'formation-permis-title': 'Driving License',
                 'formation-bac-title': "Digital systems",
                 'formation-bac-location': 'Philippe-Charles Goulden High School<Br>Bischwiller',
-                'education-but': 'BUT MMI - 3rd year, Web Development and Interactive Digital Devices',
                 'education-but-desc': "I’m completing my university bachelor’s degree in technology and looking for a software development internship.",
-                'education-bts': 'BTS SIO Option SLAM:',
                 'education-bts-desc': "I learned to build applications, manage databases and maintain software.",
-                'education-permis': 'Driving License:',
-                'education-permis-desc': 'Obtained Driving License B',
-                'education-bac': 'Bac pro Systèmes numériques',
                 'education-bac-desc': "Workstation setup, network configuration and troubleshooting.",
                 'education-bac-mention': 'Very Good Mention',
-                'modal-more': 'See more',
-                
+
                 // Expériences
                 'experience-title': 'Professional Experience',
                 'experience-subtitle': 'My software development and IT internships',
@@ -456,14 +382,13 @@ class LanguageSystem {
                 'exp-siemens-title': "IT support and C++",
                 'exp-siemens-stage': "Vocational internship in digital systems",
                 'exp-siemens-location': 'Siemens · Haguenau',
-                'experience-details': 'Internship details:',
                 'experience-1-desc': "Implementation of remote control solutions, secure cloud storage, data security and modernization of the company's website.",
                 'experience-2-desc': 'Development of a C# application for adding traceability of hardness control of chamber furnaces to the heat treatment supervision.',
                 'experience-3-desc': "Workstation setup, computer repairs and custom Windows installations.",
                 'experience-4-desc': 'Troubleshooting, installation and workstation preparation for the company.',
                 'experience-5-desc': 'Troubleshooting, installation and workstation preparation for the company.',
                 'experience-6-desc': 'Troubleshooting, installation, preparation and C++ programming.',
-                
+
                 // Certifications
                 'certifications-title': 'Certifications',
                 'certifications-subtitle': 'Digital skills, cybersecurity and first aid',
@@ -476,8 +401,7 @@ class LanguageSystem {
                 'cert-location-soufflenheim': "Collège Albert Camus · Soufflenheim",
                 'cert-obtained': "Completed on",
                 'cert-obtained-in': "Training year",
-                'cert-under-construction': 'Under Construction',
-                
+
                 // Projets
                 'projects-title': 'Projects',
                 'project-purpose-4': "Open day website",
@@ -486,14 +410,7 @@ class LanguageSystem {
                 'project-purpose-1': "Fish auction",
                 'project-purpose-0': "Banking simulation",
                 'projects-subtitle': 'Personal, academic and professional projects',
-                'project-view': "View project",
-                'project-personal': 'Personal Project',
-                'project-school': 'Academic project · BUT MMI',
-                'project-stage': 'Internship Project',
-                'project-started': 'Started on',
-                'project-finished': 'Finished on',
                 'project-gaf-period': "I redesigned the company website during my internship in January and February 2025.",
-                'project-school-rene-cassin': 'René-Cassin Strasbourg Vocational High School',
                 'project-nzik-title': "N-Zik",
                 'project-workspace-title': "N-Zik Workspace",
                 'project-workspace-desc': "I keep tools and guidelines together for everyone working on the N-Zik apps.",
@@ -503,38 +420,52 @@ class LanguageSystem {
                 'project-slither-desc': "A browser snake game with collision detection and computer-controlled opponents in JavaScript.",
                 'project-gaf-title': "Game Asset Factory",
                 'project-criee-title': "La Criée",
-                'project-view-codeigniter': 'View CodeIgniter318 Version',
                 'project-celeste-title': "Crédit Céleste",
-                'project-view-tp': 'View Practical Work',
                 'project-resto-title': "Restaurant management",
-                'project-view-tp-resto': 'View Restaurant Practical Work',
                 'project-boulangerie-title': "Le Fournil Alsacien",
-                'project-view-html': 'View HTML/CSS/PHP Version',
                 'project-jpo-title': "Open day",
-                
+
                 // Contact
                 'contact-title': "Get in touch",
                 'contact-subtitle': 'Have an internship, work-study position or job in mind?',
                 'copy': "Copy email address",
                 'copied': "Email copied",
                 'contact-note': "I’m looking for a software development internship. Tell me about your team, the work involved and the dates you have in mind.",
-                'contact-email': 'Email',
-                'contact-location': 'Location',
                 'contact-location-value': 'Alsace, France',
                 'contact-firstname': 'First Name',
                 'contact-lastname': 'Last Name',
                 'contact-subject': 'Subject',
                 'contact-message': 'Message',
                 'contact-send': "Open my email app",
-                'contact-fill-all': 'Please fill in all fields.',
-                
+
                 // Footer
-                'footer-home': 'Home',
-                'footer-contact': 'Contact Me',
                 'footer-secret': 'SECRET'
             },
             de: {
+                'Drive': 'Google Drive',
                 'credits': 'Quellen und Lizenzen',
+                'eco-title': "Ökosystem und technische Projekte",
+                'eco-sub': "Vom N-Zik-Player zu meinen selbst gehosteten Diensten",
+                'eco-0': "N-Zik auf Smartphone und Computer",
+                'eco-0-0': "Ich entwickle und pflege den Android-Player, von der Audiowiedergabe bis zur Navigation in der Mediathek.",
+                'eco-0-1': "Ich arbeite an der Begleit-App für Windows und Linux. Nach der Kopplung lassen sich Mediathek und Warteschlange am Computer verwalten.",
+                'eco-0-2': "Die Website stellt Funktionen, Versionen und Downloads vor.",
+                'eco-1': "N-Zik-Bibliotheken",
+                'eco-1-0': "Synchronisiert Liedtexte Wort für Wort mit der Musik.",
+                'eco-1-1': "Zeigt Balken, Wellen und Partikel, die auf Audio reagieren.",
+                'eco-1-2': "Zeigt den aktuellen Titel von Android im Discord-Profil an.",
+                'eco-2': "Eigene Serverdienste",
+                'eco-2-0': "Ich aktualisiere Container mit Dockge und verwalte den Zugriff mit Nginx Proxy Manager.",
+                'eco-2-1': "Ich nutze Nextcloud zur Dateisynchronisierung, Jellyfin zum Streaming und Uptime Kuma zur Überwachung.",
+                'eco-3': "Meine Arbeitsweise",
+                'eco-3-0': "Ich nutze gemeinsame Coderegeln und zerlege Funktionen mit der BMAD-Methode in überprüfbare Aufgaben.",
+                'eco-3-1': "Ich gebe den Assistenten Regeln und Aufgaben vor. Vor der Veröffentlichung prüfe und teste ich die Änderungen.",
+                'eco-nav': "Ökosystem",
+                'credit-0': "Schriften",
+                'credit-1': "Symbole",
+                'credit-2': "Galerien",
+                'credit-3': "Navigation und Grafiken",
+                'licenses-link': "Lizenzen auf GitHub ansehen",
                 'explore': "Profil",
                 'areas': "Angebot",
                 'theme': "Design wechseln",
@@ -582,7 +513,6 @@ class LanguageSystem {
                 'project-code': "Quellcode",
                 'demo': "Demo",
                 'project-nzik-desc': "Hauptentwickler und Maintainer dieses Open-Source-Players für YouTube Music. Audiowiedergabe und Oberfläche mit Kotlin und Jetpack Compose.",
-                'learning': "Im Studium",
                 // Navigation
                 'nav-home': 'Startseite',
                 'nav-about': 'Über mich',
@@ -592,10 +522,9 @@ class LanguageSystem {
                 'nav-certifications': 'Zertifizierungen',
                 'nav-projects': 'Projekte',
                 'nav-contact': "Kontakt",
-                
+
                 // Accueil
                 'home-title': "Hallo, ich bin",
-                'home-name': 'Daniels Soares',
                 'home-subtitle': "Softwareentwickler<br>Web · Android · Windows · Linux",
                 'home-description': "Ich studiere im dritten Jahr in Haguenau und entwickle Web-, Mobil- und Desktopanwendungen. Ich suche ein Praktikum in der Softwareentwicklung.",
                 'home-contact-btn': 'Kontakt',
@@ -605,63 +534,21 @@ class LanguageSystem {
                 // Alts
                 'alt-logo': 'Logo',
                 'alt-matrix-rain': 'Matrix-Code-Regen',
-                'alt-about': 'Über mich',
-                'alt-pix-cert': 'PIX-Zertifizierung',
-                'alt-cisco-cert': 'Cisco-Zertifizierung',
-                'alt-anssi-cert': 'ANSSI-Zertifizierung',
-                'alt-psc1-cert': 'PSC1-Zertifizierung',
-                'alt-nzik-project': 'N-Zik-Projekt',
-                'alt-footer-profile': 'Daniels Soares Profilbild',
-                
+
                 // À propos
                 'about-title': 'Über mich',
                 'about-subtitle': 'Meine Einführung',
                 'about-description': "Ich entwickle Web- und Android-Apps sowie Desktopsoftware für Windows und Linux. Als Hauptentwickler und Maintainer von N-Zik arbeite ich an der Audiowiedergabe und der Oberfläche. Ich bin auch für ein duales Studium oder eine Stelle offen.",
-                'about-projects': 'Projekte',
-                'about-experience': 'Jahr<br/>Erfahrung',
                 'about-cv': "Lebenslauf ansehen",
-                'modal-redirect': 'Sie werden weitergeleitet',
-                'gdrive-cv': 'Alles ist auf meinem GDrive gespeichert',
-                'modal-view': 'Anzeigen',
-                
+
                 // Réalisations
                 'realisations-title': 'Was ich erstellen kann',
                 'realisations-subtitle': "Meine Arbeitsbereiche",
-                
+
                 // Compétences
                 'skills-title': 'Meine Fähigkeiten',
                 'skills-subtitle': "Technologien, Werkzeuge und Praxisbereiche",
-                'languages-title': 'Sprachen',
-                'skill-french': 'Französisch',
-                'skill-french-level': 'C2 (Muttersprache)',
-                'skill-english': 'Englisch',
-                'skill-english-level': 'B2',
-                'dev-languages-title': 'Sprachen und Entwicklung',
-                'skill-html-css': 'HTML / CSS',
-                'skill-js': 'JavaScript',
-                'skill-php-mysql': 'PHP / MySQL',
-                'skill-csharp': 'C#',
-                'skill-python': 'Python',
-                'skill-vb-batch': 'VB / Batch',
-                'skill-sql': 'SQL',
-                'skill-kotlin': 'Kotlin / Jetpack Compose',
-                'skill-cpp': 'Symfony',
-                'skill-java': 'Tailwind CSS',
-                'skill-level-advanced': 'Fortgeschritten',
-                'skill-level-intermediate': 'Mittelstufe',
-                'skill-level-basic': 'Im Studium eingesetzt',
-                'tools-title': "Werkzeuge und Infrastruktur",
-                'tool-adobe': 'Adobe Photoshop / Illustrator',
-                'tool-canva-figma': 'Canva / Figma',
-                'tool-wordpress': 'WordPress',
-                'tool-vs': 'Visual Studio / Visual Studio Code',
-                'tool-git': 'GitHub / Git',
-                'tool-vm': 'VirtualBox / VM Ware',
-                'tool-office': 'Office Suite / Google Workspace',
-                'tool-game-engine': 'Unity / Unreal Engine',
-                'tool-android-studio': 'Android Studio',
-                'gdrive-skills': 'Die Fähigkeitstabelle ist auf meinem GDrive verfügbar',
-                
+
                 // Formations
                 'education-title': 'Ausbildung',
                 'placement': "Praktikum",
@@ -680,20 +567,13 @@ class LanguageSystem {
                 'formation-but-location': "Technisches Hochschulinstitut Haguenau",
                 'formation-bts-title': "Informatikdienstleistungen",
                 'formation-bts-location': 'Berufsgymnasium René-Cassin<Br>Straßburg',
-                'formation-permis-title': 'Führerschein',
                 'formation-bac-title': "Digitale Systeme",
                 'formation-bac-location': 'Philippe-Charles Goulden Gymnasium<Br>Bischwiller',
-                'education-but': 'BUT MMI - 3. Jahr, Webentwicklung und interaktive digitale Systeme',
                 'education-but-desc': "Ich studiere im dritten Bachelorjahr und suche ein Praktikum in der Softwareentwicklung.",
-                'education-bts': 'BTS SIO Option SLAM:',
                 'education-bts-desc': "Ich lernte, Anwendungen zu entwickeln, Datenbanken zu verwalten und Software zu warten.",
-                'education-permis': 'Führerschein:',
-                'education-permis-desc': 'Führerschein B erworben',
-                'education-bac': 'Bac Pro SN Option C RISC',
                 'education-bac-desc': "Einrichtung von Arbeitsplätzen, Netzwerken und Fehlerbehebung.",
                 'education-bac-mention': 'Sehr gut',
-                'modal-more': 'Mehr sehen',
-                
+
                 // Expériences
                 'experience-title': 'Berufserfahrung',
                 'experience-subtitle': 'Meine Praktika in der Softwareentwicklung und IT',
@@ -721,14 +601,13 @@ class LanguageSystem {
                 'exp-siemens-title': "IT-Support und C++",
                 'exp-siemens-stage': "Berufspraktikum im Bereich digitale Systeme",
                 'exp-siemens-location': 'Siemens · Haguenau',
-                'experience-details': 'Praktikumsdetails:',
                 'experience-1-desc': 'Implementierung von Fernsteuerungslösungen, sicherem Cloud-Speicher, Datensicherheit und Modernisierung der Unternehmenswebsite.',
                 'experience-2-desc': 'Entwicklung einer C#-Anwendung zur Hinzufügung der Rückverfolgbarkeit der Härteprüfung von Kammeröfen zur Überwachung der Wärmebehandlung.',
                 'experience-3-desc': "Einrichtung und Reparatur von Rechnern und individuelle Windows-Installationen.",
                 'experience-4-desc': 'Fehlerbehebung, Installation und Arbeitsplatzvorbereitung für das Unternehmen.',
                 'experience-5-desc': 'Fehlerbehebung, Installation und Arbeitsplatzvorbereitung für das Unternehmen.',
                 'experience-6-desc': 'Fehlerbehebung, Installation, Vorbereitung und C++-Programmierung.',
-                
+
                 // Certifications
                 'certifications-title': 'Zertifizierungen',
                 'certifications-subtitle': 'Digitale Kompetenzen, Cybersicherheit und Erste Hilfe',
@@ -741,8 +620,7 @@ class LanguageSystem {
                 'cert-location-soufflenheim': "Collège Albert Camus · Soufflenheim",
                 'cert-obtained': "Abgeschlossen am",
                 'cert-obtained-in': "Ausbildungsjahr",
-                'cert-under-construction': 'Im Aufbau',
-                
+
                 // Projets
                 'projects-title': 'Projekte',
                 'project-purpose-4': "Website zum Tag der offenen Tür",
@@ -751,14 +629,7 @@ class LanguageSystem {
                 'project-purpose-1': "Fischauktion",
                 'project-purpose-0': "Banksimulation",
                 'projects-subtitle': 'Private, akademische und berufliche Projekte',
-                'project-view': "Projekt ansehen",
-                'project-personal': 'Persönliches Projekt',
-                'project-school': 'Akademisches Projekt · BUT MMI',
-                'project-stage': 'Praktikumsprojekt',
-                'project-started': 'Begonnen am',
-                'project-finished': 'Beendet am',
                 'project-gaf-period': "Ich gestaltete die Website während meines Praktikums im Januar und Februar 2025 neu.",
-                'project-school-rene-cassin': 'Berufsgymnasium René-Cassin Straßburg',
                 'project-nzik-title': "N-Zik",
                 'project-workspace-title': "N-Zik Workspace",
                 'project-workspace-desc': "Ich bündele Werkzeuge und Anleitungen für die verschiedenen N-Zik-Anwendungen.",
@@ -768,38 +639,52 @@ class LanguageSystem {
                 'project-slither-desc': "Ein Schlangenspiel im Browser mit Kollisionserkennung und computergesteuerten Gegnern in JavaScript.",
                 'project-gaf-title': "Game Asset Factory",
                 'project-criee-title': "La Criée",
-                'project-view-codeigniter': 'CodeIgniter318-Version anzeigen',
                 'project-celeste-title': "Crédit Céleste",
-                'project-view-tp': 'Praktische Arbeit anzeigen',
                 'project-resto-title': "Restaurantverwaltung",
-                'project-view-tp-resto': 'Restaurant Praktische Arbeit anzeigen',
                 'project-boulangerie-title': "Le Fournil Alsacien",
-                'project-view-html': 'HTML/CSS/PHP-Version anzeigen',
                 'project-jpo-title': "Tag der offenen Tür",
-                
+
                 // Contact
                 'contact-title': "Kontakt",
                 'contact-subtitle': 'Sie bieten ein Praktikum, ein duales Studium oder eine Stelle an?',
                 'copy': "Adresse kopieren",
                 'copied': "Adresse kopiert",
                 'contact-note': "Ich suche ein Praktikum in der Softwareentwicklung. Erzählen Sie mir gerne etwas über Ihr Team, die Aufgaben und den geplanten Zeitraum.",
-                'contact-email': 'E-Mail',
-                'contact-location': 'Standort',
                 'contact-location-value': 'Elsass, Frankreich',
                 'contact-firstname': 'Vorname',
                 'contact-lastname': 'Nachname',
                 'contact-subject': 'Betreff',
                 'contact-message': 'Nachricht',
                 'contact-send': "E-Mail-Programm öffnen",
-                'contact-fill-all': 'Bitte füllen Sie alle Felder aus.',
-                
+
                 // Footer
-                'footer-home': 'Startseite',
-                'footer-contact': 'Kontakt',
                 'footer-secret': 'GEHEIM'
             },
             es: {
+                'Drive': 'Google Drive',
                 'credits': 'Créditos y licencias',
+                'eco-title': "Ecosistema y proyectos técnicos",
+                'eco-sub': "Del reproductor N-Zik a los servicios que alojo",
+                'eco-0': "N-Zik en móvil y escritorio",
+                'eco-0-0': "Desarrollo y mantengo el reproductor Android, desde la reproducción hasta la navegación por la biblioteca.",
+                'eco-0-1': "Trabajo en la aplicación para Windows y Linux. Tras vincular el móvil, puedes explorar la biblioteca y gestionar la cola desde el ordenador.",
+                'eco-0-2': "La web presenta las funciones, las versiones y las descargas.",
+                'eco-1': "Bibliotecas de N-Zik",
+                'eco-1-0': "Sincroniza la letra con la música palabra por palabra.",
+                'eco-1-1': "Muestra barras, ondas y partículas que reaccionan al sonido.",
+                'eco-1-2': "Comparte la canción actual en el perfil de Discord desde Android.",
+                'eco-2': "Servicios propios",
+                'eco-2-0': "Despliego y actualizo contenedores con Dockge y gestiono el acceso con Nginx Proxy Manager.",
+                'eco-2-1': "Uso Nextcloud para sincronizar archivos, Jellyfin para reproducir contenido y Uptime Kuma para supervisar la disponibilidad.",
+                'eco-3': "Cómo desarrollo software",
+                'eco-3-0': "Comparto reglas de código y uso el método BMAD para dividir las funciones en tareas verificables.",
+                'eco-3-1': "Doy a los asistentes las reglas y el alcance de la tarea. Reviso y pruebo los cambios antes de publicar.",
+                'eco-nav': "Ecosistema",
+                'credit-0': "Fuentes",
+                'credit-1': "Iconos",
+                'credit-2': "Galerías",
+                'credit-3': "Navegación e imágenes",
+                'licenses-link': "Ver licencias en GitHub",
                 'explore': "Perfil",
                 'areas': "Servicios",
                 'theme': "Cambiar tema",
@@ -847,7 +732,6 @@ class LanguageSystem {
                 'project-code': "Código fuente",
                 'demo': "Demo",
                 'project-nzik-desc': "Desarrollador principal y responsable del mantenimiento de este reproductor Android de código abierto para YouTube Music. Audio e interfaz con Kotlin y Jetpack Compose.",
-                'learning': "En el IUT",
                 // Navigation
                 'nav-home': 'Inicio',
                 'nav-about': 'Acerca de',
@@ -857,10 +741,9 @@ class LanguageSystem {
                 'nav-certifications': 'Certificaciones',
                 'nav-projects': 'Proyectos',
                 'nav-contact': "Contacto",
-                
+
                 // Accueil
                 'home-title': "Hola, soy",
-                'home-name': 'Daniels Soares',
                 'home-subtitle': "Desarrollador de software<br>Web · Android · Windows · Linux",
                 'home-description': "Estudio el tercer año en Haguenau. Desarrollo aplicaciones web, móviles y de escritorio y busco prácticas en desarrollo de software.",
                 'home-contact-btn': 'Contáctame',
@@ -870,63 +753,21 @@ class LanguageSystem {
                 // Alts
                 'alt-logo': 'Logo',
                 'alt-matrix-rain': 'Lluvia de código Matrix',
-                'alt-about': 'Sobre mí',
-                'alt-pix-cert': 'Certificación PIX',
-                'alt-cisco-cert': 'Certificación Cisco',
-                'alt-anssi-cert': 'Certificación ANSSI',
-                'alt-psc1-cert': 'Certificación PSC1',
-                'alt-nzik-project': 'Proyecto N-Zik',
-                'alt-footer-profile': 'Foto de perfil de Daniels Soares',
-                
+
                 // À propos
                 'about-title': 'Acerca de',
                 'about-subtitle': 'Mi introducción',
                 'about-description': "Desarrollo aplicaciones web y Android y software de escritorio para Windows y Linux. Como desarrollador principal y responsable del mantenimiento de N-Zik, trabajo en el audio y la interfaz. También estoy abierto a la formación dual o a un empleo.",
-                'about-projects': 'Proyectos',
-                'about-experience': 'año<br/>de experiencia',
                 'about-cv': "Ver mi currículum",
-                'modal-redirect': 'Serás redirigido',
-                'gdrive-cv': 'Todo está almacenado en mi GDrive',
-                'modal-view': 'Verlo',
-                
+
                 // Réalisations
                 'realisations-title': 'Lo que puedo crear',
                 'realisations-subtitle': "Mis áreas de trabajo",
-                
+
                 // Compétences
                 'skills-title': 'Mis Habilidades',
                 'skills-subtitle': "Tecnologías, herramientas y ámbitos de práctica",
-                'languages-title': 'Idiomas',
-                'skill-french': 'Francés',
-                'skill-french-level': 'C2 (Idioma nativo)',
-                'skill-english': 'Inglés',
-                'skill-english-level': 'B2',
-                'dev-languages-title': 'Lenguajes y Desarrollo',
-                'skill-html-css': 'HTML / CSS',
-                'skill-js': 'JavaScript',
-                'skill-php-mysql': 'PHP / MySQL',
-                'skill-csharp': 'C#',
-                'skill-python': 'Python',
-                'skill-vb-batch': 'VB / Batch',
-                'skill-sql': 'SQL',
-                'skill-kotlin': 'Kotlin / Jetpack Compose',
-                'skill-cpp': 'Symfony',
-                'skill-java': 'Tailwind CSS',
-                'skill-level-advanced': 'Avanzado',
-                'skill-level-intermediate': 'Intermedio',
-                'skill-level-basic': 'Utilizado en formación',
-                'tools-title': "Herramientas e infraestructura",
-                'tool-adobe': 'Adobe Photoshop / Illustrator',
-                'tool-canva-figma': 'Canva / Figma',
-                'tool-wordpress': 'WordPress',
-                'tool-vs': 'Visual Studio / Visual Studio Code',
-                'tool-git': 'GitHub / Git',
-                'tool-vm': 'VirtualBox / VM Ware',
-                'tool-office': 'Suite Office / Google Workspace',
-                'tool-game-engine': 'Unity / Unreal Engine',
-                'tool-android-studio': 'Android Studio',
-                'gdrive-skills': 'La tabla de habilidades está disponible en mi GDrive',
-                
+
                 // Formations
                 'education-title': 'Educación',
                 'placement': "Prácticas",
@@ -945,20 +786,13 @@ class LanguageSystem {
                 'formation-but-location': "Instituto Universitario de Tecnología de Haguenau",
                 'formation-bts-title': "Servicios informáticos",
                 'formation-bts-location': 'Liceo Profesional René-Cassin<Br>Estrasburgo',
-                'formation-permis-title': 'Licencia de conducir',
                 'formation-bac-title': "Sistemas digitales",
                 'formation-bac-location': 'Liceo Philippe-Charles Goulden<Br>Bischwiller',
-                'education-but': 'BUT MMI - 3.er año, Desarrollo web y dispositivos digitales interactivos',
                 'education-but-desc': "Estoy en el tercer año del grado y busco prácticas en desarrollo de software.",
-                'education-bts': 'BTS SIO Opción SLAM:',
                 'education-bts-desc': "Aprendí a desarrollar aplicaciones, gestionar bases de datos y mantener programas.",
-                'education-permis': 'Licencia de conducir:',
-                'education-permis-desc': 'Obtenida Licencia de conducir B',
-                'education-bac': 'Bac Pro SN opción C RISC',
                 'education-bac-desc': "Instalación de equipos, configuración de redes y soporte técnico.",
                 'education-bac-mention': 'Muy buena mención',
-                'modal-more': 'Ver más',
-                
+
                 // Expériences
                 'experience-title': 'Experiencia Profesional',
                 'experience-subtitle': 'Mis prácticas en desarrollo e informática',
@@ -986,14 +820,13 @@ class LanguageSystem {
                 'exp-siemens-title': "Soporte técnico y C++",
                 'exp-siemens-stage': "Prácticas de sistemas digitales",
                 'exp-siemens-location': 'Siemens · Haguenau',
-                'experience-details': 'Detalles de la pasantía:',
                 'experience-1-desc': 'Implementación de soluciones de control remoto, almacenamiento seguro en la nube, seguridad de datos y modernización del sitio web de la empresa.',
                 'experience-2-desc': 'Desarrollo de una aplicación en C# para agregar trazabilidad del control de dureza de los hornos de cámara a la supervisión del tratamiento térmico.',
                 'experience-3-desc': "Preparación y reparación de equipos e instalaciones personalizadas de Windows.",
                 'experience-4-desc': 'Resolución de problemas, instalación y preparación de estaciones de trabajo para la empresa.',
                 'experience-5-desc': 'Resolución de problemas, instalación y preparación de estaciones de trabajo para la empresa.',
                 'experience-6-desc': 'Resolución de problemas, instalación, preparación y programación en C++.',
-                
+
                 // Certifications
                 'certifications-title': 'Certificaciones',
                 'certifications-subtitle': 'Competencias digitales, ciberseguridad y primeros auxilios',
@@ -1006,8 +839,7 @@ class LanguageSystem {
                 'cert-location-soufflenheim': "Collège Albert Camus · Soufflenheim",
                 'cert-obtained': "Fecha de obtención",
                 'cert-obtained-in': "Año de formación",
-                'cert-under-construction': 'En construcción',
-                
+
                 // Proyectos
                 'projects-title': 'Proyectos',
                 'project-purpose-4': "Sitio web de las jornadas de puertas abiertas",
@@ -1016,14 +848,7 @@ class LanguageSystem {
                 'project-purpose-1': "Subasta de pescado",
                 'project-purpose-0': "Simulación bancaria",
                 'projects-subtitle': 'Proyectos personales, académicos y profesionales',
-                'project-view': "Ver proyecto",
-                'project-personal': 'Proyecto Personal',
-                'project-school': 'Proyecto académico · BUT MMI',
-                'project-stage': 'Proyecto de Pasantía',
-                'project-started': 'Iniciado el',
-                'project-finished': 'Terminado el',
                 'project-gaf-period': "Rediseñé la web durante mis prácticas de enero y febrero de 2025.",
-                'project-school-rene-cassin': 'Liceo Profesional René-Cassin de Estrasburgo',
                 'project-nzik-title': "N-Zik",
                 'project-workspace-title': "N-Zik Workspace",
                 'project-workspace-desc': "Reúno las herramientas e instrucciones para trabajar en las aplicaciones de N-Zik.",
@@ -1033,52 +858,43 @@ class LanguageSystem {
                 'project-slither-desc': "Juego de serpiente con detección de colisiones y rivales controlados por ordenador en JavaScript.",
                 'project-gaf-title': "Game Asset Factory",
                 'project-criee-title': "La Criée",
-                'project-view-codeigniter': 'Ver la versión de CodeIgniter318',
                 'project-celeste-title': "Crédit Céleste",
-                'project-view-tp': 'Ver Trabajo Práctico',
                 'project-resto-title': "Gestión de restaurante",
-                'project-view-tp-resto': 'Ver Trabajo Práctico de Restaurante',
                 'project-boulangerie-title': "Le Fournil Alsacien",
-                'project-view-html': 'Ver Versión HTML/CSS/PHP',
                 'project-jpo-title': "Jornada de puertas abiertas",
-                
+
                 // Contact
                 'contact-title': "Contacto",
                 'contact-subtitle': '¿Ofreces prácticas, formación dual o empleo?',
                 'copy': "Copiar dirección",
                 'copied': "Dirección copiada",
                 'contact-note': "Busco prácticas en desarrollo de software. Cuéntame un poco sobre tu equipo, las tareas y las fechas previstas.",
-                'contact-email': 'Email',
-                'contact-location': 'Ubicación',
                 'contact-location-value': 'Alsacia, Francia',
                 'contact-firstname': 'Nombre',
                 'contact-lastname': 'Apellido',
                 'contact-subject': 'Asunto',
                 'contact-message': 'Mensaje',
                 'contact-send': "Abrir mi correo",
-                'contact-fill-all': 'Por favor completa todos los campos.',
-                
+
                 // Footer
-                'footer-home': 'Inicio',
-                'footer-contact': 'Contáctame',
                 'footer-secret': 'SECRETO'
             }
         };
-        
+
         this.init();
     }
-    
+
     init() {
         this.detectLanguage();
         this.setupEventListeners();
         this.translatePage();
     }
-    
+
     detectLanguage() {
         // Détection automatique basée sur la langue du navigateur
         const browserLang = navigator.language || navigator.userLanguage;
         const langCode = browserLang.split('-')[0];
-        
+
         // Vérifier si la langue détectée est supportée
         if (this.translations[langCode]) {
             this.currentLanguage = langCode;
@@ -1086,14 +902,9 @@ class LanguageSystem {
             // Fallback sur français
             this.currentLanguage = 'fr';
         }
-        
-        // Mettre à jour le sélecteur
-        const languageSelect = document.getElementById('language-select');
-        if (languageSelect) {
-            languageSelect.value = this.currentLanguage;
-        }
+
     }
-    
+
     setupEventListeners() {
         document.querySelectorAll('.section-dropdown [data-lang]').forEach(button => {
             button.addEventListener('click', () => this.changeLanguage(button.dataset.lang));
@@ -1104,22 +915,22 @@ class LanguageSystem {
         if (this.translations[langCode]) {
             this.currentLanguage = langCode;
             this.translatePage();
-            
+
             // Sauvegarder la préférence
             localStorage.setItem('preferred-language', langCode);
-            
+
             // Animation de transition
             this.addTransitionEffect();
         }
     }
-    
+
     translatePage() {
         const elements = document.querySelectorAll('[data-translate]');
-        
+
         elements.forEach(element => {
             const key = element.getAttribute('data-translate');
             const translation = this.translations[this.currentLanguage][key];
-            
+
             if (translation) {
                 if (element.tagName === 'IMG') {
                     element.alt = translation;
@@ -1130,11 +941,11 @@ class LanguageSystem {
                 }
             }
         });
-        
+
         // Mettre à jour les attributs spécifiques
         this.updateSpecificElements();
     }
-    
+
     updateSpecificElements() {
         document.documentElement.lang = this.currentLanguage;
         const lang = document.querySelector('#languages [data-lang="' + this.currentLanguage + '"]');
@@ -1149,12 +960,12 @@ class LanguageSystem {
     addTransitionEffect() {
         // Ajouter une classe pour l'animation de transition
         document.body.classList.add('language-transition');
-        
+
         setTimeout(() => {
             document.body.classList.remove('language-transition');
         }, 300);
     }
-    
+
     // Méthode pour traduire du texte dynamiquement
     translateText(key) {
         return this.translations[this.currentLanguage][key] || key;
@@ -1164,7 +975,7 @@ class LanguageSystem {
 // Initialisation du système de langue
 document.addEventListener('DOMContentLoaded', () => {
     window.languageSystem = new LanguageSystem();
-    
+
     // Restaurer la langue préférée si elle existe
     const savedLanguage = localStorage.getItem('preferred-language');
     if (savedLanguage && window.languageSystem.translations[savedLanguage]) {

@@ -10,6 +10,11 @@ window.addEventListener('load', () => {
   }, 0);
 });
 
+document.getElementById('copyright-year').textContent = new Date().getFullYear();
+document.getElementById('toggleFontButton').onclick = () => {
+  document.body.classList.toggle('secret-font');
+};
+
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const theme = document.querySelector('#theme-button');
 function applyTheme(dark) {
@@ -47,7 +52,7 @@ document.addEventListener('keydown', e => {
 const up = document.getElementById('scroll-up');
 window.addEventListener('scroll', () => up.classList.toggle('show-scroll', scrollY > 560), {passive:true});
 
-document.querySelectorAll('.capability').forEach(button => {
+document.querySelectorAll('[aria-haspopup="dialog"]').forEach(button => {
   const modal = document.getElementById(button.getAttribute('aria-controls'));
   button.onclick = () => modal.showModal();
   function dismiss() {
@@ -149,25 +154,28 @@ document.querySelectorAll('.gallery').forEach(gallery => {
   document.fonts.ready.then(resize);
 });
 
-const address = document.querySelector('.address a');
-const copy = document.querySelector('[data-label=copy]');
+const address = document.getElementById('mail-primary');
 let copyTimer;
-copy.onclick = async () => {
-  clearTimeout(copyTimer);
-  const status = document.querySelector('.reach [role=status]');
-  try {
-    await navigator.clipboard.writeText(address.textContent);
-    copy.firstElementChild.className = 'keyline kl-check';
-    status.textContent = window.languageSystem.translateText('copied');
-    copyTimer = setTimeout(() => {status.textContent = '';copy.firstElementChild.className = 'keyline kl-copy';},2000);
-  } catch {
-    const range = document.createRange();
-    range.selectNodeContents(address);
-    window.getSelection().removeAllRanges();
-    window.getSelection().addRange(range);
-    status.textContent = 'Ctrl + C';
-  }
-};
+document.querySelectorAll('.address [data-label=copy]').forEach(copy => {
+  const link = copy.closest('.address').querySelector('a');
+  copy.onclick = async () => {
+    clearTimeout(copyTimer);
+    document.querySelectorAll('.address .kl-check').forEach(icon => icon.className = 'keyline kl-copy');
+    const status = document.querySelector('.reach [role=status]');
+    try {
+      await navigator.clipboard.writeText(link.textContent);
+      copy.firstElementChild.className = 'keyline kl-check';
+      status.textContent = window.languageSystem.translateText('copied');
+      copyTimer = setTimeout(() => {status.textContent = '';copy.firstElementChild.className = 'keyline kl-copy';},2000);
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(link);
+      window.getSelection().removeAllRanges();
+      window.getSelection().addRange(range);
+      status.textContent = 'Ctrl + C';
+    }
+  };
+});
 document.querySelector('.compose').onsubmit = event => {
   event.preventDefault();
   const field = id => document.getElementById(id).value.trim();

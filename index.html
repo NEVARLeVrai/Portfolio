@@ -13,14 +13,14 @@
     <meta property="og:description" content="Développeur logiciel · Web, Android et applications de bureau pour Windows et Linux">
     <meta property="og:url" content="https://daniels-soares67-portfolio.vercel.app/">
     <meta property="og:image" content="https://daniels-soares67-portfolio.vercel.app/assets/img/profile.webp">
+    <link rel="preload" href="assets/font/MiSansLatinVF.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="assets/img/profile.ico">
     <title>Daniels Soares · Développeur logiciel</title>
 
-
     <link rel="stylesheet" href="assets/swiper-bundle.min.css" />
 
-    <link rel="stylesheet" href="assets/newcss.css?v=288a65ac" />
-    <link rel="stylesheet" href="assets/interface.css?v=263dae3f">
+    <link rel="stylesheet" href="assets/newcss.css?v=1ebc1af1" />
+    <link rel="stylesheet" href="assets/interface.css?v=08001ccb">
     <!-- Vercel Web Analytics -->
     <script>
       window.va = window.va || function () { 
@@ -41,9 +41,10 @@
             <a href="#À-propos" data-translate="nav-about">À propos</a>
             <a href="#Réalisations" data-translate="areas">Réalisations</a>
             <a href="#Compétences" data-translate="nav-skills">Compétences</a>
-            <a href="#Formations" data-translate="nav-education">Formations</a>
             <a href="#Expériences" data-translate="nav-experience">Expériences</a>
+            <a href="#Formations" data-translate="nav-education">Formations</a>
             <a href="#Certifications" data-translate="nav-certifications">Certifications</a>
+            <a href="#Ecosystem" data-translate="eco-nav">Écosystème</a>
           </div>
         </div>
         <a href="#Projets" data-translate="nav-projects">Projets</a>
@@ -69,7 +70,6 @@
         <img src="assets/img/profile.webp" id="loader-logo" alt="Logo" data-translate="alt-logo">
     </div>
       <!--========================= Accueil =====================-->
-
 
       <section class="home section" id="Accueil">
         <div class="home__video-container">
@@ -177,7 +177,7 @@
             <p class="about__description" data-translate="about-description">Je conçois des applications web et Android ainsi que des logiciels de bureau pour Windows et Linux. Développeur principal et mainteneur de N-Zik, je travaille sur la lecture audio et l’interface du lecteur. Je suis aussi ouvert à une alternance ou à un emploi.</p>
 
             <a class="button button--flex" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1glNtnyar1Ll7NDn7uW5zG9CCCmBWKrn5/view">
-              <span data-translate="about-cv">Voir mon curriculum vitæ</span>
+              <span data-translate="about-cv">CV</span>
             </a>
             <p class="mobility"><span class="tile"><i aria-hidden="true" class="keyline kl-car"></i></span><span data-translate="mobility">Permis B · Véhicule personnel</span></p>
           </div>
@@ -295,50 +295,6 @@
         </div>
       </section>
 
-      <!--==================== formations ==================-->
-
-      <section class="history" id="Formations">
-        <h2 class="section__title" data-translate="education-title">Formations</h2>
-        <span class="section__subtitle" data-translate="education-subtitle">Des systèmes numériques au développement web</span>
-        <div class="history-list" id="education">
-          <details class="milestone">
-            <summary>
-              <span class="year">2026-2027<small data-translate="level-three">3e année</small></span>
-              <span class="marker"><i aria-hidden="true" class="keyline kl-graduation-cap"></i></span>
-              <span class="headline"><small data-translate="degree-but">Bachelor universitaire de technologie</small><strong data-translate="formation-but-title">Métiers du multimédia et de l’internet</strong><small data-translate="formation-but-location">Institut universitaire de technologie de Haguenau</small><small data-translate="track">Développement web et dispositifs interactifs</small></span>
-              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
-            </summary>
-            <div class="detail"><div class="expanded-copy"><p data-translate="education-but-desc">Je prépare le bachelor universitaire de technologie. Je recherche un stage en développement logiciel pour ma troisième année.</p></div></div>
-          </details>
-          <details class="milestone">
-            <summary>
-              <span class="year">2025-2026<small data-translate="level-two">2e année</small></span>
-              <span class="marker"><i aria-hidden="true" class="keyline kl-graduation-cap"></i></span>
-              <span class="headline"><small data-translate="degree-but">Bachelor universitaire de technologie</small><strong data-translate="formation-year-two">Métiers du multimédia et de l’internet</strong><small data-translate="formation-but-location">Institut universitaire de technologie de Haguenau</small><small data-translate="track">Développement web et dispositifs interactifs</small></span>
-              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
-            </summary>
-            <div class="detail"><div class="expanded-copy"><p data-translate="year-two-detail">J’ai intégré directement la deuxième année du bachelor universitaire de technologie après mon brevet de technicien supérieur. J’ai effectué mon stage chez Game Asset Factory au printemps 2026.</p></div></div>
-          </details>
-          <details class="milestone">
-            <summary>
-              <span class="year">2023-2025</span>
-              <span class="marker"><i aria-hidden="true" class="keyline kl-braces"></i></span>
-              <span class="headline"><small data-translate="degree-bts">Brevet de technicien supérieur</small><strong data-translate="formation-bts-title">Services informatiques aux organisations</strong><small data-translate="formation-bts-location">Lycée René-Cassin · Strasbourg</small><small data-translate="option-software">Option B · Solutions logicielles et applications métiers</small></span>
-              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
-            </summary>
-            <div class="detail"><div class="expanded-copy"><p data-translate="education-bts-desc">J’ai appris à concevoir des applications, à gérer des bases de données et à maintenir des logiciels.</p></div></div>
-          </details>
-          <details class="milestone">
-            <summary>
-              <span class="year">2020-2023</span>
-              <span class="marker"><i aria-hidden="true" class="keyline kl-network"></i></span>
-              <span class="headline"><small data-translate="degree-bac">Baccalauréat professionnel</small><strong data-translate="formation-bac-title">Systèmes numériques</strong><small data-translate="formation-bac-location">Lycée Philippe-Charles Goulden · Bischwiller</small><small data-translate="option-network">Option C · Réseaux informatiques et systèmes communicants</small></span>
-              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
-            </summary>
-            <div class="detail"><div class="expanded-copy"><p data-translate="education-bac-desc">Installation de postes de travail, configuration de réseaux et dépannage informatique.</p><p data-translate="education-bac-mention">Mention très bien</p></div></div>
-          </details>
-        </div>
-      </section>
       <section class="history" id="Expériences">
         <h2 class="section__title" id="experiences" data-translate="experience-title">Expériences professionnelles</h2>
         <span class="section__subtitle" data-translate="experience-subtitle">Mes stages en développement et en informatique</span>
@@ -409,6 +365,50 @@
         </div>
       </section>
 
+      <!--==================== formations ==================-->
+
+      <section class="history" id="Formations">
+        <h2 class="section__title" data-translate="education-title">Formations</h2>
+        <span class="section__subtitle" data-translate="education-subtitle">Des systèmes numériques au développement web</span>
+        <div class="history-list" id="education">
+          <details class="milestone">
+            <summary>
+              <span class="year">2026-2027<small data-translate="level-three">3e année</small></span>
+              <span class="marker"><i aria-hidden="true" class="keyline kl-graduation-cap"></i></span>
+              <span class="headline"><small data-translate="degree-but">Bachelor universitaire de technologie</small><strong data-translate="formation-but-title">Métiers du multimédia et de l’internet</strong><small data-translate="formation-but-location">Institut universitaire de technologie de Haguenau</small><small data-translate="track">Développement web et dispositifs interactifs</small></span>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
+            </summary>
+            <div class="detail"><div class="expanded-copy"><p data-translate="education-but-desc">Je prépare le bachelor universitaire de technologie. Je recherche un stage en développement logiciel pour ma troisième année.</p></div></div>
+          </details>
+          <details class="milestone">
+            <summary>
+              <span class="year">2025-2026<small data-translate="level-two">2e année</small></span>
+              <span class="marker"><i aria-hidden="true" class="keyline kl-graduation-cap"></i></span>
+              <span class="headline"><small data-translate="degree-but">Bachelor universitaire de technologie</small><strong data-translate="formation-year-two">Métiers du multimédia et de l’internet</strong><small data-translate="formation-but-location">Institut universitaire de technologie de Haguenau</small><small data-translate="track">Développement web et dispositifs interactifs</small></span>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
+            </summary>
+            <div class="detail"><div class="expanded-copy"><p data-translate="year-two-detail">J’ai intégré directement la deuxième année du bachelor universitaire de technologie après mon brevet de technicien supérieur. J’ai effectué mon stage chez Game Asset Factory au printemps 2026.</p></div></div>
+          </details>
+          <details class="milestone">
+            <summary>
+              <span class="year">2023-2025</span>
+              <span class="marker"><i aria-hidden="true" class="keyline kl-braces"></i></span>
+              <span class="headline"><small data-translate="degree-bts">Brevet de technicien supérieur</small><strong data-translate="formation-bts-title">Services informatiques aux organisations</strong><small data-translate="formation-bts-location">Lycée René-Cassin · Strasbourg</small><small data-translate="option-software">Option B · Solutions logicielles et applications métiers</small></span>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
+            </summary>
+            <div class="detail"><div class="expanded-copy"><p data-translate="education-bts-desc">J’ai appris à concevoir des applications, à gérer des bases de données et à maintenir des logiciels.</p></div></div>
+          </details>
+          <details class="milestone">
+            <summary>
+              <span class="year">2020-2023</span>
+              <span class="marker"><i aria-hidden="true" class="keyline kl-network"></i></span>
+              <span class="headline"><small data-translate="degree-bac">Baccalauréat professionnel</small><strong data-translate="formation-bac-title">Systèmes numériques</strong><small data-translate="formation-bac-location">Lycée Philippe-Charles Goulden · Bischwiller</small><small data-translate="option-network">Option C · Réseaux informatiques et systèmes communicants</small></span>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
+            </summary>
+            <div class="detail"><div class="expanded-copy"><p data-translate="education-bac-desc">Installation de postes de travail, configuration de réseaux et dépannage informatique.</p><p data-translate="education-bac-mention">Mention très bien</p></div></div>
+          </details>
+        </div>
+      </section>
     <!--=================== Certification ===================-->
     <section class="portfolio section" id="Certifications">
       <div class="gallery">
@@ -451,7 +451,6 @@
             </div>
           </div>
 
-
           <!-- ------------------------portfollio 1-------------------- -->
           <div class="portfolio__content grid swiper-slide">
             <img src="assets/img/secnum.webp" class="portfolio__img" alt="" />
@@ -486,8 +485,6 @@
         </div>
       </div>
     </section>
-
-
 
     <!--=================== Portfolio ===================-->
     <section class="portfolio section" id="Projets">
@@ -589,12 +586,50 @@
       </div>
     </section>
 
+    <section class="section" id="Ecosystem">
+      <h2 class="section__title" data-translate="eco-title">Écosystème et projets techniques</h2>
+      <span class="section__subtitle" data-translate="eco-sub">Du lecteur N-Zik aux services que j’héberge</span>
+      <div class="skills-list ecosystem">
+        <details>
+          <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-smartphone"></i></span><span data-translate="eco-0">N-Zik sur mobile et ordinateur</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
+          <div class="practice"><div class="expanded-copy"><dl>
+            <dt><a target="_blank" rel="noopener" href="https://github.com/N-Zik-Group/N-Zik">N-Zik</a></dt><dd data-translate="eco-0-0">Je développe et maintiens le lecteur Android, de la lecture audio à la navigation dans la bibliothèque.</dd>
+            <dt><a target="_blank" rel="noopener" href="https://github.com/N-Zik-Group/N-Zik-Desktop-Compagnon">N-Zik Desktop Companion</a></dt><dd data-translate="eco-0-1">Je travaille sur le compagnon Windows et Linux. Après avoir associé le téléphone, on peut parcourir sa bibliothèque et gérer la file d’attente sur ordinateur.</dd>
+            <dt><a target="_blank" rel="noopener" href="https://github.com/N-Zik-Group/N-Zik-Website">N-Zik Website</a></dt><dd data-translate="eco-0-2">Le site présente les fonctionnalités, les versions et les téléchargements.</dd>
+          </dl></div></div>
+        </details>
+        <details>
+          <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-code-xml"></i></span><span data-translate="eco-1">Bibliothèques de N-Zik</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
+          <div class="practice"><div class="expanded-copy"><dl>
+            <dt><a target="_blank" rel="noopener" href="https://github.com/N-Zik-Group/Better-Lyrics">Better-Lyrics</a></dt><dd data-translate="eco-1-0">Synchronisation des paroles avec la musique, mot par mot.</dd>
+            <dt><a target="_blank" rel="noopener" href="https://github.com/N-Zik-Group/Next-Visualizer">Next-Visualizer</a></dt><dd data-translate="eco-1-1">Affichage de barres, d’ondes et de particules qui réagissent au son.</dd>
+            <dt><a target="_blank" rel="noopener" href="https://github.com/N-Zik-Group/DiscordRPC">DiscordRPC</a></dt><dd data-translate="eco-1-2">Partage du titre en cours sur le profil Discord depuis Android.</dd>
+          </dl></div></div>
+        </details>
+        <details>
+          <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-server"></i></span><span data-translate="eco-2">Infrastructure personnelle</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
+          <div class="practice"><div class="expanded-copy"><dl>
+            <dt>Debian · Docker</dt><dd data-translate="eco-2-0">Je déploie et mets à jour mes services en conteneurs avec Dockge. Je gère leur accès avec Nginx Proxy Manager.</dd>
+            <dt>Nextcloud · Jellyfin</dt><dd data-translate="eco-2-1">Je synchronise mes fichiers avec Nextcloud et diffuse mes médias avec Jellyfin. Uptime Kuma surveille la disponibilité des services.</dd>
+          </dl></div></div>
+        </details>
+        <details>
+          <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-git-branch"></i></span><span data-translate="eco-3">Ma méthode de développement</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
+          <div class="practice"><div class="expanded-copy"><dl>
+            <dt><a target="_blank" rel="noopener" href="https://github.com/N-Zik-Group/N-Zik-Workspace">N-Zik Workspace</a></dt><dd data-translate="eco-3-0">Je partage les conventions de code entre les dépôts. Avec la méthode BMAD, je découpe chaque fonctionnalité en tâches vérifiables.</dd>
+            <dt>OpenCode · Gemini</dt><dd data-translate="eco-3-1">Je donne aux assistants les règles du projet et le périmètre de la tâche. Je relis les modifications et teste le comportement avant publication.</dd>
+          </dl></div></div>
+        </details>
+      </div>
+    </section>
+
     <!--===================== Contact Me =====================-->
     <section class="reach section" id="Me-Contacter">
       <h2 class="section__title" data-translate="contact-title">Me contacter</h2>
       <span class="section__subtitle" data-translate="contact-subtitle">Une proposition de stage, d’alternance ou d’emploi ?</span>
       <div class="contact-details">
-        <div class="address"><span class="tile"><i aria-hidden="true" class="keyline kl-mail"></i></span><a href="mailto:daniels-soares67@hotmail.com">daniels-soares67<wbr>@hotmail.com</a><button type="button" class="icon-action" data-label="copy" aria-label="Copier l’adresse"><i aria-hidden="true" class="keyline kl-copy"></i></button></div>
+        <div class="address"><span class="tile"><i aria-hidden="true" class="keyline kl-mail"></i></span><a id="mail-primary" href="mailto:daniels-soares67@hotmail.com">daniels-soares67<wbr>@hotmail.com</a><button type="button" class="icon-action" data-label="copy" aria-describedby="mail-primary" aria-label="Copier l’adresse"><i aria-hidden="true" class="keyline kl-copy"></i></button></div>
+        <div class="address"><span class="tile"><i aria-hidden="true" class="keyline kl-mail"></i></span><a id="mail-other" href="mailto:danielssoares@orange.fr">danielssoares<wbr>@orange.fr</a><button type="button" class="icon-action" data-label="copy" aria-describedby="mail-other" aria-label="Copier l’adresse"><i aria-hidden="true" class="keyline kl-copy"></i></button></div>
         <div class="address"><span class="tile"><i aria-hidden="true" class="keyline kl-map-pin"></i></span><span data-translate="contact-location-value">Alsace, France</span></div>
         <p data-translate="contact-note">Je recherche un stage en développement logiciel. Vous pouvez me présenter votre équipe, les missions proposées et la période envisagée.</p>
         <small role="status" aria-live="polite"></small>
@@ -641,53 +676,42 @@
         </div>
       </nav>
       <div class="footer-credits">
-        <a href="https://github.com/NEVARLeVrai/Portfolio#credits" target="_blank" rel="noopener" data-translate="credits">Crédits et licences</a>
+        <button type="button" aria-haspopup="dialog" aria-controls="credits-dialog" data-translate="credits">Crédits et licences</button>
         <button type="button" id="toggleFontButton" data-translate="footer-secret">SECRET</button>
       </div>
     </div>
   </footer>
+  <dialog id="credits-dialog" aria-labelledby="credits-heading">
+    <div class="dialog-body">
+      <div class="dialog-heading">
+        <span class="tile"><i class="keyline kl-file-text" aria-hidden="true"></i></span>
+        <h3 id="credits-heading" data-translate="credits">Crédits et licences</h3>
+        <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i class="keyline kl-x" aria-hidden="true"></i></button>
+      </div>
+      <dl>
+        <dt data-translate="credit-0">Polices</dt><dd>MiSans Latin VF · Xiaomi, Minecraft Enchantment</dd>
+        <dt data-translate="credit-1">Icônes</dt><dd>Keyline Icons · Bootstrap Icons</dd>
+        <dt data-translate="credit-2">Carrousels</dt><dd>Swiper</dd>
+        <dt data-translate="credit-3">Navigation et visuels</dt><dd>N-Zik · N-Zik Website</dd>
+      </dl>
+      <a class="button button--flex" href="https://github.com/NEVARLeVrai/Portfolio#credits" target="_blank" rel="noopener"><span data-translate="licenses-link">Consulter les licences sur GitHub</span></a>
+    </div>
+  </dialog>
+
 
   <!--================== SCROLL TOP ==================-->
   <a href="#Accueil" aria-label="Accueil" class="scrollup" id="scroll-up">
     <i aria-hidden="true" class="keyline kl-arrow-up scrollup__icon"></i>
   </a>
 
-
-  <script>
-    document.getElementById('copyright-year').textContent = new Date().getFullYear();
-    const toggleFontButton = document.getElementById('toggleFontButton');
-    const body = document.body;
-  
-    // Variable pour suivre l'état de la police
-    let isMiSans = true;
-  
-    toggleFontButton.addEventListener('click', () => {
-      if (isMiSans) {
-        // Change la police à "minecraft enchantment"
-        body.style.fontFamily = "'minecraft enchantment', sans-serif";
-      } else {
-        // Change la police à "Mi Sans"
-        body.style.fontFamily = "'Mi Sans', sans-serif";
-      }
-      // Inverse l'état
-      isMiSans = !isMiSans;
-    });
-  </script>
-
-
   <script type="text/javascript" src="assets/swiper-bundle.min.js"></script>
-  <script src="assets/ptj.js?v=89a322fb"></script>
-  <script src="assets/language-system.js?v=8e0ce43d"></script>
-
+  <script src="assets/ptj.js?v=02dcf224"></script>
+  <script src="assets/language-system.js?v=e301b7a1"></script>
 
   <script>
     window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
   </script>
   <script defer src="/_vercel/speed-insights/script.js"></script>
 
-  <script>
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-  </script>
-  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

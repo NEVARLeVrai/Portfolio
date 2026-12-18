@@ -8,12 +8,12 @@ button {border:none;background:none;cursor:pointer;color:inherit}
 .site-header,.site-header :is(nav,.brand,.right-icons,button) {display:flex;align-items:center}
 .site-header {
  position:fixed;z-index:5001;top:16px;left:50%;transform:translateX(-50%);
- width:92%;max-width:1200px;padding:12px clamp(24px,5.5vw,72px);border-radius:100px;
+ width:92%;max-width:1200px;padding:12px clamp(24px,5.5vw,72px);border-radius:100px;border:1px solid transparent;
  background:var(--nav-background-color,rgba(255,255,255,.72));-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);color:var(--ink);
  box-shadow:0 10px 40px #0001;transition:background .25s,box-shadow .25s;
  font-weight:600;gap:12px;
 }
-.dark-theme .site-header {box-shadow:0 10px 40px #0008;border:1px solid #ffffff0d}
+.dark-theme .site-header {box-shadow:0 10px 40px #0008;border-color:#ffffff0d}
 .site-header a {color:inherit}
 .site-header :is(a,button):hover {color:var(--first-color)}
 .site-header button {color:inherit}
@@ -79,12 +79,12 @@ button {border:none;background:none;cursor:pointer;color:inherit}
 .capability strong,.capability span[data-translate] {grid-column:1/-1}
 .capability strong {font-size:1.28rem}
 .capability span[data-translate] {margin-top:.4rem;font-size:.85rem;line-height:1.45;color:white}
-.capabilities dialog {
+dialog {
  margin:auto;border:1px solid var(--edge);border-radius:1.4rem;
  width:min(500px,92%);background:var(--container-color);color:var(--text-color);text-align:left;
  box-shadow:0 24px 80px #0004;max-height:86dvh
 }
-.capabilities dialog::backdrop {background:#09051999;backdrop-filter:blur(9px)}
+dialog::backdrop {background:#09051999;backdrop-filter:blur(9px)}
 body:has(dialog[open]) {overflow:hidden}
 .dialog-body {padding:clamp(1.5rem,5vw,2.25rem);line-height:1.6}
 #scroll-up.show-scroll {bottom:1rem}
@@ -145,12 +145,11 @@ dialog[open].leaving::backdrop {animation:veil .17s reverse both}
 @media(max-width:550px){
  .gallery-index {margin-bottom:1rem}
 
-
  .gallery .portfolio__content {gap:1rem}
 }
 /* Contact */
 .address {display:flex;align-items:center;gap:.65rem;font-size:.94rem}
-.address a {min-width:0;overflow-wrap:anywhere;color:var(--ink)}
+.address a {flex:1;min-width:0;overflow-wrap:anywhere;color:var(--ink)}
 .address a:hover {text-decoration:underline}
 .compose {display:grid;gap:1.1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
 .compose label {font-size:.9rem;font-weight:600;color:var(--ink)}
@@ -169,12 +168,12 @@ dialog[open].leaving::backdrop {animation:veil .17s reverse both}
 .capability .phones img:last-child {margin-top:40px}
 @media (max-width:370px) { .site-header nav {gap:4px} .site-header {gap:4px;font-size:11.5px} }
 
-.home .typing {white-space:normal}
-.home .highlight {color:var(--first-color);font-weight:800;text-shadow:none}
+.home .typing-2 {white-space:pre-line}
+.home .highlight {color:var(--first-color);font-weight:700;text-shadow:none}
 .home .home__scroll {grid-column:2;grid-row:2;justify-self:center}
 .home .home__scroll-button {margin:0;justify-content:center}
 .home .home__scroll-name {color:white}
-.home .typing,.home .typing-2 {opacity:1;width:100%;border:0;animation:none}
+.home .typing,.home .typing-2 {display:inline-block;width:100%}
 .home .typing.start-typing,.home .typing-2.start-typing {animation:enter .35s ease-out}
 
 .site-footer {border-top:1px solid var(--edge);background:var(--first-color-second);color:var(--ink);padding-inline:4%;font-size:14px;line-height:1.55}
@@ -270,14 +269,12 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
 .about__container > * {min-width:0}
 @media(max-width:680px){.about__container {grid-template-columns:1fr}}
 
-
 @media (hover:hover) {
  :is(.button,.icon-action,.compose button,.footer-social-links a,.home__social-icon,#scroll-up):hover,
  :is(summary,button):hover > :is(.tile,.skill-icon,.marker,.mini) {
   box-shadow:0 0 0 2px var(--edge);
  }
 }
-
 
 .main {--section-gap:clamp(128px,15vw,192px);--heading-gap:clamp(28px,4vw,48px);padding-bottom:var(--section-gap)}
 .home.section {
@@ -317,7 +314,6 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
  .main .reach .section__subtitle {text-wrap:balance}
 }
 
-
 /* Each accordion expands independently. Keep the accent on the leading rule. */
 .skills-column {min-width:0}
 .expanded-copy {
@@ -341,7 +337,6 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
  .skills-column details {order:var(--position)}
  .milestone .detail {margin:.75rem 0 0}
 }
-
 
 .dialog-heading {display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.85rem;align-items:center;margin-bottom:1.4rem}
 .dialog-heading h3 {margin:0;line-height:1.25;font-size:clamp(1.15rem,3vw,1.4rem);color:var(--ink);overflow-wrap:anywhere}
@@ -372,3 +367,12 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
  .history-list .year small {display:inline;margin-left:.75rem}
  .history-list .headline small:first-child {font-size:.82rem}
 }
+
+body.secret-font {--body-font:"minecraft enchantment",sans-serif}
+
+.ecosystem.skills-list {grid-template-columns:1fr}
+.ecosystem dt a {color:inherit;text-decoration:underline;text-decoration-color:var(--first-color);text-underline-offset:.2em}
+.ecosystem dt a:hover {text-decoration-thickness:2px}
+#credits-dialog dt {font-weight:600}
+#credits-dialog dd {margin:0 0 .85rem;color:var(--text-color)}
+#credits-dialog .button {width:100%;margin-top:.7rem;justify-content:center;text-align:center}
