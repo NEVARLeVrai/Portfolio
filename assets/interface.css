@@ -286,3 +286,10 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
  color:var(--first-color);
  font-weight:700;
 }
+
+@media (hover:hover) {
+ :is(.button,.icon-action,.compose button,.footer-social-links a,.home__social-icon,#scroll-up):hover,
+ :is(summary,button):hover > :is(.tile,.skill-icon,.marker,.mini) {
+  box-shadow:0 0 0 2px var(--edge);
+ }
+}

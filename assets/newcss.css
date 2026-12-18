@@ -34,7 +34,7 @@
   /*========= Mode de couleur HSL =========*/
   --first-color: #6629a3; /* Couleur principale en violet */
   --first-color-second: hsl(280, 70%, 75%); /* Plus clair pour un meilleur contraste */
-  --first-color-alt: color-mix(in srgb,var(--first-color) 85%,black);
+  --first-color-alt: var(--first-color);
   --first-color-lighter: hsl(250, 40%, 50%); /* Légèrement plus clair */
   --title-color: var(--first-color); /* Ajustement pour un meilleur contraste */
   --text-color: hsl(275, 30%, 20%); /* Plus sombre pour le texte */
@@ -2049,7 +2049,7 @@ body.dark-theme { --accent-ink: var(--ink); }
   width:2px;
   top:calc(var(--diameter) + .35rem);
   bottom:.35rem;
-  background:color-mix(in srgb,var(--first-color) 75%,transparent);
+  background:var(--first-color);
 }
 .milestone summary {
   display:grid;
