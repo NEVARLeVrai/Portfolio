@@ -134,7 +134,7 @@ document.querySelectorAll('.gallery').forEach(gallery => {
     });
   }
   const slider = new Swiper(container, {
-    loop:true, autoHeight:true, spaceBetween:24, speed:motion.matches ? 0 : 360,
+    loop:true, spaceBetween:24, speed:motion.matches ? 0 : 360,
     a11y:false, preventInteractionOnTransition:false,
     on:{init(){refresh(this);}, slideChange(){if(this.initialized)refresh(this);}}
   });
@@ -148,7 +148,7 @@ document.querySelectorAll('.gallery').forEach(gallery => {
     near = entry.isIntersecting;
     refresh(slider);
   }, {rootMargin:'700px 0px'}).observe(gallery);
-  const resize = () => requestAnimationFrame(() => { refresh(slider); slider.updateAutoHeight(0); });
+  const resize = () => requestAnimationFrame(() => { refresh(slider); });
   document.addEventListener('portfolio:language',resize);
   document.fonts.ready.then(resize);
 });

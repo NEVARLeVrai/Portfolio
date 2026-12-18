@@ -16,8 +16,8 @@
 
     <link rel="stylesheet" href="assets/swiper-bundle.min.css" />
 
-    <link rel="stylesheet" href="assets/newcss.css?v=4b4993c9" />
-    <link rel="stylesheet" href="assets/interface.css?v=e7fbaf4d">
+    <link rel="stylesheet" href="assets/newcss.css?v=ea14ce22" />
+    <link rel="stylesheet" href="assets/interface.css?v=d8893312">
     <!-- Vercel Web Analytics -->
     <script>
       window.va = window.va || function () { 
@@ -49,7 +49,7 @@
       <div class="right-icons">
         <button id="theme-button" type="button" data-label="theme" aria-label="Changer de thème"><i aria-hidden="true" class="keyline kl-sun"></i></button>
         <div class="popover">
-          <button type="button" aria-label="Changer de langue" data-label="language" aria-controls="languages" aria-expanded="false"><i aria-hidden="true" class="keyline kl-globe"></i><span id="current-lang">Français</span></button>
+          <button type="button" aria-label="Changer de langue" data-label="language" aria-controls="languages" aria-expanded="false"><i aria-hidden="true" class="keyline kl-globe"></i><span id="current-lang">Français</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></button>
           <div id="languages" class="section-dropdown" inert>
             <button type="button" data-lang="fr">Français</button>
             <button type="button" data-lang="en">English</button>
@@ -109,7 +109,7 @@
                       0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z"
                   />
                 </mask>
-                <g mask="url(#mask0)">
+                <g id="portrait" mask="url(#mask0)">
                   <path
                     d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346 
                       165.547 130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 
@@ -149,14 +149,13 @@
                 </a>
               </div>
             </div>
-          </div>
-
-          <div class="home__scroll">
+            <div class="home__scroll">
             <a href="#À-propos" class="home__scroll-button button--flex">
-              <i aria-hidden="true" class="keyline kl-mouse home__scroll-mouse"></i>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-mouse home__scroll-mouse"></i></span>
               <span class="home__scroll-name" data-translate="home-scroll">Scrollez vers le bas</span>
-              <i aria-hidden="true" class="keyline kl-arrow-down home__scroll-arrow"></i>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-arrow-down home__scroll-arrow"></i></span>
             </a>
+            </div>
           </div>
         </div>
 
@@ -171,7 +170,7 @@
         <span class="section__subtitle" data-translate="about-subtitle">Mon introduction</span>
 
         <div class="about__container container grid">
-          <div class="about__img"><i aria-hidden="true" class="keyline kl-code-panel"></i></div>
+          <svg class="about__img" viewBox="0 0 200 187" role="img" aria-label="Daniels Soares"><use href="#portrait"/></svg>
 
           <div class="about__data">
             <p class="about__description" data-translate="about-description">Je conçois des applications web et Android ainsi que des logiciels de bureau pour Windows et Linux. Développeur principal et mainteneur de N-Zik, je travaille sur la lecture audio et l’interface du lecteur. Je suis aussi ouvert à une alternance ou à un emploi.</p>
@@ -180,7 +179,7 @@
               <i aria-hidden="true" class="keyline kl-file-text"></i>
               <span data-translate="about-cv">CV</span>
             </a>
-            <p class="mobility"><i aria-hidden="true" class="keyline kl-car"></i><span data-translate="mobility">Permis B · Véhicule personnel</span></p>
+            <p class="mobility"><span class="tile"><i aria-hidden="true" class="keyline kl-car"></i></span><span data-translate="mobility">Permis B · Véhicule personnel</span></p>
           </div>
         </div>
       </section>
@@ -194,12 +193,12 @@
           <div class="capabilities">
             <button type="button" class="capability" aria-haspopup="dialog" aria-controls="area-0">
               <img src="assets/img/resto.jpg" alt="" loading="lazy">
-              <i aria-hidden="true" class="keyline kl-app-window"></i><i aria-hidden="true" class="keyline kl-arrow-up-right"></i>
+              <span class="tile"><i aria-hidden="true" class="keyline kl-app-window"></i></span><span class="mini"><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></span>
               <strong data-translate="area-0-0">Développement logiciel</strong><span data-translate="area-0-1">Applications · Architecture · Fonctionnalités</span>
             </button>
             <dialog id="area-0" aria-labelledby="heading-0">
               <div class="dialog-body">
-                <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i aria-hidden="true" class="keyline kl-x"></i></button><i aria-hidden="true" class="keyline kl-app-window"></i>
+                <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i aria-hidden="true" class="keyline kl-x"></i></button><span class="tile"><i aria-hidden="true" class="keyline kl-app-window"></i></span>
                 <h3 id="heading-0" data-translate="area-0-0">Développement logiciel</h3>
                 <p data-translate="area-0-2">Je développe des logiciels de bureau pour Windows et Linux. Je conçois de nouvelles fonctionnalités et je fais évoluer le code existant.</p>
                 <p data-translate="area-0-3">Chez INA Schaeffler, j’ai développé une application de traçabilité des contrôles de dureté en C# et SQL.</p>
@@ -207,12 +206,12 @@
             </dialog>
             <button type="button" class="capability" aria-haspopup="dialog" aria-controls="area-1">
               <img src="assets/img/sae.jpg" alt="" loading="lazy">
-              <i aria-hidden="true" class="keyline kl-globe"></i><i aria-hidden="true" class="keyline kl-arrow-up-right"></i>
+              <span class="tile"><i aria-hidden="true" class="keyline kl-globe"></i></span><span class="mini"><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></span>
               <strong data-translate="area-1-0">Développement web</strong><span data-translate="area-1-1">Front-end · Back-end · Full-stack</span>
             </button>
             <dialog id="area-1" aria-labelledby="heading-1">
               <div class="dialog-body">
-                <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i aria-hidden="true" class="keyline kl-x"></i></button><i aria-hidden="true" class="keyline kl-globe"></i>
+                <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i aria-hidden="true" class="keyline kl-x"></i></button><span class="tile"><i aria-hidden="true" class="keyline kl-globe"></i></span>
                 <h3 id="heading-1" data-translate="area-1-0">Développement web</h3>
                 <p data-translate="area-1-2">Je réalise des sites et des applications web, de l’interface à la base de données.</p>
                 <p data-translate="area-1-3">OmniMusique réunit des cours, un blog et une boutique. Les rôles déterminent qui peut gérer les contenus.</p>
@@ -220,25 +219,25 @@
             </dialog>
             <button type="button" class="capability" aria-haspopup="dialog" aria-controls="area-2">
               <span class="phones"><img src="assets/img/library.webp" alt=""><img src="assets/img/mobile.webp" alt=""><img src="assets/img/player.webp" alt=""></span>
-              <i aria-hidden="true" class="keyline kl-smartphone"></i><i aria-hidden="true" class="keyline kl-arrow-up-right"></i>
+              <span class="tile"><i aria-hidden="true" class="keyline kl-smartphone"></i></span><span class="mini"><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></span>
               <strong data-translate="area-2-0">Applications mobiles</strong><span data-translate="area-2-1">Android · Kotlin · Jetpack Compose</span>
             </button>
             <dialog id="area-2" aria-labelledby="heading-2">
               <div class="dialog-body">
-                <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i aria-hidden="true" class="keyline kl-x"></i></button><i aria-hidden="true" class="keyline kl-smartphone"></i>
+                <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i aria-hidden="true" class="keyline kl-x"></i></button><span class="tile"><i aria-hidden="true" class="keyline kl-smartphone"></i></span>
                 <h3 id="heading-2" data-translate="area-2-0">Applications mobiles</h3>
                 <p data-translate="area-2-2">Je développe des applications Android natives et j’assure leur maintenance.</p>
                 <p data-translate="area-2-3">Sur N-Zik, je travaille sur le lecteur audio, la navigation et l’intégration des composants multimédias.</p>
               </div>
             </dialog>
             <button type="button" class="capability" aria-haspopup="dialog" aria-controls="area-3">
-              <img src="assets/img/ui.webp" alt="" loading="lazy">
-              <i aria-hidden="true" class="keyline kl-panels-top-left"></i><i aria-hidden="true" class="keyline kl-arrow-up-right"></i>
+              <img src="assets/img/UI-UX.webp" alt="" loading="lazy">
+              <span class="tile"><i aria-hidden="true" class="keyline kl-panels-top-left"></i></span><span class="mini"><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></span>
               <strong data-translate="area-3-0">Design UX/UI</strong><span data-translate="area-3-1">Interfaces · Prototypage · Expérience utilisateur</span>
             </button>
             <dialog id="area-3" aria-labelledby="heading-3">
               <div class="dialog-body">
-                <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i aria-hidden="true" class="keyline kl-x"></i></button><i aria-hidden="true" class="keyline kl-panels-top-left"></i>
+                <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i aria-hidden="true" class="keyline kl-x"></i></button><span class="tile"><i aria-hidden="true" class="keyline kl-panels-top-left"></i></span>
                 <h3 id="heading-3" data-translate="area-3-0">Design UX/UI</h3>
                 <p data-translate="area-3-2">Je prépare des maquettes et des prototypes dans Figma pour tester les parcours avant de développer les écrans.</p>
                 <p data-translate="area-3-3">Pour un lecteur musical, je réfléchis notamment à la place des commandes et à l’accès à la file d’attente.</p>
@@ -256,43 +255,43 @@
 
         <div class="skills-list">
           <details>
-            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-smartphone"></i></span><span data-translate="practice-0">Android et mobile</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-smartphone"></i></span><span data-translate="practice-0">Android et mobile</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
             <div class="practice"><p>Kotlin · Jetpack Compose · Android Studio<br>Media3 / ExoPlayer · MediaCodec · FFmpeg · Protobuf</p><p data-translate="practice-0-detail">Architecture et maintenance de N-Zik. N-Zik Workspace regroupe les outils du projet.</p></div>
           </details>
           <details>
-            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-code-xml"></i></span><span data-translate="practice-1">Web et front-end</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-code-xml"></i></span><span data-translate="practice-1">Web et front-end</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
             <div class="practice"><p>HTML5 · CSS3 · JavaScript · PHP · Twig · WordPress</p></div>
           </details>
           <details>
-            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-app-window"></i></span><span data-translate="practice-2">Back-end et logiciels de bureau</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-app-window"></i></span><span data-translate="practice-2">Back-end et logiciels de bureau</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
             <div class="practice"><p>Windows · Linux · C# / .NET · Python · PHP · JavaScript</p><p data-translate="practice-2-detail">Architecture MVC, développement d’API, intégration de services et maintenance.</p></div>
           </details>
           <details>
-            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-graduation-cap"></i></span><span data-translate="practice-3">En formation à l’IUT</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-graduation-cap"></i></span><span data-translate="practice-3">En formation à l’IUT</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
             <div class="practice"><p>Symfony · Tailwind CSS</p></div>
           </details>
           <details>
-            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-database"></i></span><span data-translate="practice-4">Bases de données</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-database"></i></span><span data-translate="practice-4">Bases de données</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
             <div class="practice"><p>SQL · MySQL · Microsoft SQL Server</p><p data-translate="practice-4-detail">Modélisation, gestion de données et écriture de requêtes SQL.</p></div>
           </details>
           <details>
-            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-laptop"></i></span><span data-translate="practice-5">Outils de développement</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-laptop"></i></span><span data-translate="practice-5">Outils de développement</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
             <div class="practice"><p>Git · GitHub · VS Code · Android Studio · Figma · VirtualBox · Microsoft Office</p></div>
           </details>
           <details>
-            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-server"></i></span><span data-translate="practice-6">Infrastructure et systèmes</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
-            <div class="practice"><p>Linux (Debian, CachyOS) · Windows · Docker · Docker Desktop · Dockge · Nginx Proxy Manager · CasaOS</p><p data-translate="practice-6-detail">Déploiement et maintenance de services auto-hébergés en conteneurs.</p><p>Jellyfin · Nextcloud AIO · AdGuard Home · WireGuard / WG-Easy · Uptime Kuma</p></div>
+            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-server"></i></span><span data-translate="practice-6">Infrastructure et systèmes</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
+            <div class="practice"><dl><dt data-translate="systems">Systèmes</dt><dd>Linux (Debian, CachyOS) · Windows</dd><dt data-translate="containers">Conteneurs et accès</dt><dd>Docker · Docker Desktop · Dockge · Nginx Proxy Manager · CasaOS</dd><dt data-translate="hosted">Services auto-hébergés</dt><dd>Jellyfin · Nextcloud AIO · AdGuard Home · WireGuard / WG-Easy · Uptime Kuma</dd></dl></div>
           </details>
           <details>
-            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-brain-circuit"></i></span><span data-translate="practice-7">Développement assisté par IA</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
-            <div class="practice"><p>BMAD · OpenCode · Gemini · AGENTS.md</p><p data-translate="practice-7-detail">J’utilise des agents, des règles de projet et des compétences spécialisées pour structurer le travail et relire le code.</p></div>
+            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-bot"></i></span><span data-translate="practice-7">Développement assisté par IA</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
+            <div class="practice"><p data-translate="practice-7-detail">Sur N-Zik, je décris les tâches avec BMAD et je précise les règles du dépôt dans AGENTS.md. Avec OpenCode et Gemini, je relis les modifications avant de les intégrer.</p></div>
           </details>
           <details>
-            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-git-branch"></i></span><span data-translate="practice-8">Méthodes de développement</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-git-branch"></i></span><span data-translate="practice-8">Méthodes de développement</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
             <div class="practice"><p data-translate="practice-8-detail">Programmation orientée objet, modularisation, refactoring, optimisation, débogage et tests. Gestion des versions et collaboration open source avec Git.</p></div>
           </details>
           <details>
-            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-language"></i></span><span data-translate="practice-9">Langues</span><i aria-hidden="true" class="keyline kl-chevron-down"></i></summary>
+            <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-language"></i></span><span data-translate="practice-9">Langues</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
             <div class="practice"><p data-translate="practice-9-detail">Français courant · Anglais B2</p></div>
           </details>
         </div>
@@ -308,7 +307,7 @@
               <span class="year">2025–2027</span>
               <span class="marker"><i aria-hidden="true" class="keyline kl-graduation-cap"></i></span>
               <span class="headline"><strong data-translate="formation-but-title">BUT MMI · 3e année</strong><small data-translate="formation-but-location">IUT de Haguenau</small></span>
-              <i aria-hidden="true" class="keyline kl-chevron-down"></i>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
             </summary>
             <div class="detail"><p data-translate="education-but-desc">Parcours Développement web et dispositifs interactifs</p></div>
           </details>
@@ -317,7 +316,7 @@
               <span class="year">2023–2025</span>
               <span class="marker"><i aria-hidden="true" class="keyline kl-braces"></i></span>
               <span class="headline"><strong data-translate="formation-bts-title">BTS SIO · SLAM</strong><small data-translate="formation-bts-location">Lycée René-Cassin · Strasbourg</small></span>
-              <i aria-hidden="true" class="keyline kl-chevron-down"></i>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
             </summary>
             <div class="detail"><p data-translate="education-bts-desc">
                             Services informatiques aux organisations, option Solutions logicielles et applications métiers.
@@ -328,11 +327,9 @@
               <span class="year">2020–2023</span>
               <span class="marker"><i aria-hidden="true" class="keyline kl-network"></i></span>
               <span class="headline"><strong data-translate="formation-bac-title">Bac pro Systèmes numériques</strong><small data-translate="formation-bac-location">Lycée Philippe-Charles Goulden · Bischwiller</small></span>
-              <i aria-hidden="true" class="keyline kl-chevron-down"></i>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
             </summary>
-            <div class="detail"><p data-translate="education-bac-desc">
-                            Systèmes numériques, option Réseaux informatiques et systèmes communicants.
-                          </p><p data-translate="education-bac-mention">Mention Très bien</p></div>
+            <div class="detail"><p data-translate="education-bac-desc">Option Réseaux informatiques et systèmes communicants (RISC).</p><p data-translate="education-bac-mention">Mention très bien</p></div>
           </details>
         </div>
       </section>
@@ -346,22 +343,16 @@
               <span class="year">2026</span>
               <span class="marker"><i aria-hidden="true" class="keyline kl-box"></i></span>
               <span class="headline"><strong data-translate="exp-gaf2026-title">Développement web et 3D</strong><small data-translate="exp-gaf2026-location">Game Asset Factory</small><small data-translate="exp-gaf2026-stage">Stage de 2e année de BUT MMI</small></span>
-              <i aria-hidden="true" class="keyline kl-chevron-down"></i>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
             </summary>
-            <div class="detail"><time>13/04/26 – 05/06/26</time><p data-translate="exp-gaf2026-desc-1">
-                          <strong>Production 3D & UE5 :</strong> Réalisation d'un pack d'environnement urbain post-apocalyptique (fab.com). Modélisation (Blender), Texturing PBR (Substance Painter), assemblage et Blueprint (Unreal Engine 5).
-                        </p><p data-translate="exp-gaf2026-desc-2">
-                          <strong>Développement Web :</strong> Mise à jour du site portfolio de l'entreprise : correction SEO, sitemap, routage dynamique, menu déroulant stylisé et mentions légales.
-                        </p><p data-translate="exp-gaf2026-desc-3">
-                          <strong>Maintenance IT :</strong> Installation, maintenance et dépannage du serveur de synchronisation Nextcloud.
-                        </p></div>
+            <div class="detail"><time>13/04/26 – 05/06/26</time><p data-translate="exp-gaf2026-desc-1"><strong>Création 3D</strong>J’ai modélisé un décor urbain post-apocalyptique avec Blender, créé les textures PBR dans Substance Painter et assemblé la scène dans Unreal Engine 5 avec les Blueprints.</p><p data-translate="exp-gaf2026-desc-2"><strong>Portfolio de l’entreprise</strong>J’ai revu le référencement, le plan du site et le routage dynamique. J’ai aussi intégré un menu déroulant et les mentions légales.</p><p data-translate="exp-gaf2026-desc-3"><strong>Serveur Nextcloud</strong>J’ai installé, entretenu et dépanné le serveur de synchronisation.</p></div>
           </details>
           <details class="milestone">
             <summary>
               <span class="year">2025</span>
               <span class="marker"><i aria-hidden="true" class="keyline kl-code-xml"></i></span>
               <span class="headline"><strong data-translate="exp-gaf-title">Développeur web</strong><small data-translate="exp-gaf-location">Game Asset Factory · Dauendorf</small><small data-translate="exp-gaf-stage">Stage de 2e année de BTS SIO SLAM</small></span>
-              <i aria-hidden="true" class="keyline kl-chevron-down"></i>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
             </summary>
             <div class="detail"><time>06/01/25 – 07/02/25</time><p data-translate="experience-1-desc">
                           Mise en place de solutions de contrôle à distance, stockage cloud sécurisé, sécurisation des données et modernisation du site web de l'entreprise
@@ -372,7 +363,7 @@
               <span class="year">2024</span>
               <span class="marker"><i aria-hidden="true" class="keyline kl-database"></i></span>
               <span class="headline"><strong data-translate="exp-ina1-title">Développeur C# et SQL</strong><small data-translate="exp-ina1-location">INA Schaeffler · Haguenau</small><small data-translate="exp-ina1-stage">Stage de 1re année de BTS SIO SLAM</small></span>
-              <i aria-hidden="true" class="keyline kl-chevron-down"></i>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
             </summary>
             <div class="detail"><time>27/05/24 – 05/07/24</time><p data-translate="experience-2-desc">
                           Développement d'une application C# pour l'ajout de traçabilité du contrôle dureté des fours à chambre à la supervision du traitement thermique.
@@ -383,7 +374,7 @@
               <span class="year">2023</span>
               <span class="marker"><i aria-hidden="true" class="keyline kl-server"></i></span>
               <span class="headline"><strong data-translate="exp-oci-title">Technicien informatique</strong><small data-translate="exp-oci-location">Groupe OCI · Mundolsheim</small><small data-translate="exp-oci-stage">Stage bac pro SN</small></span>
-              <i aria-hidden="true" class="keyline kl-chevron-down"></i>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
             </summary>
             <div class="detail"><time>27/02/23 – 24/03/23</time><p data-translate="experience-3-desc">
                           Dépannage, installation, préparation de poste, réparation de PC Grant EST
@@ -395,7 +386,7 @@
               <span class="year">2022</span>
               <span class="marker"><i aria-hidden="true" class="keyline kl-wrench"></i></span>
               <span class="headline"><strong data-translate="exp-ina2-title">Technicien informatique</strong><small data-translate="exp-ina2-location">INA Schaeffler · Haguenau</small><small data-translate="exp-ina2-stage">Stage bac pro SN</small></span>
-              <i aria-hidden="true" class="keyline kl-chevron-down"></i>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
             </summary>
             <div class="detail"><time>26/09/22 – 21/10/22</time><p data-translate="experience-4-desc">
                           Dépannage, installation et préparation de poste pour l'entreprise
@@ -406,7 +397,7 @@
               <span class="year">2021–2022</span>
               <span class="marker"><i aria-hidden="true" class="keyline kl-headset"></i></span>
               <span class="headline"><strong data-translate="exp-allo-title">Technicien informatique</strong><small data-translate="exp-allo-location">Allo informatique</small><small data-translate="exp-allo-stage">Stage bac pro SN</small></span>
-              <i aria-hidden="true" class="keyline kl-chevron-down"></i>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
             </summary>
             <div class="detail"><time>07/06/22 – 01/07/22</time><time>10/01/22 – 04/02/22</time><time>01/02/21 – 19/02/21</time><p data-translate="experience-5-desc">
                           Dépannage, installation et préparation de poste pour l'entreprise
@@ -417,7 +408,7 @@
               <span class="year">2021</span>
               <span class="marker"><i aria-hidden="true" class="keyline kl-cpu"></i></span>
               <span class="headline"><strong data-translate="exp-siemens-title">Support informatique et C++</strong><small data-translate="exp-siemens-location">Siemens · Haguenau</small><small data-translate="exp-siemens-stage">Stage bac pro SN</small></span>
-              <i aria-hidden="true" class="keyline kl-chevron-down"></i>
+              <span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span>
             </summary>
             <div class="detail"><time>17/05/21 – 04/06/21</time><p data-translate="experience-6-desc">
                           Dépannage, installation et préparation et programmation C++
@@ -526,6 +517,14 @@
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
+            <div class="banner-frame"><img class="project-cover" alt="N-Zik Workspace" src="assets/img/n-zik-banner.png"></div>
+            <div class="portfolio__data">
+              <h3 class="portfolio__title" data-translate="project-workspace-title">N-Zik Workspace</h3>
+              <p class="portfolio__description"><span data-translate="project-workspace-desc">Règles de projet, outils partagés et méthode BMAD pour assister le développement des dépôts N-Zik avec l’IA.</span></p>
+              <div class="project-links"><a href="https://github.com/N-Zik-Group/N-Zik-Workspace" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a></div>
+            </div>
+          </article>
+          <article class="portfolio__content grid swiper-slide">
             <img class="project-cover" src="assets/img/sae.jpg" alt="OmniMusique · PHP · Twig · MySQL" width="1280" height="720">
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-sae-title">OmniMusique</h3>
@@ -539,14 +538,6 @@
               <h3 class="portfolio__title" data-translate="project-slither-title">Slither Arena</h3>
               <p class="portfolio__description"><span data-translate="project-slither-desc">Jeu de type Snake dans le navigateur. Gestion des collisions et des adversaires contrôlés par IA avec JavaScript et Canvas.</span></p>
               <div class="project-links"><a href="https://github.com/BUT-DW-Projects-SOARES/Game4-Slither-Arena" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a></div>
-            </div>
-          </article>
-          <article class="portfolio__content grid swiper-slide">
-            <div class="banner-frame"><img class="project-cover" alt="N-Zik Workspace" src="assets/img/n-zik-banner.png"></div>
-            <div class="portfolio__data">
-              <h3 class="portfolio__title" data-translate="project-workspace-title">N-Zik Workspace</h3>
-              <p class="portfolio__description"><span data-translate="project-workspace-desc">Règles de projet, outils partagés et méthode BMAD pour assister le développement des dépôts N-Zik avec l’IA.</span></p>
-              <div class="project-links"><a href="https://github.com/N-Zik-Group/N-Zik-Workspace" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span><i aria-hidden="true" class="keyline kl-arrow-up-right"></i></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
@@ -612,15 +603,15 @@
       <div>
         <h2 class="section__title" data-translate="contact-title">Me contacter</h2>
         <p data-translate="contact-subtitle">Une proposition de stage, d’alternance ou d’emploi ? Écrivez-moi directement ou préparez votre message ici.</p>
-        <div class="address"><i aria-hidden="true" class="keyline kl-mail"></i><a href="mailto:daniels-soares67@hotmail.com">daniels-soares67@hotmail.com</a><button type="button" class="icon-action" data-label="copy" aria-label="Copier l’adresse"><i aria-hidden="true" class="keyline kl-copy"></i></button></div>
-        <div class="address"><i aria-hidden="true" class="keyline kl-map-pin"></i><span data-translate="contact-location-value">Alsace, France</span></div>
+        <div class="address"><span class="tile"><i aria-hidden="true" class="keyline kl-mail"></i></span><a href="mailto:daniels-soares67@hotmail.com">daniels-soares67@hotmail.com</a><button type="button" class="icon-action" data-label="copy" aria-label="Copier l’adresse"><i aria-hidden="true" class="keyline kl-copy"></i></button></div>
+        <div class="address"><span class="tile"><i aria-hidden="true" class="keyline kl-map-pin"></i></span><span data-translate="contact-location-value">Alsace, France</span></div>
         <small role="status"></small>
       </div>
       <form class="compose">
-        <label><span data-translate="contact-firstname">Prénom</span><input id="firstname" autocomplete="given-name" required></label>
-        <label><span data-translate="contact-lastname">Nom</span><input id="lastname" autocomplete="family-name" required></label>
-        <label><span data-translate="contact-subject">Sujet</span><input id="subject" required></label>
-        <label><span data-translate="contact-message">Message</span><textarea id="message" rows="4" required></textarea></label>
+        <label><span class="field-title"><span class="mini"><i aria-hidden="true" class="keyline kl-user"></i></span><span data-translate="contact-firstname">Prénom</span></span><input id="firstname" autocomplete="given-name" required></label>
+        <label><span class="field-title"><span class="mini"><i aria-hidden="true" class="keyline kl-user"></i></span><span data-translate="contact-lastname">Nom</span></span><input id="lastname" autocomplete="family-name" required></label>
+        <label><span class="field-title"><span class="mini"><i aria-hidden="true" class="keyline kl-file-text"></i></span><span data-translate="contact-subject">Sujet</span></span><input id="subject" required></label>
+        <label><span class="field-title"><span class="mini"><i aria-hidden="true" class="keyline kl-message-square"></i></span><span data-translate="contact-message">Message</span></span><textarea id="message" rows="4" required></textarea></label>
         <button type="submit"><span data-translate="contact-send">Ouvrir ma messagerie</span><i aria-hidden="true" class="keyline kl-send"></i></button>
       </form>
     </section>
@@ -693,8 +684,8 @@
 
 
   <script type="text/javascript" src="assets/swiper-bundle.min.js"></script>
-  <script src="assets/ptj.js?v=7aa0c8de"></script>
-  <script src="assets/language-system.js?v=3a687009"></script>
+  <script src="assets/ptj.js?v=28093a36"></script>
+  <script src="assets/language-system.js?v=a10b2871"></script>
 
 
   <script>
