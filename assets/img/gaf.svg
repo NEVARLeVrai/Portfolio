@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320">
- <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#18152f"/><stop offset="1" stop-color="#392d57"/></linearGradient></defs>
- <rect width="800" height="320" fill="url(#g)"/>
- <g fill="none" stroke="#de97ff"><circle cx="634" cy="158" r="110" opacity=".21"/><circle cx="634" cy="158" r="134" opacity=".21"/><circle cx="634" cy="158" r="158" opacity=".21"/><circle cx="634" cy="158" r="182" opacity=".21"/><circle cx="634" cy="158" r="206" opacity=".21"/><circle cx="634" cy="158" r="230" opacity=".21"/><circle cx="634" cy="158" r="254" opacity=".21"/><circle cx="634" cy="158" r="278" opacity=".21"/><circle cx="634" cy="158" r="302" opacity=".21"/><circle cx="634" cy="158" r="326" opacity=".21"/><circle cx="634" cy="158" r="350" opacity=".21"/><circle cx="634" cy="158" r="374" opacity=".21"/><circle cx="634" cy="158" r="398" opacity=".21"/>
- <circle cx="634" cy="158" r="100" fill="#211935" stroke-width="2"/>
- <path transform="translate(564 88) scale(1.4)" d="M50 6L90 27V72L50 94L10 72V27ZM10 27L50 50L90 27M50 50V94M30 17L70 39" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
- <g font-family="Segoe UI,Arial,sans-serif"><text x="48" y="85" fill="#de97ff" font-size="21" letter-spacing="4">DS / 05</text>
- <text x="46" y="174" fill="white" font-size="39" font-weight="700">Game Asset Factory</text>
- <text x="49" y="230" fill="#de97ff" font-size="24">BTS SIO SLAM · 2025</text></g></svg>

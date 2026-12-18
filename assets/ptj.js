@@ -70,7 +70,27 @@ modalCloses.forEach((modalClose) => {
 
 /*======================= Swiper du portfolio ===================*/
 document.querySelectorAll(".portfolio__container").forEach((container) => {
+  // Only the visible slide owns a live player, including after looping.
+  function syncPlayers(swiper) {
+    const active = swiper.slides[swiper.activeIndex];
+    container.querySelectorAll("iframe[data-video]").forEach((frame) => {
+      if (active?.contains(frame)) {
+        if (!frame.hasAttribute("src")) frame.src = frame.dataset.video;
+      } else if (frame.hasAttribute("src")) {
+        frame.removeAttribute("src");
+      }
+    });
+    container.querySelectorAll("video").forEach((video) => {
+      if (!active?.contains(video)) video.pause();
+    });
+  }
+
   new Swiper(container, {
+    on: {
+      init() { syncPlayers(this); },
+      slideChange() { if (this.initialized) syncPlayers(this); },
+      slideChangeTransitionEnd() { syncPlayers(this); },
+    },
     loop: true,
     autoHeight: true,
     navigation: {

@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320">
- <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#18152f"/><stop offset="1" stop-color="#392d57"/></linearGradient></defs>
- <rect width="800" height="320" fill="url(#g)"/>
- <g fill="none" stroke="#84adff"><circle cx="634" cy="158" r="110" opacity=".21"/><circle cx="634" cy="158" r="134" opacity=".21"/><circle cx="634" cy="158" r="158" opacity=".21"/><circle cx="634" cy="158" r="182" opacity=".21"/><circle cx="634" cy="158" r="206" opacity=".21"/><circle cx="634" cy="158" r="230" opacity=".21"/><circle cx="634" cy="158" r="254" opacity=".21"/><circle cx="634" cy="158" r="278" opacity=".21"/><circle cx="634" cy="158" r="302" opacity=".21"/><circle cx="634" cy="158" r="326" opacity=".21"/><circle cx="634" cy="158" r="350" opacity=".21"/><circle cx="634" cy="158" r="374" opacity=".21"/><circle cx="634" cy="158" r="398" opacity=".21"/>
- <circle cx="634" cy="158" r="100" fill="#211935" stroke-width="2"/>
- <path transform="translate(564 88) scale(1.4)" d="M25 29V72M25 62Q25 47 50 47T75 29M25 29a9 9 0 1 1 .1 0M75 29a9 9 0 1 1 .1 0M25 90a9 9 0 1 1 .1 0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
- <g font-family="Segoe UI,Arial,sans-serif"><text x="48" y="85" fill="#84adff" font-size="21" letter-spacing="4">DS / 04</text>
- <text x="46" y="174" fill="white" font-size="47" font-weight="700">N-Zik Workspace</text>
- <text x="49" y="230" fill="#84adff" font-size="24">GitHub · BMAD</text></g></svg>
