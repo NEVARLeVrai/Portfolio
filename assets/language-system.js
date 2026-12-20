@@ -93,7 +93,7 @@ class LanguageSystem {
                 'about-subtitle': "Présentation",
                 'about-description': "Je conçois des applications web et Android ainsi que des logiciels de bureau pour Windows et Linux. Développeur principal et mainteneur de N-Zik, je travaille sur la lecture audio et l’interface du lecteur. Je suis aussi ouvert à une alternance ou à un emploi.",
                 'draft-note': "Ce formulaire ouvre un brouillon dans votre messagerie. Vous pouvez aussi copier une de mes adresses.",
-                'about-cv': "Demander mon CV",
+                'about-cv': "Voir mon CV (PDF)",
 
                 // Réalisations
                 'realisations-title': 'Ce que je peux réaliser',
@@ -320,7 +320,7 @@ class LanguageSystem {
                 'about-subtitle': 'My introduction',
                 'about-description': "I build web and Android apps and desktop software for Windows and Linux. As lead developer and maintainer of N-Zik, I work on audio playback and the player interface. I’m also open to work-study and employment opportunities.",
                 'draft-note': "This form opens a draft in your email app. You can also copy either email address.",
-                'about-cv': "Request my résumé",
+                'about-cv': "View my résumé (PDF)",
 
                 // Réalisations
                 'realisations-title': 'What I can create',
