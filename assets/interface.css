@@ -107,7 +107,7 @@ dialog[open].leaving::backdrop {animation:veil .17s reverse both}
 @media(max-width:680px){.capabilities,.skills-list {grid-template-columns:1fr}.capability {min-height:185px}}
 /* Media galleries */
 
-.gallery-head,.gallery-nav,.gallery-index,.project-links {display:flex;align-items:center}
+.gallery-head,.gallery-nav,.gallery-index {display:flex;align-items:center}
 .gallery-head {flex-direction:column;justify-content:center}
 .gallery-nav {justify-content:center;gap:1rem;margin-top:1.25rem}
 .gallery output {font-variant-numeric:tabular-nums;font-size:.95rem;min-width:3.3rem;text-align:center}
@@ -132,11 +132,16 @@ dialog[open].leaving::backdrop {animation:veil .17s reverse both}
 .gallery .portfolio__data > :is(a,.project-links) {margin-top:auto}
 .gallery .portfolio__description:last-of-type {padding-bottom:1rem}
 .gallery .portfolio__data i {margin:0;width:1.1rem;height:1.1rem}
-.project-links {display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:.65rem}
+.project-links {display:flex;flex-wrap:wrap;gap:.65rem}
+.project-links > * {flex:1 1 8rem;min-width:0}
+@media(max-width:620px){
+  .project-links:has(> :nth-child(4)) > * {flex-basis:45%}
+}
+.site-footer .footer-links a.button {background:var(--first-color);color:white;padding:.65rem 1rem;border-radius:.5rem;text-align:center}
 @media(max-width:500px){
  .project-links {gap:.4rem}
  .gallery .portfolio__data > a,.gallery .project-links :is(a,.play-demo) {min-height:56px;padding:.4rem;font-size:.88rem;line-height:1.3;overflow-wrap:anywhere}
- .gallery .project-links:has(a:nth-child(3)) i {display:none}
+
 }
 @media(max-width:550px), (max-height:500px) and (max-width:950px) {
   .gallery .portfolio__content > :first-child {max-width:clamp(260px,50svh,100%);justify-self:center}
@@ -381,9 +386,6 @@ body.secret-font {--body-font:"minecraft enchantment",sans-serif}
 .origins button {padding:.72rem .5rem;min-height:44px;font-weight:600;border-radius:.5rem;background:var(--paper);color:var(--ink);border:1px solid var(--edge);overflow-wrap:anywhere}
 .origins button:hover {border-color:var(--first-color)}
 .origins button[aria-pressed=true] {background:var(--first-color);color:white;border-color:transparent}
-.gallery .portfolio__data .related {display:flex;gap:1rem;margin:auto 0 1rem}
-.gallery .portfolio__data > .related + .project-links {margin-top:0}
-.gallery .portfolio__data .related a {width:auto;padding:0;color:var(--ink);background:none;text-decoration:underline;text-underline-offset:.2rem;font-size:.95rem}
 .origin-panel .portfolio__data {overflow-wrap:anywhere}
 .origin-panel .project-cover.unavailable {display:grid;place-items:center;aspect-ratio:2/1;padding:1rem;text-align:center;overflow-wrap:anywhere;font-weight:600}
 @media(max-width:680px){
