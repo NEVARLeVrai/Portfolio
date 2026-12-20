@@ -3,7 +3,7 @@
     "id": "BTS-SIO-SLAM-SOARES/Advanced-Search-Google-Tool",
     "description": "Visual Basic .NET desktop utility for filtering Google searches by website and file type.",
     "language": "Visual Basic .NET",
-    "date": "2026-02-11T15:14:23Z",
+    "date": "2026-12-20T16:34:49Z",
     "fork": false
   },
   {
@@ -28,6 +28,20 @@
     "fork": false
   },
   {
+    "id": "BUT-DW-Projects-SOARES/SAE-401-BorneToStras-Daniels",
+    "description": "Mirrored from GitLab Unistra · Daniels’s working copy · BorneToStras helps drivers plan routes around charging stations in Strasbourg.",
+    "language": "JavaScript",
+    "date": "2026-12-20T15:23:52Z",
+    "fork": false
+  },
+  {
+    "id": "BUT-DW-Projects-SOARES/SAE-401-BorneToStras-Main",
+    "description": "Mirrored from GitLab Unistra · Team project · BorneToStras helps drivers plan routes around charging stations in Strasbourg.",
+    "language": "JavaScript",
+    "date": "2026-12-20T15:15:50Z",
+    "fork": false
+  },
+  {
     "id": "BUT-DW-Projects-SOARES/SAE-402-Escape-Protocol-Daniels",
     "description": "Escape Protocol · Daniels’s working copy of a first-person game built with Unity, C# and Blender.",
     "language": "C#",
@@ -39,6 +53,34 @@
     "description": "Escape Protocol · Team project of a first-person game built with Unity, C# and Blender.",
     "language": "C#",
     "date": "2026-12-20T15:40:44Z",
+    "fork": false
+  },
+  {
+    "id": "BUT-DW-Projects-SOARES/SAE-501-Gestion-Projets-Daniels",
+    "description": "Mirrored from GitLab Unistra · Daniels’s working copy · Collaborative project management with tasks, sprints and a Kanban board.",
+    "language": "PHP",
+    "date": "2026-12-20T15:23:51Z",
+    "fork": false
+  },
+  {
+    "id": "BUT-DW-Projects-SOARES/SAE-501-Gestion-Projets-Main",
+    "description": "Mirrored from GitLab Unistra · Team project · Collaborative project management with tasks, sprints and a Kanban board.",
+    "language": "PHP",
+    "date": "2026-12-20T15:21:58Z",
+    "fork": false
+  },
+  {
+    "id": "BUT-DW-Projects-SOARES/SAE-501-UniShare-Daniels",
+    "description": "Mirrored from GitLab Unistra · Daniels’s working copy · UniShare matches teaching schedules to arrange shared rides to Haguenau.",
+    "language": "PHP",
+    "date": "2026-12-20T15:57:13Z",
+    "fork": false
+  },
+  {
+    "id": "BUT-DW-Projects-SOARES/SAE-501-UniShare-Main",
+    "description": "Mirrored from GitLab Unistra · Team project · UniShare matches teaching schedules to arrange shared rides to Haguenau.",
+    "language": "PHP",
+    "date": "2026-12-20T15:56:10Z",
     "fork": false
   },
   {
@@ -59,28 +101,28 @@
     "id": "N-Zik-Group/Better-Lyrics",
     "description": "Better-Lyrics is a library for parsing and managing TTML lyrics, including word-by-word synchronization support, used in the N-Zik project.",
     "language": "Kotlin",
-    "date": "2026-12-10T11:24:53Z",
+    "date": "2026-12-20T16:33:12Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/DiscordRPC",
     "description": "A standalone Discord Rich Presence (RPC) client for Android, built in Kotlin.",
     "language": "Kotlin",
-    "date": "2026-12-16T14:20:31Z",
+    "date": "2026-12-20T16:33:15Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/N-Zik",
     "description": "A multilingual YouTube Music frontend for Android, focused on performance, UI/UX refinements, feature expansion, and long-term support.",
     "language": "Kotlin",
-    "date": "2026-12-20T13:55:31Z",
+    "date": "2026-12-20T20:53:35Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/N-Zik-Desktop-Compagnon",
     "description": "A desktop companion for N-Zik with a familiar interface, local Wi-Fi pairing, and embedded VLC playback.",
     "language": "Kotlin",
-    "date": "2026-12-20T15:18:33Z",
+    "date": "2026-12-20T20:53:48Z",
     "fork": false
   },
   {
@@ -108,7 +150,7 @@
     "id": "N-Zik-Group/Next-Visualizer",
     "description": "Kotlin library for rendering spectrum bars, waves and particle effects from audio sessions.",
     "language": "Kotlin",
-    "date": "2026-12-10T22:08:45Z",
+    "date": "2026-12-20T16:33:17Z",
     "fork": false
   },
   {
