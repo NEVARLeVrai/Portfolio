@@ -383,7 +383,6 @@ body.secret-font {--body-font:"minecraft enchantment",sans-serif}
 .origins button[aria-pressed=true] {background:var(--first-color);color:white;border-color:transparent}
 .gallery .portfolio__data .related {display:flex;gap:1rem;margin:0 0 1rem}
 .gallery .portfolio__data .related a {width:auto;padding:0;color:var(--ink);background:none;text-decoration:underline;text-underline-offset:.2rem;font-size:.95rem}
-.no-source {display:block;margin-bottom:1rem;color:var(--text-color)}
 .origin-panel .portfolio__data {overflow-wrap:anywhere}
 .origin-panel .project-cover.unavailable {object-fit:contain;padding:2rem}
 @media(max-width:680px){

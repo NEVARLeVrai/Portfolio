@@ -4,7 +4,6 @@ class LanguageSystem {
         this.currentLanguage = 'fr';
         this.translations = {
             fr: {
-                'Drive': 'Google Drive',
                 'credits': 'Crédits et licences',
                 'eco-title': "Écosystème technique et environnement de développement",
                 'eco-sub': "Mes outils et ma façon de travailler",
@@ -191,7 +190,6 @@ class LanguageSystem {
                 'origin-person': "Personnels",
                 'origin-org': "Organisations",
                 'discord-project': "J’ai développé un bot Discord en Python pour modérer les échanges, gérer des rappels et écouter de la musique dans les salons vocaux.",
-                'no-source': "Aucun dépôt GitHub public",
                 'live-site': "Site officiel",
                 'project-purpose-4': "Site des journées portes ouvertes",
                 'project-purpose-3': "Site de boulangerie",
@@ -231,7 +229,6 @@ class LanguageSystem {
                 'footer-secret': 'SECRET'
             },
             en: {
-                'Drive': 'Google Drive',
                 'credits': 'Credits and licenses',
                 'eco-title': "Technical ecosystem and development environment",
                 'eco-sub': "My tools and how I work",
@@ -418,7 +415,6 @@ class LanguageSystem {
                 'origin-person': "Personal",
                 'origin-org': "Organisations",
                 'discord-project': "I built a Discord bot in Python for moderation, reminders and music playback in voice channels.",
-                'no-source': "No public GitHub repository",
                 'live-site': "Website",
                 'project-purpose-4': "Open day website",
                 'project-purpose-3': "Bakery website",
@@ -458,7 +454,6 @@ class LanguageSystem {
                 'footer-secret': 'SECRET'
             },
             de: {
-                'Drive': 'Google Drive',
                 'credits': 'Quellen und Lizenzen',
                 'eco-title': "Technisches Ökosystem und Entwicklungsumgebung",
                 'eco-sub': "Meine Werkzeuge und Arbeitsweise",
@@ -645,7 +640,6 @@ class LanguageSystem {
                 'origin-person': "Persönlich",
                 'origin-org': "Organisationen",
                 'discord-project': "Ich habe einen Discord-Bot in Python für Moderation, Erinnerungen und Musikwiedergabe in Sprachkanälen entwickelt.",
-                'no-source': "Kein öffentliches GitHub-Repository",
                 'live-site': "Website",
                 'project-purpose-4': "Website zum Tag der offenen Tür",
                 'project-purpose-3': "Website einer Bäckerei",
@@ -685,7 +679,6 @@ class LanguageSystem {
                 'footer-secret': 'GEHEIM'
             },
             es: {
-                'Drive': 'Google Drive',
                 'credits': 'Créditos y licencias',
                 'eco-title': "Ecosistema técnico y entorno de desarrollo",
                 'eco-sub': "Mis herramientas y mi forma de trabajar",
@@ -872,7 +865,6 @@ class LanguageSystem {
                 'origin-person': "Personales",
                 'origin-org': "Organizaciones",
                 'discord-project': "Desarrollé un bot de Discord en Python para moderar conversaciones, gestionar recordatorios y reproducir música en canales de voz.",
-                'no-source': "Sin repositorio público en GitHub",
                 'live-site': "Sitio web",
                 'project-purpose-4': "Sitio web de las jornadas de puertas abiertas",
                 'project-purpose-3': "Sitio web de una panadería",
