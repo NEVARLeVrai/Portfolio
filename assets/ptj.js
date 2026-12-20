@@ -4,6 +4,47 @@ document.getElementById('toggleFontButton').onclick = () => {
 };
 
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
+// Keep the first frame visible until playback starts.
+const still = document.querySelector('.home__background-video');
+const rain = document.createElement('video');
+rain.className = still.className;
+rain.muted = true;
+rain.loop = true;
+rain.playsInline = true;
+rain.setAttribute('aria-hidden', 'true');
+rain.style.visibility = 'hidden';
+still.after(rain);
+let inView = false;
+function updateRain() {
+  if (!inView || document.hidden || motion.matches || navigator.connection?.saveData) {
+    rain.pause();
+    if (motion.matches || navigator.connection?.saveData) {
+      rain.style.visibility = 'hidden';
+      still.src = 'assets/img/rain-still.webp';
+    }
+    return;
+  }
+  if (!rain.canPlayType('video/mp4; codecs="av01.0.04M.08"') || rain.error) {
+    still.src = 'assets/img/MatrixRainCodes.webp';
+    return;
+  }
+  if (!rain.src) rain.src = 'assets/img/rain.mp4';
+  rain.play().catch(error => {
+    if (error.name === 'NotSupportedError' && !motion.matches) still.src = 'assets/img/MatrixRainCodes.webp';
+  });
+}
+rain.onplaying = () => { rain.style.visibility = 'visible'; };
+rain.onerror = () => {
+  rain.style.visibility = 'hidden';
+  updateRain();
+};
+new IntersectionObserver(([entry]) => {
+  inView = entry.isIntersecting;
+  updateRain();
+}).observe(still);
+motion.addEventListener('change', updateRain);
+document.addEventListener('visibilitychange', updateRain);
+
 // Reveal the actual text without reflowing lines or splitting words for screen readers.
 function typeIntro(element, delay, duration) {
   const box = element.getBoundingClientRect();

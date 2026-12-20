@@ -89,14 +89,13 @@ class LanguageSystem {
                 // Accueil
                 'home-title': "Bonjour, je suis",
                 'home-subtitle': "Développeur logiciel<br>Web · Android · Windows · Linux",
-                'home-description': "Étudiant en troisième année à Haguenau, je développe des applications pour le web, les téléphones et les ordinateurs. Je recherche un stage en développement logiciel.",
+                'home-description': "En troisième année à Haguenau, je recherche un stage en développement logiciel. Je suis aussi ouvert à une alternance ou à un emploi.",
                 'home-contact-btn': 'Me Contacter',
                 'home-projects-btn': 'Mes Projets',
                 'home-scroll': "Faire défiler",
 
                 // Alts
                 'alt-logo': 'Logo',
-                'alt-matrix-rain': 'Pluie de code Matrix',
 
                 // À propos
                 'about-title': 'À propos',
@@ -133,7 +132,7 @@ class LanguageSystem {
                 'formation-bts-location': 'Lycée René-Cassin · Strasbourg',
                 'formation-bac-title': "Systèmes numériques",
                 'formation-bac-location': 'Lycée Philippe-Charles Goulden · Bischwiller',
-                'education-but-desc': "Je prépare le bachelor universitaire de technologie. Je recherche un stage en développement logiciel pour ma troisième année.",
+                'education-but-desc': "En troisième année, je me spécialise dans le développement web et la création de dispositifs interactifs. Je recherche un stage pour mettre ces compétences en pratique.",
                 'education-bts-desc': "J’ai appris à concevoir des applications, à gérer des bases de données et à maintenir des logiciels.",
                 'education-bac-desc': "Installation de postes de travail, configuration de réseaux et dépannage informatique.",
                 'education-bac-mention': "Mention très bien",
@@ -224,7 +223,7 @@ class LanguageSystem {
                 'contact-subtitle': 'Une proposition de stage, d’alternance ou d’emploi ?',
                 'copy': "Copier l’adresse",
                 'copied': "Adresse copiée",
-                'contact-note': "Je recherche un stage en développement logiciel. Vous pouvez me présenter votre équipe, les missions proposées et la période envisagée.",
+                'contact-note': "Je cherche en priorité un stage de troisième année en développement logiciel. Parlez-moi de votre équipe, des missions et des dates envisagées.",
                 'contact-location-value': 'Alsace, France',
                 'contact-firstname': 'Prénom',
                 'contact-lastname': 'Nom',
@@ -321,14 +320,13 @@ class LanguageSystem {
                 // Accueil
                 'home-title': "Hi, I’m",
                 'home-subtitle': "Software developer<br>Web · Android · Windows · Linux",
-                'home-description': "I’m a third-year student in Haguenau. I build web, mobile and desktop applications and am looking for a software development internship.",
+                'home-description': "I’m looking for a software development internship for my third year of study in Haguenau. I’m also open to a work-study position or a job.",
                 'home-contact-btn': 'Contact Me',
                 'home-projects-btn': 'My Projects',
                 'home-scroll': "Scroll down",
 
                 // Alts
                 'alt-logo': 'Logo',
-                'alt-matrix-rain': 'Matrix code rain',
 
                 // À propos
                 'about-title': 'About',
@@ -365,7 +363,7 @@ class LanguageSystem {
                 'formation-bts-location': 'René-Cassin Vocational High School<Br>Strasbourg',
                 'formation-bac-title': "Digital systems",
                 'formation-bac-location': 'Philippe-Charles Goulden High School<Br>Bischwiller',
-                'education-but-desc': "I’m completing my university bachelor’s degree in technology and looking for a software development internship.",
+                'education-but-desc': "In my third year, I’m specialising in web development and interactive systems. I’m looking for an internship where I can put these skills into practice.",
                 'education-bts-desc': "I learned to build applications, manage databases and maintain software.",
                 'education-bac-desc': "Workstation setup, network configuration and troubleshooting.",
                 'education-bac-mention': 'Very Good Mention',
@@ -456,7 +454,7 @@ class LanguageSystem {
                 'contact-subtitle': 'Have an internship, work-study position or job in mind?',
                 'copy': "Copy email address",
                 'copied': "Email copied",
-                'contact-note': "I’m looking for a software development internship. Tell me about your team, the work involved and the dates you have in mind.",
+                'contact-note': "My priority is a software development internship for my third year. Tell me about your team, the role and the dates you have in mind.",
                 'contact-location-value': 'Alsace, France',
                 'contact-firstname': 'First Name',
                 'contact-lastname': 'Last Name',
