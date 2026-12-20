@@ -138,6 +138,15 @@ window.portfolioCatalog = {
         "en": "Course project built with Laravel."
       },
       "rank": 85
+    },
+    "BUT-DW-Projects-SOARES/SAE-402-Escape-Protocol-Main": {
+      "title": "Escape Protocol",
+      "description": {
+        "fr": "Projet universitaire de création 3D réalisé avec Unity et Blender.",
+        "en": "University 3D project built with Unity and Blender."
+      },
+      "stack": "C#",
+      "rank": 120
     }
   },
   "snapshot": [
@@ -230,6 +239,18 @@ window.portfolioCatalog = {
       "language": "Visual Basic .NET",
       "fork": false,
       "date": "2026-02-11T15:14:23Z"
+    },
+    {
+      "id": "BUT-DW-Projects-SOARES/SAE-402-Escape-Protocol-Main",
+      "language": "C#",
+      "fork": false,
+      "date": "2026-04-12T14:30:03Z"
+    },
+    {
+      "id": "BUT-DW-Projects-SOARES/SAE-402-Escape-Protocol-Daniels",
+      "language": "C#",
+      "fork": false,
+      "date": "2026-04-12T14:30:17Z"
     }
   ]
 };

@@ -43,7 +43,7 @@ The portfolio is a single static page built with **HTML, CSS and JavaScript**. I
 
 ## Managing the project gallery
 
-The gallery separates open source, personal, academic and professional work. Each group starts with hand-picked projects from `index.html`. Projects with a video keep a local poster and stream the MP4 from the corresponding GitHub repository at a pinned commit. All other slides use the GitHub repository preview and fall back to the repository name if the image cannot load. Related repositories can share a single slide.
+The gallery separates open source, personal, academic and professional work. Each group starts with hand-picked projects from `index.html`. Projects with a video keep a local poster and stream the MP4 from the corresponding GitHub repository at a pinned commit. All other slides use the GitHub repository preview and fall back to the repository name if the image cannot load. In every category, visible repositories named `Project-Main` and `Project-Daniels` under the same owner share one slide with a source selector. A single visible repository links directly to its code. Hand-picked slides take priority.
 
 Additional projects appear in the same carousel after the featured slides. They use public GitHub data. GitHub Actions checks public repositories every six hours and when the catalogue configuration changes. It uses the temporary workflow token and publishes only changed metadata to the separate `project-feed` branch. A failed check leaves the previous file intact.
 

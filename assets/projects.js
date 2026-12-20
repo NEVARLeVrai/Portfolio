@@ -5,7 +5,7 @@
   const config = window.portfolioCatalog;
   const featured = new Set([...section.querySelectorAll('a[href^="https://github.com/"]')]
     .map(link => link.pathname.slice(1).toLowerCase()));
-  const cacheKey = 'portfolio-repositories-v5';
+  const cacheKey = 'portfolio-repositories-v6';
   let records = config.snapshot;
   let cached;
   try { cached = JSON.parse(localStorage.getItem(cacheKey)); } catch {}
@@ -48,6 +48,27 @@
     return edit?.group || config.owners[owner] || 'org';
   }
 
+  // Only pair public, visible repositories in the same owner and gallery.
+  function groupSources(rows) {
+    const byId = new Map(rows.map(row => [row.id.toLowerCase(), row]));
+    const paired = new Set();
+    const cards = [];
+    for (const row of rows) {
+      if (paired.has(row.id)) continue;
+      const base = row.id.replace(/-(main|daniels)$/i, '');
+      const team = byId.get(base.toLowerCase() + '-main');
+      const personal = byId.get(base.toLowerCase() + '-daniels');
+      if (base === row.id || !team || !personal) {
+        cards.push(row);
+        continue;
+      }
+      paired.add(team.id);
+      paired.add(personal.id);
+      cards.push({...team, personal: personal.id});
+    }
+    return cards;
+  }
+
   function card(row) {
     const edit = config.entries[row.id] || {};
     const slide = document.createElement('article');
@@ -62,7 +83,8 @@
     data.className = 'portfolio__data';
     const title = document.createElement('h3');
     title.className = 'portfolio__title';
-    title.textContent = edit.title || row.id.split('/')[1];
+    const name = row.id.split('/')[1];
+    title.textContent = edit.title || (row.personal ? name.replace(/-main$/i, '').replaceAll('-', ' ') : name);
     const info = document.createElement('p');
     info.className = 'portfolio__description';
     const description = document.createElement('span');
@@ -70,11 +92,25 @@
     info.append(description);
     const stack = [edit.stack || row.language, row.fork ? 'Fork' : ''].filter(Boolean).join(' · ');
     if (stack) info.append((description.textContent ? ' · ' : '') + stack);
-    const link = document.createElement('a');
+    const link = document.createElement(row.personal ? 'button' : 'a');
     link.className = 'button';
-    link.href = 'https://github.com/' + row.id;
-    link.target = '_blank';
-    link.rel = 'noopener';
+    const url = 'https://github.com/' + row.id;
+    if (row.personal) {
+      const dialog = document.getElementById('sources-pair');
+      link.type = 'button';
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.setAttribute('aria-controls', dialog.id);
+      link.onclick = () => {
+        dialog.querySelector('h3').textContent = title.textContent;
+        dialog.querySelector('[data-translate="team-code"]').href = url;
+        dialog.querySelector('[data-translate="my-version"]').href = 'https://github.com/' + row.personal;
+        dialog.showModal();
+      };
+    } else {
+      link.href = url;
+      link.target = '_blank';
+      link.rel = 'noopener';
+    }
     link.dataset.translate = 'project-code';
     link.textContent = section.querySelector('[data-translate="project-code"]').textContent;
     data.append(title, info, link);
@@ -86,10 +122,10 @@
     updateHeading(controls.find(button => button.getAttribute('aria-pressed') === 'true').dataset.origin);
     for (const button of controls) {
       const panel = document.getElementById(button.getAttribute('aria-controls'));
-      const repos = records.filter(row => /^[\w.-]+\/[\w.-]+$/.test(row.id) && groupOf(row) === button.dataset.origin)
+      const repos = groupSources(records.filter(row => /^[\w.-]+\/[\w.-]+$/.test(row.id) && groupOf(row) === button.dataset.origin))
         .sort((a,b) => (config.entries[b.id]?.rank || 0) - (config.entries[a.id]?.rank || 0) ||
           b.date.localeCompare(a.date));
-      const key = JSON.stringify(repos.map(row => [row.id, row.language, row.description]));
+      const key = JSON.stringify(repos.map(row => [row.id, row.personal, row.language, row.description]));
       if (panel.dataset.listKey === key) continue;
       panel.dataset.listKey = key;
       panel.dispatchEvent(new CustomEvent('repositories', {detail:repos.map(card)}));

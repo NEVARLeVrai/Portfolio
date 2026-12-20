@@ -125,6 +125,9 @@ galleries.forEach(container => galleryResize.observe(container));
 document.querySelectorAll('[aria-haspopup="dialog"]').forEach(button => {
   const modal = document.getElementById(button.getAttribute('aria-controls'));
   button.onclick = () => modal.showModal();
+});
+
+document.querySelectorAll("dialog").forEach(modal => {
   function dismiss() {
     if (motion.matches) return modal.close();
     if (modal.classList.contains('leaving')) return;
