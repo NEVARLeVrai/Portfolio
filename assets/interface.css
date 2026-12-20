@@ -64,7 +64,7 @@ button {border:none;background:none;cursor:pointer;color:inherit}
 }
 @media(max-width:370px){.site-header {font-size:12px}.right-icons i {width:17px;height:17px}}
 /* Work examples and skills */
-.capabilities,.skills-list,.gallery,.reach,.about__container {width:min(768px,calc(100% - 2.5rem));margin-inline:auto}
+.capabilities,.skills-list,.gallery,.reach,.work-method,.about__container {width:min(768px,calc(100% - 2.5rem));margin-inline:auto}
 .capabilities,.skills-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .capability {
  display:grid;grid-template-columns:1fr auto;align-content:end;text-align:left;isolation:isolate;
@@ -370,7 +370,6 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
 
 body.secret-font {--body-font:"minecraft enchantment",sans-serif}
 
-.ecosystem.skills-list {grid-template-columns:1fr}
 #credits-dialog dt {font-weight:600}
 #credits-dialog dd {margin:0 0 .85rem;color:var(--text-color)}
 #credits-dialog .button {width:100%;margin-top:.7rem;justify-content:center;text-align:center}
@@ -391,4 +390,12 @@ body.secret-font {--body-font:"minecraft enchantment",sans-serif}
  .origins {grid-template-columns:repeat(2,minmax(0,1fr));font-size:.92rem}
  .project-heading .section__subtitle {min-height:3em}
  .origins button {font-size:clamp(.8rem,3.8vw,.94rem);padding-inline:.25rem}
+}
+
+.work-method {display:grid;gap:2.25rem}
+.work-method article {display:grid;grid-template-columns:30% 1fr;gap:2rem}
+.work-method h3 {color:var(--ink);font-size:1.15rem;line-height:1.4;text-wrap:balance}
+.work-method p {line-height:1.65}
+@media(max-width:680px){
+  .work-method article {grid-template-columns:1fr;gap:.5rem}
 }
