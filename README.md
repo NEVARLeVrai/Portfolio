@@ -15,7 +15,7 @@
 
 ## ✨ Features
 
-- **Project gallery**. Browse screenshots, watch demonstrations and open source repositories when available. N-Zik and its development workspace appear together.
+- **Project gallery**. Browse GitHub previews, watch video demos and open the source code. N-Zik and its development workspace appear together.
 - **Education and experience**. Expand a timeline entry to read about a course, internship or technical assignment. Dates, qualifications and specialisations remain visible when collapsed.
 - **Skills**. Explore development tools, languages and methods by topic. The site distinguishes technologies I use in projects from those I am learning in class.
 - **N-Zik ecosystem**. Explore the Android player, desktop companion, synchronised lyrics, audio visualisation and shared development tools. A separate panel explains how I set up Nextcloud and Jellyfin for a friend on Windows using Docker Desktop and Nginx Proxy Manager.
@@ -43,13 +43,13 @@ The portfolio is a single static page built with **HTML, CSS and JavaScript**. I
 
 ## Managing the project gallery
 
-The gallery separates open source, personal, academic and professional work. Each group starts with hand-picked projects from `index.html`. This keeps screenshots, video demonstrations and links available even when GitHub is unreachable. Related repositories can share a single slide.
+The gallery separates open source, personal, academic and professional work. Each group starts with hand-picked projects from `index.html`. Projects with a video keep their local poster and Drive player. All other slides use the GitHub repository preview and fall back to the repository name if the image cannot load. Related repositories can share a single slide.
 
 Additional projects appear in the same carousel after the featured slides. They use public GitHub data. The browser discovers public organisations, fetches repositories as the gallery approaches the viewport and caches the result locally for 24 hours. No token is required. When a request fails, the gallery falls back to cached records or the bundled snapshot.
 
 - Map GitHub accounts to groups in `owners`. New organisations default to the open source group.
 - Use `hidden` for repositories that should stay out of the gallery. The automatic list skips unselected archives, empty or disabled repositories, unselected forks and repositories already linked in a slide.
-- Use `entries` to set a title, translated description, ranking, stack, group or custom image. A higher rank places a slide earlier in the list.
+- Use `entries` to set a title, translated description, ranking, stack or group. A higher rank places a slide earlier in the list.
 - Keep `snapshot` in sync with curated public entries so the first visit works without the GitHub API.
 
 ## 🚀 Local preview

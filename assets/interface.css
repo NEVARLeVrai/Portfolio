@@ -120,8 +120,8 @@ dialog[open].leaving::backdrop {animation:veil .17s reverse both}
 .gallery .swiper-wrapper {height:auto;align-items:stretch}
 .gallery .portfolio__content {height:auto;grid-template-rows:auto 1fr;padding:0;row-gap:1.3rem;grid-template-columns:minmax(0,1fr);align-content:start;opacity:.5;transition:opacity .32s}
 .gallery .swiper-slide-active {opacity:1}
-.gallery :is(.project-cover,.portfolio__img,.banner-frame,.movie) {display:block;position:relative;width:100%;height:auto;aspect-ratio:16/9;border:0;border-radius:1.1rem;object-fit:contain;overflow:hidden;background:var(--container-color)}
-.gallery .banner-frame img {height:100%;object-fit:cover;transform:scale(1.215);background:transparent}
+.gallery :is(.project-cover,.portfolio__img,.movie) {display:block;position:relative;width:100%;height:auto;aspect-ratio:16/9;border:0;border-radius:1.1rem;object-fit:contain;overflow:hidden;background:var(--container-color)}
+.origin-panel img.project-cover {aspect-ratio:2/1}
 .movie img,.gallery .movie iframe {position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .gallery .movie iframe {opacity:0;transition:opacity .22s}
 .gallery .movie iframe.ready {opacity:1}
@@ -377,6 +377,7 @@ body.secret-font {--body-font:"minecraft enchantment",sans-serif}
 
 #Projets [hidden] {display:none}
 .project-heading {width:min(768px,calc(100% - 2.5rem));margin-inline:auto}
+.project-heading .section__subtitle {text-wrap:balance}
 .origins {display:grid;grid-template-columns:repeat(4,1fr);gap:.45rem;margin-bottom:1.6rem}
 .origins button {padding:.72rem .5rem;min-height:44px;font-weight:600;border-radius:.5rem;background:var(--paper);color:var(--ink);border:1px solid var(--edge);overflow-wrap:anywhere}
 .origins button:hover {border-color:var(--first-color)}
@@ -384,7 +385,9 @@ body.secret-font {--body-font:"minecraft enchantment",sans-serif}
 .gallery .portfolio__data .related {display:flex;gap:1rem;margin:0 0 1rem}
 .gallery .portfolio__data .related a {width:auto;padding:0;color:var(--ink);background:none;text-decoration:underline;text-underline-offset:.2rem;font-size:.95rem}
 .origin-panel .portfolio__data {overflow-wrap:anywhere}
-.origin-panel .project-cover.unavailable {object-fit:contain;padding:2rem}
+.origin-panel .project-cover.unavailable {display:grid;place-items:center;aspect-ratio:2/1;padding:1rem;text-align:center;overflow-wrap:anywhere;font-weight:600}
 @media(max-width:680px){
  .origins {grid-template-columns:repeat(2,minmax(0,1fr));font-size:.92rem}
+ .project-heading .section__subtitle {min-height:3em}
+ .origins button {font-size:clamp(.8rem,3.8vw,.94rem);padding-inline:.25rem}
 }

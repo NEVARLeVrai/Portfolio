@@ -11,7 +11,23 @@
   try { cached = JSON.parse(localStorage.getItem(cacheKey)); } catch {}
   if (Array.isArray(cached?.data)) records = cached.data;
 
+  function updateHeading(key) {
+    const group = section.querySelector('[data-origin="org"] span');
+    const subtitle = section.querySelector('.section__subtitle');
+    const teams = records.some(row => groupOf(row) === 'org' && !row.id.startsWith('N-Zik-Group/'));
+    group.dataset.translate = teams ? 'origin-group' : 'origin-org';
+    subtitle.dataset.translate = key === 'org'
+      ? (teams ? 'context-group' : 'projects-subtitle')
+      : 'context-' + key;
+    if (window.languageSystem) {
+      for (const element of [group, subtitle]) {
+        element.textContent = window.languageSystem.translateText(element.dataset.translate);
+      }
+    }
+  }
+
   function select(key) {
+    updateHeading(key);
     for (const button of controls) {
       const current = button.dataset.origin === key;
       button.setAttribute('aria-pressed', String(current));
@@ -38,7 +54,7 @@
     image.className = 'project-cover';
     image.loading = 'lazy';
     image.alt = '';
-    image.src = edit.image || 'https://opengraph.githubassets.com/1/' + row.id;
+    image.src = 'https://opengraph.githubassets.com/1/' + row.id;
     const data = document.createElement('div');
     data.className = 'portfolio__data';
     const title = document.createElement('h3');
@@ -64,6 +80,7 @@
   }
 
   function render() {
+    updateHeading(controls.find(button => button.getAttribute('aria-pressed') === 'true').dataset.origin);
     for (const button of controls) {
       const panel = document.getElementById(button.getAttribute('aria-controls'));
       const repos = records.filter(row => /^[\w.-]+\/[\w.-]+$/.test(row.id) && groupOf(row) === button.dataset.origin)
@@ -114,12 +131,17 @@
       if (text) slide.querySelector('.portfolio__description span').textContent = text;
     });
   });
-  section.addEventListener('error', event => {
-    const image = event.target;
-    if (!image.matches('img.project-cover') || image.classList.contains('unavailable')) return;
-    image.classList.add('unavailable');
-    image.src = 'assets/img/profile.ico';
-  }, true);
+  function unavailable(image) {
+    if (!image.matches('img.project-cover')) return;
+    const fallback = document.createElement('div');
+    fallback.className = 'project-cover unavailable';
+    fallback.textContent = image.src.split('/').slice(-2).join(' / ');
+    image.replaceWith(fallback);
+  }
+  section.addEventListener('error', event => unavailable(event.target), true);
+  section.querySelectorAll('img.project-cover').forEach(image => {
+    if (image.complete && !image.naturalWidth) unavailable(image);
+  });
   const observer = new IntersectionObserver(([entry]) => {
     if (!entry.isIntersecting) return;
     observer.disconnect();
