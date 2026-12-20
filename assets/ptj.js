@@ -100,7 +100,27 @@ document.addEventListener('keydown', e => {
   }
 });
 const up = document.getElementById('scroll-up');
-window.addEventListener('scroll', () => up.classList.toggle('show-scroll', scrollY > 560), {passive:true});
+// Keep the fixed shortcut clear of the action row on narrow screens.
+const galleries = [...document.querySelectorAll('.gallery .portfolio__container')];
+function updateScrollUp() {
+  const show = scrollY > 560;
+  const shortcut = up.getBoundingClientRect();
+  const blocked = show && galleries.some(container => {
+    const bounds = container.getBoundingClientRect();
+    if (bounds.right <= shortcut.left || bounds.bottom < shortcut.top) return false;
+    const action = container.querySelector('.portfolio__data .button');
+    if (!action) return false;
+    const row = action.getBoundingClientRect();
+    return row.top <= shortcut.bottom && row.bottom >= shortcut.top;
+  });
+  up.classList.toggle('show-scroll', show);
+  up.style.visibility = blocked ? 'hidden' : '';
+}
+window.addEventListener('scroll', updateScrollUp, {passive:true});
+window.addEventListener('resize', updateScrollUp);
+up.addEventListener('transitionend', updateScrollUp);
+const galleryResize = new ResizeObserver(updateScrollUp);
+galleries.forEach(container => galleryResize.observe(container));
 
 document.querySelectorAll('[aria-haspopup="dialog"]').forEach(button => {
   const modal = document.getElementById(button.getAttribute('aria-controls'));
