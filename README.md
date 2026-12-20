@@ -24,7 +24,7 @@
 
 ## 🌍 Languages and appearance
 
-The site supports **French, English, German and Spanish**. The language and theme settings are saved in the browser. The layout adapts to desktop and mobile screens, and the interface respects reduced motion preferences for dialogs and expandable sections.
+The site supports **French and English**. The language and theme settings are saved in the browser. The layout adapts to desktop and mobile screens, and the interface respects reduced motion preferences for dialogs and expandable sections.
 
 ## 🛠️ How the site works
 

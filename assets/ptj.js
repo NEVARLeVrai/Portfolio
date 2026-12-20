@@ -144,7 +144,7 @@ document.querySelectorAll('.gallery').forEach(gallery => {
     jumps.forEach((button, i) => {
       const title = originals[i].querySelector('h3').textContent;
       if (isCert && i === 3) {
-        button.textContent = ({en:'First aid', de:'Erste Hilfe', es:'Auxilios'})[document.documentElement.lang] || short[i];
+        button.textContent = document.documentElement.lang === 'en' ? 'First aid' : short[i];
       }
       button.title = title;
       button.setAttribute('aria-label', title);

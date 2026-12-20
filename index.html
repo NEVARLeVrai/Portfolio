@@ -18,12 +18,12 @@
     <meta property="og:image" content="https://daniels-soares67-portfolio.vercel.app/assets/img/profile.webp">
     <link rel="preload" href="assets/font/MiSansLatinVF.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="assets/img/profile.ico">
-    <title>Daniels Soares · Développeur logiciel</title>
+    <title data-translate="page-title">Daniels Soares · Développeur logiciel</title>
 
     <link rel="stylesheet" href="assets/swiper-bundle.min.css" />
 
-    <link rel="stylesheet" href="assets/newcss.css?v=1ebc1af1" />
-    <link rel="stylesheet" href="assets/interface.css?v=318b1553">
+    <link rel="stylesheet" href="assets/newcss.css?v=3dd8d2a2" />
+    <link rel="stylesheet" href="assets/interface.css?v=4dd4a1c3">
     <!-- Vercel Web Analytics -->
     <script>
       window.va = window.va || function () { 
@@ -33,7 +33,7 @@
     <script defer src="/_vercel/insights/script.js"></script>
   </head>
 
-  <body oncontextmenu="return false">
+  <body>
     <header class="site-header" id="header">
       <a class="brand" href="#Accueil"><svg class="brand-portrait" width="36" viewBox="0 0 200 187" aria-hidden="true"><use href="#portrait"/></svg><b>Daniels Soares</b></a>
       <nav class="header-nav">
@@ -60,8 +60,6 @@
           <div id="languages" class="section-dropdown" inert>
             <button type="button" data-lang="fr">Français</button>
             <button type="button" data-lang="en">English</button>
-            <button type="button" data-lang="de">Deutsch</button>
-            <button type="button" data-lang="es">Español</button>
           </div>
         </div>
       </div>
@@ -179,8 +177,8 @@
           <div class="about__data">
             <p class="about__description" data-translate="about-description">Je conçois des applications web et Android ainsi que des logiciels de bureau pour Windows et Linux. Développeur principal et mainteneur de N-Zik, je travaille sur la lecture audio et l’interface du lecteur. Je suis aussi ouvert à une alternance ou à un emploi.</p>
 
-            <a class="button button--flex" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1glNtnyar1Ll7NDn7uW5zG9CCCmBWKrn5/view">
-              <span data-translate="about-cv">CV</span>
+            <a class="button button--flex" href="#Me-Contacter">
+              <span data-translate="about-cv">Demander mon CV</span>
             </a>
             <p class="mobility"><span class="tile"><i aria-hidden="true" class="keyline kl-car"></i></span><span data-translate="mobility">Permis B · Véhicule personnel</span></p>
           </div>
@@ -696,7 +694,8 @@
         <label><span class="field-title"><span class="mini"><i aria-hidden="true" class="keyline kl-user"></i></span><span data-translate="contact-lastname">Nom</span></span><input id="lastname" autocomplete="family-name" required></label>
         <label><span class="field-title"><span class="mini"><i aria-hidden="true" class="keyline kl-file-text"></i></span><span data-translate="contact-subject">Sujet</span></span><input id="subject" required></label>
         <label><span class="field-title"><span class="mini"><i aria-hidden="true" class="keyline kl-message-square"></i></span><span data-translate="contact-message">Message</span></span><textarea id="message" rows="4" required></textarea></label>
-        <button type="submit"><span data-translate="contact-send">Ouvrir ma messagerie</span></button>
+        <small id="draft-note" data-translate="draft-note">Ce formulaire ouvre un brouillon dans votre messagerie. Vous pouvez aussi copier une de mes adresses.</small>
+        <button type="submit" aria-describedby="draft-note"><span data-translate="contact-send">Ouvrir ma messagerie</span></button>
       </form>
     </section>
   </main>
@@ -727,8 +726,6 @@
           <div id="footer-languages" class="section-dropdown" inert>
             <button type="button" data-lang="fr">Français</button>
             <button type="button" data-lang="en">English</button>
-            <button type="button" data-lang="de">Deutsch</button>
-            <button type="button" data-lang="es">Español</button>
           </div>
         </div>
       </nav>
@@ -762,10 +759,10 @@
   </a>
 
   <script type="text/javascript" src="assets/swiper-bundle.min.js"></script>
-  <script src="assets/ptj.js?v=b29eee5e"></script>
-  <script src="assets/catalog.js?v=355089ce"></script>
-  <script src="assets/projects.js?v=46e3886a"></script>
-  <script src="assets/language-system.js?v=30b1bc0e"></script>
+  <script src="assets/ptj.js?v=87f128bc"></script>
+  <script src="assets/catalog.js?v=b45b3868"></script>
+  <script src="assets/projects.js?v=59982e5e"></script>
+  <script src="assets/language-system.js?v=7fedfd6f"></script>
 
   <script>
     window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };

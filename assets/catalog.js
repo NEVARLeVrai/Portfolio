@@ -23,9 +23,7 @@ window.portfolioCatalog = {
       "title": "N-Zik Desktop Companion",
       "description": {
         "fr": "Bibliothèque et file d’attente sur Windows et Linux, en liaison avec le téléphone.",
-        "en": "Browse your phone’s library and queue on Windows and Linux.",
-        "de": "Mediathek und Warteschlange des Smartphones unter Windows und Linux.",
-        "es": "Biblioteca y cola del móvil en Windows y Linux."
+        "en": "Browse your phone’s library and queue on Windows and Linux."
       },
       "rank": 100
     },
@@ -33,9 +31,7 @@ window.portfolioCatalog = {
       "title": "N-Zik Website",
       "description": {
         "fr": "Présentation du lecteur et téléchargement des versions Android.",
-        "en": "Player overview and Android downloads.",
-        "de": "Vorstellung des Players und Android-Downloads.",
-        "es": "Presentación del reproductor y descargas de Android."
+        "en": "Player overview and Android downloads."
       },
       "rank": 95
     },
@@ -43,9 +39,7 @@ window.portfolioCatalog = {
       "title": "N-Zik Theme Store",
       "description": {
         "fr": "Catalogue de thèmes proposés par la communauté.",
-        "en": "Community theme catalogue.",
-        "de": "Themenkatalog der Community.",
-        "es": "Catálogo de temas de la comunidad."
+        "en": "Community theme catalogue."
       },
       "rank": 90
     },
@@ -53,9 +47,7 @@ window.portfolioCatalog = {
       "title": "Better-Lyrics",
       "description": {
         "fr": "Synchronisation des paroles mot à mot, adaptée de MetroList.",
-        "en": "Word-level lyric synchronisation adapted from MetroList.",
-        "de": "Wortgenaue Liedtexte, angepasst aus MetroList.",
-        "es": "Letras sincronizadas palabra por palabra, adaptadas de MetroList."
+        "en": "Word-level lyric synchronisation adapted from MetroList."
       },
       "rank": 85
     },
@@ -63,9 +55,7 @@ window.portfolioCatalog = {
       "title": "Next-Visualizer",
       "description": {
         "fr": "Effets visuels audio adaptés de NextGenVisualizer par jeffshee.",
-        "en": "Audio effects adapted from jeffshee’s NextGenVisualizer.",
-        "de": "Audiovisualisierung auf Basis von jeffshees NextGenVisualizer.",
-        "es": "Efectos visuales basados en NextGenVisualizer de jeffshee."
+        "en": "Audio effects adapted from jeffshee’s NextGenVisualizer."
       },
       "rank": 80
     },
@@ -73,9 +63,7 @@ window.portfolioCatalog = {
       "title": "DiscordRPC",
       "description": {
         "fr": "Affichage du titre sur Discord, adapté de MetroList.",
-        "en": "Discord listening status adapted from MetroList.",
-        "de": "Discord-Musikstatus auf Basis von MetroList.",
-        "es": "Estado musical de Discord adaptado de MetroList."
+        "en": "Discord listening status adapted from MetroList."
       },
       "rank": 75
     },
@@ -83,9 +71,7 @@ window.portfolioCatalog = {
       "title": "RiPlay",
       "description": {
         "fr": "Mes contributions concernent la lecture, les paroles et le changement de thème.",
-        "en": "I contributed playback, lyric seeking and theme fixes.",
-        "de": "Meine Beiträge betreffen Wiedergabe, Liedtexte und Themenwechsel.",
-        "es": "Mis aportaciones incluyen reproducción, letras y temas."
+        "en": "I contributed playback, lyric seeking and theme fixes."
       },
       "rank": 99
     },
@@ -93,9 +79,7 @@ window.portfolioCatalog = {
       "title": "RiGallery",
       "description": {
         "fr": "Contribution à la documentation du projet Android de fast4x.",
-        "en": "Documentation contributions to the Android project by fast4x.",
-        "de": "Dokumentationsbeiträge zum Android-Projekt von fast4x.",
-        "es": "Aportaciones a la documentación del proyecto de fast4x."
+        "en": "Documentation contributions to the Android project by fast4x."
       },
       "rank": 80
     },
@@ -103,9 +87,7 @@ window.portfolioCatalog = {
       "title": "Fab Seller Tracker Bot",
       "description": {
         "fr": "Traductions, journalisation et file de publication des annonces.",
-        "en": "Translations, logging and a queue for announcements.",
-        "de": "Übersetzungen, Protokollierung und Warteschlange für Meldungen.",
-        "es": "Traducciones, registros y cola de anuncios."
+        "en": "Translations, logging and a queue for announcements."
       },
       "rank": 94
     },
@@ -113,9 +95,7 @@ window.portfolioCatalog = {
       "title": "Satisfactory Discord Hub",
       "description": {
         "fr": "Mise à jour de la présence Discord avec Discord.js 14.",
-        "en": "Presence updates for Discord.js 14.",
-        "de": "Statusaktualisierung mit Discord.js 14.",
-        "es": "Actualización del estado con Discord.js 14."
+        "en": "Presence updates for Discord.js 14."
       },
       "rank": 70
     },
@@ -123,9 +103,7 @@ window.portfolioCatalog = {
       "title": "Obtainium",
       "description": {
         "fr": "Configuration des mises à jour des variantes de N-Zik.",
-        "en": "Update configurations for N-Zik variants.",
-        "de": "Updates für die N-Zik-Varianten.",
-        "es": "Configuración de actualizaciones para las variantes de N-Zik."
+        "en": "Update configurations for N-Zik variants."
       },
       "rank": 60
     },
@@ -133,9 +111,7 @@ window.portfolioCatalog = {
       "title": "Advanced Search",
       "description": {
         "fr": "Outil de recherche avec filtres par site et type de fichier.",
-        "en": "Search by site and file type.",
-        "de": "Suche nach Website und Dateityp.",
-        "es": "Búsqueda por sitio y tipo de archivo."
+        "en": "Search by site and file type."
       },
       "rank": 100
     },
@@ -143,9 +119,7 @@ window.portfolioCatalog = {
       "title": "Mobiles",
       "description": {
         "fr": "Animation d’objets dans un canevas web.",
-        "en": "Animating objects on a web canvas.",
-        "de": "Objektanimation im Web-Canvas.",
-        "es": "Animación de objetos en un lienzo web."
+        "en": "Animating objects on a web canvas."
       },
       "rank": 90
     },
@@ -153,9 +127,7 @@ window.portfolioCatalog = {
       "title": "Laravel · Filament",
       "description": {
         "fr": "Exercice de création d’une interface d’administration.",
-        "en": "Admin panel exercise.",
-        "de": "Übung zur Erstellung einer Verwaltungsoberfläche.",
-        "es": "Práctica de panel de administración."
+        "en": "Admin panel exercise."
       },
       "rank": 80
     },
@@ -163,9 +135,7 @@ window.portfolioCatalog = {
       "title": "N-Alert",
       "description": {
         "fr": "Projet universitaire réalisé avec Laravel.",
-        "en": "Course project built with Laravel.",
-        "de": "Studienprojekt mit Laravel.",
-        "es": "Proyecto universitario con Laravel."
+        "en": "Course project built with Laravel."
       },
       "rank": 85
     }

@@ -5,7 +5,7 @@
   const config = window.portfolioCatalog;
   const featured = new Set([...section.querySelectorAll('a[href^="https://github.com/"]')]
     .map(link => link.pathname.slice(1).toLowerCase()));
-  const cacheKey = 'portfolio-repositories-v3';
+  const cacheKey = 'portfolio-repositories-v4';
   let records = config.snapshot;
   let cached;
   try { cached = JSON.parse(localStorage.getItem(cacheKey)); } catch {}
@@ -108,19 +108,26 @@
 
   async function refresh() {
     if (cached?.data?.length && Date.now() - cached.at < 86400000) return;
-    const organisations = await pages('users/NEVARLeVrai/orgs').catch(() => []);
+    let complete = true;
+    const organisations = await pages('users/NEVARLeVrai/orgs').catch(() => {
+      complete = false;
+      return [];
+    });
     const owners = new Set([...Object.keys(config.owners), ...organisations.map(org => org.login)]);
     const batches = await Promise.all([...owners].map(async owner => {
       try {
-        const rows = await pages('users/' + encodeURIComponent(owner) + '/repos');
+        const endpoint = config.owners[owner] === 'person' ? 'users/' : 'orgs/';
+        const rows = await pages(endpoint + encodeURIComponent(owner) + '/repos');
         return rows.filter(r => !r.private && (!r.archived || config.entries[r.full_name]) && !r.disabled && r.size && r.owner.login === owner)
           .map(r => ({id:r.full_name,description:r.description,language:r.language,date:r.pushed_at || '',fork:r.fork}));
       } catch {
+        complete = false;
         return records.filter(r => r.id.startsWith(owner + '/'));
       }
     }));
     records = batches.flat();
     render();
+    if (!complete) return;
     try { localStorage.setItem(cacheKey, JSON.stringify({at:Date.now(),data:records})); } catch {}
   }
   controls.forEach(button => button.onclick = () => select(button.dataset.origin));
