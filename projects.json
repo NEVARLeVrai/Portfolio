@@ -1,58 +1,58 @@
 [
   {
     "id": "BTS-SIO-SLAM-SOARES/Advanced-Search-Google-Tool",
-    "description": "Advanced Search Google Tool is a VB.NET application that enables users to perform advanced searches using specialized operators like \"intitle:\", \"inurl:\", and \"filetype:\" and more... It offers a user-friendly interface, customizable queries, search result previews, and export functionality",
+    "description": "Visual Basic .NET desktop utility for filtering Google searches by website and file type.",
     "language": "Visual Basic .NET",
     "date": "2026-02-11T15:14:23Z",
     "fork": false
   },
   {
     "id": "BUT-DW-Projects-SOARES/game4-mobiles",
-    "description": "game4-mobiles",
+    "description": "Browser animation exercise using JavaScript and HTML Canvas.",
     "language": "JavaScript",
     "date": "2026-03-16T08:59:40Z",
     "fork": false
   },
   {
     "id": "BUT-DW-Projects-SOARES/Game4-Slither-Arena",
-    "description": "Slither Arena est un jeu web de type Snake développé en JavaScript ES2022+ avec l'API HTML5 Canvas et Vite. Le projet met en œuvre une architecture modulaire orientée objet avec système d'IA, gestion de collisions avancée, et une interface responsive compatible mobile.",
+    "description": "A browser game with responsive controls and computer-controlled opponents, built with JavaScript and Canvas.",
     "language": "JavaScript",
     "date": "2026-12-20T15:18:31Z",
     "fork": false
   },
   {
     "id": "BUT-DW-Projects-SOARES/SAE-301",
-    "description": "SAE-301",
+    "description": "OmniMusique brings music lessons, sheet music and second-hand instruments together with role-based access.",
     "language": "PHP",
     "date": "2026-12-20T15:18:31Z",
     "fork": false
   },
   {
     "id": "BUT-DW-Projects-SOARES/SAE-402-Escape-Protocol-Daniels",
-    "description": null,
+    "description": "Escape Protocol · Daniels’s working copy of a first-person game built with Unity, C# and Blender.",
     "language": "C#",
-    "date": "2026-04-12T14:30:17Z",
+    "date": "2026-12-20T15:40:42Z",
     "fork": false
   },
   {
     "id": "BUT-DW-Projects-SOARES/SAE-402-Escape-Protocol-Main",
-    "description": null,
+    "description": "Escape Protocol · Team project of a first-person game built with Unity, C# and Blender.",
     "language": "C#",
-    "date": "2026-04-12T14:30:03Z",
+    "date": "2026-12-20T15:40:44Z",
     "fork": false
   },
   {
     "id": "BUT-DW-Projects-SOARES/tp-laravel-filament",
-    "description": null,
+    "description": "Filament administration panel for alerts, categories and tags.",
     "language": "PHP",
-    "date": "2026-10-07T06:41:42Z",
+    "date": "2026-12-20T15:40:45Z",
     "fork": false
   },
   {
     "id": "BUT-DW-Projects-SOARES/tp-laravel-n-alert",
-    "description": null,
+    "description": "N-Alert dashboard and authenticated API for managing alerts, categories, tags and customer contacts.",
     "language": "PHP",
-    "date": "2026-10-08T15:43:06Z",
+    "date": "2026-12-20T15:40:46Z",
     "fork": false
   },
   {
@@ -106,14 +106,14 @@
   },
   {
     "id": "N-Zik-Group/Next-Visualizer",
-    "description": "NextVisualizer is an audio visualizer library extracted from the N-Zik project. It provides various visual effects and painters (FFT bars, waves, particles, etc.) that can be rendered dynamically on a canvas to visualize audio sessions.",
+    "description": "Kotlin library for rendering spectrum bars, waves and particle effects from audio sessions.",
     "language": "Kotlin",
     "date": "2026-12-10T22:08:45Z",
     "fork": false
   },
   {
     "id": "NEVARLeVrai/apps.obtainium.page",
-    "description": "Collection of suggested apps for Obtainium.",
+    "description": "Personal fork of the suggested Android app directory for Obtainium.",
     "language": "JavaScript",
     "date": "2026-12-20T15:18:32Z",
     "fork": true
@@ -134,23 +134,23 @@
   },
   {
     "id": "NEVARLeVrai/RiGallery-NEVAR",
-    "description": "An Advanced Android Media Gallery",
+    "description": "Android media gallery fork with photo and video browsing and a private vault.",
     "language": "Kotlin",
     "date": "2026-12-20T15:18:34Z",
     "fork": true
   },
   {
     "id": "NEVARLeVrai/RiPlay",
-    "description": "Multiplatform Music Player",
+    "description": "RiPlay music player fork with Android playback fixes and live theme switching.",
     "language": "Kotlin",
     "date": "2026-12-20T15:18:35Z",
     "fork": true
   },
   {
     "id": "NEVARLeVrai/Satisfactory-Discord-Hub",
-    "description": "Discord bot for Satisfactory Servers",
+    "description": "Discord bot for monitoring and administering Satisfactory game servers.",
     "language": "JavaScript",
-    "date": "2025-08-14T22:23:10Z",
+    "date": "2026-12-20T15:40:50Z",
     "fork": true
   }
 ]
