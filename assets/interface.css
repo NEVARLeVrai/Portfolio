@@ -392,10 +392,23 @@ body.secret-font {--body-font:"minecraft enchantment",sans-serif}
  .origins button {font-size:clamp(.8rem,3.8vw,.94rem);padding-inline:.25rem}
 }
 
-.work-method {display:grid;gap:2.25rem}
-.work-method article {display:grid;grid-template-columns:30% 1fr;gap:2rem}
-.work-method h3 {color:var(--ink);font-size:1.15rem;line-height:1.4;text-wrap:balance}
-.work-method p {line-height:1.65}
+.work-method {--rail:10rem;--row-gap:2.25rem;display:grid;gap:var(--row-gap)}
+.work-method article {
+  position:relative;display:grid;align-items:center;
+  grid-template-columns:var(--rail) var(--tile) minmax(0,1fr);
+}
+.work-method article::before {
+  content:"";position:absolute;inset-block:calc(var(--row-gap) / -2);
+  left:calc(var(--rail) + var(--tile) / 2 - 1px);width:2px;background:var(--first-color);
+}
+.work-method article:first-child::before {top:50%}
+.work-method article:last-child::before {bottom:50%}
+.work-method .marker {position:relative;box-shadow:0 0 0 .35rem var(--body-color)}
+.work-method h3 {padding-right:1rem;color:var(--ink);font-size:1.15rem;line-height:1.4;text-wrap:balance}
+.work-method p {padding-left:1.3rem;line-height:1.65}
 @media(max-width:680px){
-  .work-method article {grid-template-columns:1fr;gap:.5rem}
+  .work-method {--rail:0rem;--row-gap:1.75rem}
+  .work-method article {grid-template-columns:var(--tile) minmax(0,1fr);gap:.5rem .9rem}
+  .work-method .marker {grid-area:1/1/3/2}
+  .work-method :is(h3,p) {grid-column:2;padding:0}
 }
