@@ -186,8 +186,6 @@ class LanguageSystem {
 
                 // Projets
                 'projects-title': 'Projets',
-                'more-repos': "Voir plus",
-                'other-repos': "Autres projets",
                 'origin-work': "Professionnels",
                 'origin-school': "Études",
                 'origin-person': "Personnels",
@@ -197,7 +195,7 @@ class LanguageSystem {
                 'live-site': "Site officiel",
                 'project-purpose-4': "Site des journées portes ouvertes",
                 'project-purpose-3': "Site de boulangerie",
-                'project-purpose-2': "Gestion d’un restaurant",
+                'project-purpose-2': "Application console en C# pour composer des menus, calculer une addition et appliquer une remise fidélité.",
                 'project-purpose-1': "Vente de poissons aux enchères",
                 'project-purpose-0': "Gestion et vente de véhicules d’occasion",
                 'projects-subtitle': "Réalisations par origine",
@@ -415,8 +413,6 @@ class LanguageSystem {
 
                 // Projets
                 'projects-title': 'Projects',
-                'more-repos': "Show more",
-                'other-repos': "More projects",
                 'origin-work': "Professional",
                 'origin-school': "Education",
                 'origin-person': "Personal",
@@ -426,7 +422,7 @@ class LanguageSystem {
                 'live-site': "Website",
                 'project-purpose-4': "Open day website",
                 'project-purpose-3': "Bakery website",
-                'project-purpose-2': "Restaurant management",
+                'project-purpose-2': "A C# console application for creating set menus, calculating bills and applying loyalty discounts.",
                 'project-purpose-1': "Fish auction",
                 'project-purpose-0': "Used vehicle inventory and sales",
                 'projects-subtitle': "Projects by origin",
@@ -644,8 +640,6 @@ class LanguageSystem {
 
                 // Projets
                 'projects-title': 'Projekte',
-                'more-repos': "Mehr anzeigen",
-                'other-repos': "Weitere Projekte",
                 'origin-work': "Beruf",
                 'origin-school': "Studium",
                 'origin-person': "Persönlich",
@@ -655,7 +649,7 @@ class LanguageSystem {
                 'live-site': "Website",
                 'project-purpose-4': "Website zum Tag der offenen Tür",
                 'project-purpose-3': "Website einer Bäckerei",
-                'project-purpose-2': "Restaurantverwaltung",
+                'project-purpose-2': "Eine C#-Konsolenanwendung zum Zusammenstellen von Menüs, Berechnen von Rechnungen und Anwenden von Treuerabatten.",
                 'project-purpose-1': "Fischauktion",
                 'project-purpose-0': "Verwaltung und Verkauf von Gebrauchtwagen",
                 'projects-subtitle': "Projekte nach Herkunft",
@@ -873,8 +867,6 @@ class LanguageSystem {
 
                 // Proyectos
                 'projects-title': 'Proyectos',
-                'more-repos': "Ver más",
-                'other-repos': "Más proyectos",
                 'origin-work': "Profesionales",
                 'origin-school': "Estudios",
                 'origin-person': "Personales",
@@ -884,7 +876,7 @@ class LanguageSystem {
                 'live-site': "Sitio web",
                 'project-purpose-4': "Sitio web de las jornadas de puertas abiertas",
                 'project-purpose-3': "Sitio web de una panadería",
-                'project-purpose-2': "Gestión de un restaurante",
+                'project-purpose-2': "Aplicación de consola en C# para crear menús, calcular la cuenta y aplicar descuentos de fidelidad.",
                 'project-purpose-1': "Subasta de pescado",
                 'project-purpose-0': "Gestión y venta de vehículos de ocasión",
                 'projects-subtitle': "Proyectos por origen",

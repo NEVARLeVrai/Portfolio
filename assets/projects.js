@@ -2,23 +2,16 @@
 (() => {
   const section = document.querySelector('#Projets');
   const controls = [...section.querySelectorAll('[data-origin]')];
-  const list = section.querySelector('#repository-list');
-  const grid = list.querySelector('.repo-items');
-  const more = list.querySelector('.more-repos');
   const config = window.portfolioCatalog;
   const featured = new Set([...section.querySelectorAll('a[href^="https://github.com/"]')]
     .map(link => link.pathname.slice(1).toLowerCase()));
-  const cacheKey = 'portfolio-repositories-v2';
-  let origin = 'org';
-  let limit = 4;
+  const cacheKey = 'portfolio-repositories-v3';
   let records = config.snapshot;
   let cached;
   try { cached = JSON.parse(localStorage.getItem(cacheKey)); } catch {}
   if (Array.isArray(cached?.data)) records = cached.data;
 
   function select(key) {
-    origin = key;
-    limit = 4;
     for (const button of controls) {
       const current = button.dataset.origin === key;
       button.setAttribute('aria-pressed', String(current));
@@ -26,7 +19,6 @@
       panel.hidden = !current;
       panel.dispatchEvent(new Event('originchange'));
     }
-    render();
   }
 
   function groupOf(row) {
@@ -39,34 +31,49 @@
 
   function card(row) {
     const edit = config.entries[row.id] || {};
-    const link = document.createElement('a');
-    link.className = 'repo';
-    link.href = 'https://github.com/' + row.id;
-    link.target = '_blank';
-    link.rel = 'noopener';
+    const slide = document.createElement('article');
+    slide.className = 'portfolio__content grid swiper-slide';
+    slide.dataset.repository = row.id;
     const image = document.createElement('img');
+    image.className = 'project-cover';
     image.loading = 'lazy';
     image.alt = '';
     image.src = edit.image || 'https://opengraph.githubassets.com/1/' + row.id;
-    image.onerror = () => { image.hidden = true; };
-    const title = document.createElement('strong');
+    const data = document.createElement('div');
+    data.className = 'portfolio__data';
+    const title = document.createElement('h3');
+    title.className = 'portfolio__title';
     title.textContent = edit.title || row.id.split('/')[1];
-    const info = document.createElement('span');
-    const lang = document.documentElement.lang;
-    info.textContent = edit.description?.[lang] || row.description || '';
-    const meta = document.createElement('small');
-    meta.textContent = [edit.stack || row.language, row.fork ? 'Fork' : '', 'GitHub ↗'].filter(Boolean).join(' · ');
-    link.append(image, title, info, meta);
-    return link;
+    const info = document.createElement('p');
+    info.className = 'portfolio__description';
+    const description = document.createElement('span');
+    description.textContent = edit.description?.[document.documentElement.lang] || row.description || '';
+    info.append(description);
+    const stack = [edit.stack || row.language, row.fork ? 'Fork' : ''].filter(Boolean).join(' · ');
+    if (stack) info.append((description.textContent ? ' · ' : '') + stack);
+    const link = document.createElement('a');
+    link.className = 'button';
+    link.href = 'https://github.com/' + row.id;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.dataset.translate = 'project-code';
+    link.textContent = section.querySelector('[data-translate="project-code"]').textContent;
+    data.append(title, info, link);
+    slide.append(image, data);
+    return slide;
   }
 
   function render() {
-    const repos = records.filter(row => /^[\w.-]+\/[\w.-]+$/.test(row.id) && groupOf(row) === origin)
-      .sort((a,b) => (config.entries[b.id]?.rank || 0) - (config.entries[a.id]?.rank || 0) ||
-        b.date.localeCompare(a.date));
-    list.hidden = !repos.length;
-    grid.replaceChildren(...repos.slice(0,limit).map(card));
-    more.hidden = limit >= repos.length;
+    for (const button of controls) {
+      const panel = document.getElementById(button.getAttribute('aria-controls'));
+      const repos = records.filter(row => /^[\w.-]+\/[\w.-]+$/.test(row.id) && groupOf(row) === button.dataset.origin)
+        .sort((a,b) => (config.entries[b.id]?.rank || 0) - (config.entries[a.id]?.rank || 0) ||
+          b.date.localeCompare(a.date));
+      const key = JSON.stringify(repos.map(row => [row.id, row.language, row.description]));
+      if (panel.dataset.listKey === key) continue;
+      panel.dataset.listKey = key;
+      panel.dispatchEvent(new CustomEvent('repositories', {detail:repos.map(card)}));
+    }
   }
 
   async function pages(path) {
@@ -89,24 +96,30 @@
     const batches = await Promise.all([...owners].map(async owner => {
       try {
         const rows = await pages('users/' + encodeURIComponent(owner) + '/repos');
-        return rows.filter(r => !r.private && !r.archived && !r.disabled && r.size && r.owner.login === owner)
+        return rows.filter(r => !r.private && (!r.archived || config.entries[r.full_name]) && !r.disabled && r.size && r.owner.login === owner)
           .map(r => ({id:r.full_name,description:r.description,language:r.language,date:r.pushed_at || '',fork:r.fork}));
       } catch {
         return records.filter(r => r.id.startsWith(owner + '/'));
       }
     }));
     records = batches.flat();
-    if (!list.contains(document.activeElement)) render();
+    render();
     try { localStorage.setItem(cacheKey, JSON.stringify({at:Date.now(),data:records})); } catch {}
   }
   controls.forEach(button => button.onclick = () => select(button.dataset.origin));
-  more.onclick = () => {
-    const first = limit;
-    limit += 4;
-    render();
-    grid.children[first]?.focus({preventScroll:true});
-  };
-  document.addEventListener('portfolio:language', render);
+  document.addEventListener('portfolio:language', () => {
+    section.querySelectorAll('[data-repository]').forEach(slide => {
+      const edit = config.entries[slide.dataset.repository];
+      const text = edit?.description?.[document.documentElement.lang];
+      if (text) slide.querySelector('.portfolio__description span').textContent = text;
+    });
+  });
+  section.addEventListener('error', event => {
+    const image = event.target;
+    if (!image.matches('img.project-cover') || image.classList.contains('unavailable')) return;
+    image.classList.add('unavailable');
+    image.src = 'assets/img/profile.ico';
+  }, true);
   const observer = new IntersectionObserver(([entry]) => {
     if (!entry.isIntersecting) return;
     observer.disconnect();

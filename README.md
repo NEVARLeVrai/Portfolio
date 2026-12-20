@@ -38,18 +38,18 @@ The portfolio is a single static page built with **HTML, CSS and JavaScript**. I
 | `assets/ptj.js` | Navigation, theme selection, galleries and contact actions |
 | `assets/language-system.js` | Translations and language preferences |
 | `assets/catalog.js` | Owner groups, hidden repositories, featured descriptions and fallback data |
-| `assets/projects.js` | GitHub discovery, category controls, caching and repository cards |
+| `assets/projects.js` | GitHub discovery, category controls, caching and repository slides |
 | `assets/img/` | Portrait, project previews, certification images and animated background |
 
 ## Managing the project gallery
 
 The gallery separates open source, personal, academic and professional work. Each group starts with hand-picked projects from `index.html`. This keeps screenshots, video demonstrations and links available even when GitHub is unreachable. Related repositories can share a single slide.
 
-The remaining cards use public GitHub data. The browser discovers public organisations, fetches repositories as the gallery approaches the viewport and caches the result locally for 24 hours. No token is required. When a request fails, the gallery falls back to cached records or the bundled snapshot.
+Additional projects appear in the same carousel after the featured slides. They use public GitHub data. The browser discovers public organisations, fetches repositories as the gallery approaches the viewport and caches the result locally for 24 hours. No token is required. When a request fails, the gallery falls back to cached records or the bundled snapshot.
 
 - Map GitHub accounts to groups in `owners`. New organisations default to the open source group.
-- Use `hidden` for repositories that should stay out of the gallery. The automatic list skips archives, empty or disabled repositories, unselected forks and repositories already linked in a slide.
-- Use `entries` to set a title, translated description, ranking, stack, group or custom image. A higher rank places a card earlier in the list.
+- Use `hidden` for repositories that should stay out of the gallery. The automatic list skips unselected archives, empty or disabled repositories, unselected forks and repositories already linked in a slide.
+- Use `entries` to set a title, translated description, ranking, stack, group or custom image. A higher rank places a slide earlier in the list.
 - Keep `snapshot` in sync with curated public entries so the first visit works without the GitHub API.
 
 ## 🚀 Local preview

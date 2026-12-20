@@ -110,24 +110,25 @@ document.querySelectorAll('details').forEach(item => {
 
 document.querySelectorAll('.gallery').forEach(gallery => {
   const container = gallery.querySelector('.portfolio__container');
-  const originals = [...container.querySelectorAll('.swiper-slide')];
-  const count = originals.length;
+  let originals, count, jumps;
   const output = gallery.querySelector('output');
   const index = gallery.querySelector('.gallery-index');
   const isCert = !!gallery.closest("#Certifications");
-  if (count === 1) {
-    gallery.querySelector(".gallery-nav").hidden = true;
-    index.hidden = true;
-  }
   const short = ['Pix', 'Cisco', 'SecNum', 'Secours'];
-  const jumps = originals.map((slide, i) => {
-    const button = document.createElement('button');
-    button.type = 'button';
-    if (isCert) button.textContent = short[i];
-    button.onclick = () => count > 2 ? slider.slideToLoop(i) : slider.slideTo(i);
-    index.append(button);
-    return button;
-  });
+  function rebuildIndex() {
+    originals = [...container.querySelectorAll('.swiper-slide:not(.swiper-slide-duplicate)')];
+    count = originals.length;
+    gallery.querySelector('.gallery-nav').hidden = index.hidden = count < 2;
+    jumps = originals.map((slide, i) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      if (isCert) button.textContent = short[i];
+      button.onclick = () => isCert ? slider.slideToLoop(i) : slider.slideTo(i);
+      return button;
+    });
+    index.replaceChildren(...jumps);
+  }
+  rebuildIndex();
   let near = false;
   function refresh(swiper) {
     const current = swiper.realIndex;
@@ -140,6 +141,12 @@ document.querySelectorAll('.gallery').forEach(gallery => {
       button.title = title;
       button.setAttribute('aria-label', title);
       button.setAttribute('aria-current', String(current === i));
+    });
+    originals.forEach((slide, i) => {
+      if (!isCert && !gallery.hidden && Math.abs(i-current) <= 1) {
+        const cover = slide.querySelector("img.project-cover");
+        if (cover) cover.loading = "eager";
+      }
     });
     [...swiper.slides].forEach((slide, i) => {
       const active = i === swiper.activeIndex;
@@ -156,15 +163,31 @@ document.querySelectorAll('.gallery').forEach(gallery => {
     });
   }
   const slider = new Swiper(container, {
-    loop:count > 2, rewind:count === 2, spaceBetween:24, speed:motion.matches ? 0 : 360,
+    loop:isCert, spaceBetween:24, speed:motion.matches ? 0 : 360,
     a11y:false, preventInteractionOnTransition:false,
     on:{init(){refresh(this);}, slideChange(){if(this.initialized)refresh(this);}}
   });
-  gallery.querySelector('[data-label=prev]').onclick = () => slider.slidePrev();
-  gallery.querySelector('[data-label=next]').onclick = () => slider.slideNext();
+  function move(delta) {
+    if (isCert) return delta > 0 ? slider.slideNext() : slider.slidePrev();
+    slider.slideTo((slider.activeIndex + delta + count) % count);
+  }
+  gallery.querySelector('[data-label=prev]').onclick = () => move(-1);
+  gallery.querySelector('[data-label=next]').onclick = () => move(1);
   gallery.addEventListener('keydown', e => {
-    if (e.key === 'ArrowRight') slider.slideNext();
-    if (e.key === 'ArrowLeft') slider.slidePrev();
+    if (e.key === 'ArrowRight') move(1);
+    if (e.key === 'ArrowLeft') move(-1);
+  });
+  gallery.addEventListener('repositories', event => {
+    const current = originals[slider.activeIndex];
+    const wrapper = container.querySelector('.swiper-wrapper');
+    wrapper.querySelectorAll('[data-repository]').forEach(node => node.remove());
+    wrapper.append(...event.detail);
+    rebuildIndex();
+    const target = originals.findIndex(node => node === current ||
+      (node.dataset.repository && node.dataset.repository === current?.dataset.repository));
+    slider.update();
+    slider.slideTo(Math.max(0, target), 0);
+    refresh(slider);
   });
   new IntersectionObserver(([entry]) => {
     near = entry.isIntersecting;
