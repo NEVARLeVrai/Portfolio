@@ -17,14 +17,28 @@
     "id": "BUT-DW-Projects-SOARES/Game4-Slither-Arena",
     "description": "Slither Arena est un jeu web de type Snake développé en JavaScript ES2022+ avec l'API HTML5 Canvas et Vite. Le projet met en œuvre une architecture modulaire orientée objet avec système d'IA, gestion de collisions avancée, et une interface responsive compatible mobile.",
     "language": "JavaScript",
-    "date": "2026-04-07T21:17:17Z",
+    "date": "2026-12-20T15:18:31Z",
     "fork": false
   },
   {
     "id": "BUT-DW-Projects-SOARES/SAE-301",
     "description": "SAE-301",
     "language": "PHP",
-    "date": "2026-02-11T14:58:20Z",
+    "date": "2026-12-20T15:18:31Z",
+    "fork": false
+  },
+  {
+    "id": "BUT-DW-Projects-SOARES/SAE-402-Escape-Protocol-Daniels",
+    "description": null,
+    "language": "C#",
+    "date": "2026-04-12T14:30:17Z",
+    "fork": false
+  },
+  {
+    "id": "BUT-DW-Projects-SOARES/SAE-402-Escape-Protocol-Main",
+    "description": null,
+    "language": "C#",
+    "date": "2026-04-12T14:30:03Z",
     "fork": false
   },
   {
@@ -59,21 +73,21 @@
     "id": "N-Zik-Group/N-Zik",
     "description": "A multilingual YouTube Music frontend for Android, focused on performance, UI/UX refinements, feature expansion, and long-term support.",
     "language": "Kotlin",
-    "date": "2026-12-20T11:18:47Z",
+    "date": "2026-12-20T13:55:31Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/N-Zik-Desktop-Compagnon",
     "description": "A desktop companion for N-Zik with a familiar interface, local Wi-Fi pairing, and embedded VLC playback.",
     "language": "Kotlin",
-    "date": "2026-12-20T01:42:43Z",
+    "date": "2026-12-20T15:18:33Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/N-Zik-Theme-Store",
     "description": "Public theme catalog and community submissions for N-Zik.",
     "language": null,
-    "date": "2026-12-15T18:12:49Z",
+    "date": "2026-12-20T15:18:34Z",
     "fork": false
   },
   {
@@ -101,35 +115,35 @@
     "id": "NEVARLeVrai/apps.obtainium.page",
     "description": "Collection of suggested apps for Obtainium.",
     "language": "JavaScript",
-    "date": "2026-12-20T10:42:16Z",
+    "date": "2026-12-20T15:18:32Z",
     "fork": true
   },
   {
     "id": "NEVARLeVrai/custom-discord-python-bot",
-    "description": "A versatile Discord bot built with Python, featuring moderation, utility, and fun tools.",
+    "description": "A Python Discord bot for moderation, music playback, reminders and link previews, with English and French translations.",
     "language": "Python",
     "date": "2026-12-18T21:17:31Z",
     "fork": false
   },
   {
     "id": "NEVARLeVrai/FabSellerTrackerBot",
-    "description": "Discord bot to notify you about your fab subscription",
+    "description": "Discord bot that tracks products from Fab sellers and posts notifications about Unreal Engine assets.",
     "language": "Python",
-    "date": "2026-11-13T20:27:55Z",
+    "date": "2026-12-20T15:18:34Z",
     "fork": true
   },
   {
     "id": "NEVARLeVrai/RiGallery-NEVAR",
     "description": "An Advanced Android Media Gallery",
     "language": "Kotlin",
-    "date": "2026-12-18T21:17:33Z",
+    "date": "2026-12-20T15:18:34Z",
     "fork": true
   },
   {
     "id": "NEVARLeVrai/RiPlay",
     "description": "Multiplatform Music Player",
     "language": "Kotlin",
-    "date": "2026-12-18T21:17:35Z",
+    "date": "2026-12-20T15:18:35Z",
     "fork": true
   },
   {
