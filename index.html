@@ -7,6 +7,9 @@
 
     <meta name="description" content="Daniels Soares, développeur logiciel en Alsace. Découvrez mes applications web, Android, Windows et Linux, mes stages et mon parcours.">
     <link rel="canonical" href="https://daniels-soares67-portfolio.vercel.app/">
+    <meta property="og:image:alt" content="Portrait de Daniels Soares">
+    <meta property="og:locale" content="fr_FR">
+    <meta name="twitter:card" content="summary">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Daniels Soares · Développeur logiciel">
     <meta property="og:title" content="Daniels Soares · Développeur logiciel">
@@ -20,7 +23,7 @@
     <link rel="stylesheet" href="assets/swiper-bundle.min.css" />
 
     <link rel="stylesheet" href="assets/newcss.css?v=1ebc1af1" />
-    <link rel="stylesheet" href="assets/interface.css?v=08001ccb">
+    <link rel="stylesheet" href="assets/interface.css?v=24636eff">
     <!-- Vercel Web Analytics -->
     <script>
       window.va = window.va || function () { 
@@ -488,11 +491,19 @@
 
     <!--=================== Portfolio ===================-->
     <section class="portfolio section" id="Projets">
-      <div class="gallery">
+      <div class="project-heading">
         <div class="gallery-head">
           <h2 class="section__title" data-translate="projects-title">Projets</h2>
-          <span class="section__subtitle" data-translate="projects-subtitle">Projets personnels, universitaires et professionnels</span>
+          <span class="section__subtitle" data-translate="projects-subtitle">Réalisations par origine</span>
         </div>
+        <div class="origins">
+          <button type="button" data-origin="org" aria-pressed="true" aria-controls="group-org"><span data-translate="origin-org">Organisations</span></button>
+          <button type="button" data-origin="person" aria-pressed="false" aria-controls="group-person"><span data-translate="origin-person">Personnels</span></button>
+          <button type="button" data-origin="school" aria-pressed="false" aria-controls="group-school"><span data-translate="origin-school">Études</span></button>
+          <button type="button" data-origin="work" aria-pressed="false" aria-controls="group-work"><span data-translate="origin-work">Professionnels</span></button>
+        </div>
+      </div>
+      <div class="gallery origin-panel" id="group-org">
         <div class="gallery-index"></div>
         <div class="portfolio__container swiper-container">
           <div class="swiper-wrapper">
@@ -501,7 +512,7 @@
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-nzik-title">N-Zik</h3>
               <p class="portfolio__description"><span data-translate="project-nzik-desc">Développeur principal et mainteneur de ce lecteur Android open source pour YouTube Music. Je travaille sur la lecture audio et l’interface en Kotlin et Jetpack Compose.</span></p>
-              <div class="project-links"><a href="https://github.com/N-Zik-Group/N-Zik" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a></div>
+              <div class="project-links"><a href="https://github.com/N-Zik-Group/N-Zik" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://n-zik.vercel.app/" class="button" rel="noopener" target="_blank"><span data-translate="live-site">Site officiel</span></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
@@ -512,6 +523,38 @@
               <div class="project-links"><a href="https://github.com/N-Zik-Group/N-Zik-Workspace" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a></div>
             </div>
           </article>
+          </div>
+        </div>
+        <div class="gallery-nav">
+          <button type="button" class="icon-action" data-label="prev" aria-label="Précédent"><i aria-hidden="true" class="keyline kl-arrow-left"></i></button>
+          <output aria-live="polite"></output>
+          <button type="button" class="icon-action" data-label="next" aria-label="Suivant"><i aria-hidden="true" class="keyline kl-arrow-right"></i></button>
+        </div>
+      </div>
+      <div class="gallery origin-panel" id="group-person" hidden>
+        <div class="gallery-index"></div>
+        <div class="portfolio__container swiper-container">
+          <div class="swiper-wrapper">
+          <article class="portfolio__content grid swiper-slide">
+            <img class="project-cover" alt="" loading="lazy" src="https://opengraph.githubassets.com/1/NEVARLeVrai/custom-discord-python-bot">
+            <div class="portfolio__data">
+              <h3 class="portfolio__title">Python Discord Bot</h3>
+              <p class="portfolio__description"><span data-translate="discord-project">J’ai développé un bot Discord en Python pour modérer les échanges, gérer des rappels et écouter de la musique dans les salons vocaux.</span></p>
+              <div class="project-links"><a href="https://github.com/NEVARLeVrai/custom-discord-python-bot" class="button" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a></div>
+            </div>
+          </article>
+          </div>
+        </div>
+        <div class="gallery-nav">
+          <button type="button" class="icon-action" data-label="prev" aria-label="Précédent"><i aria-hidden="true" class="keyline kl-arrow-left"></i></button>
+          <output aria-live="polite"></output>
+          <button type="button" class="icon-action" data-label="next" aria-label="Suivant"><i aria-hidden="true" class="keyline kl-arrow-right"></i></button>
+        </div>
+      </div>
+      <div class="gallery origin-panel" id="group-school" hidden>
+        <div class="gallery-index"></div>
+        <div class="portfolio__container swiper-container">
+          <div class="swiper-wrapper">
           <article class="portfolio__content grid swiper-slide">
             <img class="project-cover" src="assets/img/sae.webp" alt="OmniMusique · PHP · Twig · MySQL" width="1280" height="720">
             <div class="portfolio__data">
@@ -529,19 +572,12 @@
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
-            <div class="movie"><img src="assets/img/gaf.webp" alt="" loading="eager"><iframe class="project-cover" title="Game Asset Factory · 2025" data-video="https://drive.google.com/file/d/1Oio1C2yCtQwIcudkvIANilakSlMXD7cw/preview" allow="fullscreen" allowfullscreen></iframe></div>
-            <div class="portfolio__data">
-              <h3 class="portfolio__title" data-translate="project-gaf-title">Game Asset Factory</h3>
-              <p class="portfolio__description"><span data-translate="project-gaf-period">J’ai refait le site de Game Asset Factory pendant mon stage de janvier à février 2025.</span></p>
-              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/GAF-website" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/1Oio1C2yCtQwIcudkvIANilakSlMXD7cw/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a></div>
-            </div>
-          </article>
-          <article class="portfolio__content grid swiper-slide">
             <div class="movie"><img src="assets/img/celeste.webp" alt="" loading="eager"><iframe class="project-cover" title="Crédit Céleste · C# · SQL Server" data-video="https://drive.google.com/file/d/1MkzlUtXvOM9z61xxrMJf3Qk6h2nYMSxn/preview" allow="fullscreen" allowfullscreen></iframe></div>
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-celeste-title">Crédit Céleste</h3>
-              <p class="portfolio__description"><span data-translate="project-purpose-0">Simulation bancaire</span> · C# · SQL Server</p>
-              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/CreditCeleste-Daniels" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/1MkzlUtXvOM9z61xxrMJf3Qk6h2nYMSxn/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a><a href="https://drive.google.com/drive/folders/15jT02QkfnUY6n2PAxfqLlduV58vRaiwm?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span></a></div>
+              <p class="portfolio__description"><span data-translate="project-purpose-0">Gestion et vente de véhicules d’occasion</span> · C# · SQL Server</p>
+              <div class="related"><a href="https://github.com/BTS-SIO-SLAM-SOARES/CreditCeleste-Daniels" target="_blank" rel="noopener">GitHub · Daniels</a> <a href="https://github.com/TLAD-Projets-BTS-SIO/ClientCC" target="_blank" rel="noopener">ClientCC</a></div>
+              <div class="project-links"><a href="https://github.com/TLAD-Projets-BTS-SIO/CreditCeleste" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/1MkzlUtXvOM9z61xxrMJf3Qk6h2nYMSxn/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
@@ -549,7 +585,8 @@
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-criee-title">La Criée</h3>
               <p class="portfolio__description"><span data-translate="project-purpose-1">Vente de poissons aux enchères</span> · PHP · CodeIgniter · MySQL</p>
-              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/Contexte-Criee-Daniels" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/1yurOLRkR04YHIsxvHDTMq5Kz65Ie5AbJ/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a><a href="https://drive.google.com/drive/folders/1nA8EuG93ZEMqo_PSFK-JWvWollhF8cXT?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span></a></div>
+              <div class="related"><a href="https://github.com/BTS-SIO-SLAM-SOARES/Contexte-Criee-Daniels" target="_blank" rel="noopener">GitHub · Daniels</a></div>
+              <div class="project-links"><a href="https://github.com/TLAD-Projets-BTS-SIO/Contexte-Criee" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/1yurOLRkR04YHIsxvHDTMq5Kz65Ie5AbJ/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
@@ -557,15 +594,15 @@
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-resto-title">Gestion de restaurant</h3>
               <p class="portfolio__description"><span data-translate="project-purpose-2">Gestion d’un restaurant</span> · C#</p>
-              <div class="project-links"><a href="https://drive.google.com/file/d/1fFCrQcsCMYHOlGN8UIOcifQkBlMAksjL/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a><a href="https://drive.google.com/drive/folders/14f8kJEFnR1SUeUlmk4mBtLyEkMSCAaiz?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span></a></div>
+              <small class="no-source"><span data-translate="no-source">Aucun dépôt GitHub public</span></small><div class="project-links"><a href="https://drive.google.com/file/d/1fFCrQcsCMYHOlGN8UIOcifQkBlMAksjL/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a><a href="https://drive.google.com/drive/folders/14f8kJEFnR1SUeUlmk4mBtLyEkMSCAaiz?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
             <div class="movie"><img src="assets/img/fournil.webp" alt="" loading="eager"><iframe class="project-cover" title="Le Fournil Alsacien · PHP · CodeIgniter" data-video="https://drive.google.com/file/d/11yeFM64m3vwl3hHqbk00yRsjmHBlhOsG/preview" allow="fullscreen" allowfullscreen></iframe></div>
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-boulangerie-title">Le Fournil Alsacien</h3>
-              <p class="portfolio__description"><span data-translate="project-purpose-3">Site vitrine d’une boulangerie</span> · PHP · CodeIgniter</p>
-              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/Fournil-Alsacien-CodeIgniter318" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/11yeFM64m3vwl3hHqbk00yRsjmHBlhOsG/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a><a href="https://drive.google.com/drive/folders/1IKwT-lK4BpVdc1iXyLsZChqxfy_nqUzB?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span></a></div>
+              <p class="portfolio__description"><span data-translate="project-purpose-3">Site de boulangerie</span> · PHP · CodeIgniter</p>
+              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/Fournil-Alsacien-CodeIgniter318" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/11yeFM64m3vwl3hHqbk00yRsjmHBlhOsG/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
@@ -573,10 +610,10 @@
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-jpo-title">Journée portes ouvertes</h3>
               <p class="portfolio__description"><span data-translate="project-purpose-4">Site des journées portes ouvertes</span> · HTML · CSS · PHP</p>
-              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/JPO" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/1jRpeJR8wqO81AIXnP7uLWpT9QWLIb3jV/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a><a href="https://drive.google.com/drive/folders/1CqTBLqHXKsiex1TkUeReT7TYoqOS8YhJ?usp=sharing" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="Drive">Drive</span></a></div>
+              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/JPO" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/1jRpeJR8wqO81AIXnP7uLWpT9QWLIb3jV/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a></div>
             </div>
           </article>
-        </div>
+          </div>
         </div>
         <div class="gallery-nav">
           <button type="button" class="icon-action" data-label="prev" aria-label="Précédent"><i aria-hidden="true" class="keyline kl-arrow-left"></i></button>
@@ -584,30 +621,55 @@
           <button type="button" class="icon-action" data-label="next" aria-label="Suivant"><i aria-hidden="true" class="keyline kl-arrow-right"></i></button>
         </div>
       </div>
+      <div class="gallery origin-panel" id="group-work" hidden>
+        <div class="gallery-index"></div>
+        <div class="portfolio__container swiper-container">
+          <div class="swiper-wrapper">
+          <article class="portfolio__content grid swiper-slide">
+            <div class="movie"><img src="assets/img/gaf.webp" alt="" loading="eager"><iframe class="project-cover" title="Game Asset Factory · 2025" data-video="https://drive.google.com/file/d/1Oio1C2yCtQwIcudkvIANilakSlMXD7cw/preview" allow="fullscreen" allowfullscreen></iframe></div>
+            <div class="portfolio__data">
+              <h3 class="portfolio__title" data-translate="project-gaf-title">Game Asset Factory</h3>
+              <p class="portfolio__description"><span data-translate="project-gaf-period">J’ai refait le site de Game Asset Factory pendant mon stage de janvier à février 2025.</span></p>
+              <div class="project-links"><a href="https://github.com/BTS-SIO-SLAM-SOARES/GAF-website" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a href="https://drive.google.com/file/d/1Oio1C2yCtQwIcudkvIANilakSlMXD7cw/view" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="demo">Démo</span></a></div>
+            </div>
+          </article>
+          </div>
+        </div>
+        <div class="gallery-nav">
+          <button type="button" class="icon-action" data-label="prev" aria-label="Précédent"><i aria-hidden="true" class="keyline kl-arrow-left"></i></button>
+          <output aria-live="polite"></output>
+          <button type="button" class="icon-action" data-label="next" aria-label="Suivant"><i aria-hidden="true" class="keyline kl-arrow-right"></i></button>
+        </div>
+      </div>
+      <div id="repository-list" hidden>
+        <h3><span data-translate="other-repos">Autres projets</span></h3>
+        <div class="repo-items"></div>
+        <button type="button" class="button more-repos"><span data-translate="more-repos">Voir plus</span></button>
+      </div>
     </section>
 
     <section class="section" id="Ecosystem">
-      <h2 class="section__title" data-translate="eco-title">Écosystème et projets techniques</h2>
-      <span class="section__subtitle" data-translate="eco-sub">Du lecteur N-Zik au déploiement de services</span>
+      <h2 class="section__title" data-translate="eco-title">Écosystème technique et environnement de développement</h2>
+      <span class="section__subtitle" data-translate="eco-sub">Mes outils et ma façon de travailler</span>
       <div class="skills-list ecosystem">
         <details>
-          <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-smartphone"></i></span><span data-translate="eco-0">N-Zik sur mobile et ordinateur</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
+          <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-smartphone"></i></span><span data-translate="eco-0">Écosystème N-Zik</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
           <div class="practice"><div class="expanded-copy"><dl>
-            <dt><a target="_blank" rel="noopener" href="https://github.com/N-Zik-Group/N-Zik">N-Zik</a></dt><dd data-translate="eco-0-0">Je développe et maintiens le lecteur Android, de la lecture audio à la navigation dans la bibliothèque.</dd>
-            <dt><a target="_blank" rel="noopener" href="https://github.com/N-Zik-Group/N-Zik-Desktop-Compagnon">N-Zik Desktop Companion</a></dt><dd data-translate="eco-0-1">Je travaille sur le compagnon Windows et Linux. Après avoir associé le téléphone, on peut parcourir sa bibliothèque et gérer la file d’attente sur ordinateur.</dd>
-            <dt><a target="_blank" rel="noopener" href="https://github.com/N-Zik-Group/N-Zik-Website">N-Zik Website</a></dt><dd data-translate="eco-0-2">Le site présente les fonctionnalités, les versions et les téléchargements.</dd>
+            <dt>Android</dt><dd data-translate="eco-0-0">Le téléphone relie la bibliothèque musicale au lecteur et gère la file d’attente.</dd>
+            <dt>Windows · Linux</dt><dd data-translate="eco-0-1">Le compagnon se connecte au téléphone sur le réseau local pour accéder à la bibliothèque depuis Windows ou Linux.</dd>
+            <dt>Better-Lyrics · Next-Visualizer</dt><dd data-translate="eco-0-2">Des composants distincts synchronisent les paroles et dessinent les effets audio.</dd>
           </dl></div></div>
         </details>
         <details>
-          <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-code-xml"></i></span><span data-translate="eco-1">Bibliothèques de N-Zik</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
+          <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-code-xml"></i></span><span data-translate="eco-1">Environnement de développement</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
           <div class="practice"><div class="expanded-copy"><dl>
-            <dt><a target="_blank" rel="noopener" href="https://github.com/N-Zik-Group/Better-Lyrics">Better-Lyrics</a></dt><dd data-translate="eco-1-0">Synchronisation des paroles avec la musique, mot par mot.</dd>
-            <dt><a target="_blank" rel="noopener" href="https://github.com/N-Zik-Group/Next-Visualizer">Next-Visualizer</a></dt><dd data-translate="eco-1-1">Affichage de barres, d’ondes et de particules qui réagissent au son.</dd>
-            <dt><a target="_blank" rel="noopener" href="https://github.com/N-Zik-Group/DiscordRPC">DiscordRPC</a></dt><dd data-translate="eco-1-2">Partage du titre en cours sur le profil Discord depuis Android.</dd>
+            <dt>Android Studio</dt><dd data-translate="eco-1-0">Je développe les interfaces Android en Kotlin avec Jetpack Compose.</dd>
+            <dt>Git · GitHub</dt><dd data-translate="eco-1-1">Je sépare les modifications par fonctionnalité pour faciliter la relecture du code.</dd>
+            <dt>Figma</dt><dd data-translate="eco-1-2">Je prépare les maquettes des écrans et vérifie les parcours de navigation.</dd>
           </dl></div></div>
         </details>
         <details>
-          <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-server"></i></span><span data-translate="eco-2">Installation de services sous Windows</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
+          <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-server"></i></span><span data-translate="eco-2">Infrastructure et déploiement</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
           <div class="practice"><div class="expanded-copy"><dl>
             <dt>Windows · Docker Desktop</dt><dd data-translate="eco-2-0">Pour un ami, j’ai installé et configuré Nextcloud et Jellyfin sous Windows avec Docker Desktop.</dd>
             <dt>Nginx Proxy Manager</dt><dd data-translate="eco-2-1">J’ai configuré Nginx Proxy Manager pour acheminer les requêtes vers le bon service.</dd>
@@ -616,8 +678,8 @@
         <details>
           <summary><span class="skill-icon"><i aria-hidden="true" class="keyline kl-git-branch"></i></span><span data-translate="eco-3">Ma méthode de développement</span><span class="mini"><i aria-hidden="true" class="keyline kl-chevron-down"></i></span></summary>
           <div class="practice"><div class="expanded-copy"><dl>
-            <dt><a target="_blank" rel="noopener" href="https://github.com/N-Zik-Group/N-Zik-Workspace">N-Zik Workspace</a></dt><dd data-translate="eco-3-0">Je partage les conventions de code entre les dépôts. Avec la méthode BMAD, je découpe chaque fonctionnalité en tâches vérifiables.</dd>
-            <dt data-translate="eco-ai-title">Développement assisté par intelligence artificielle</dt><dd data-translate="eco-3-1">J’utilise des assistants de programmation pour développer mes projets.</dd>
+            <dt>N-Zik Workspace</dt><dd data-translate="eco-3-0">Je partage les conventions de code entre les dépôts. Avec la méthode BMAD, je découpe chaque fonctionnalité en tâches vérifiables.</dd>
+            <dt data-translate="eco-ai-title">Développement assisté par intelligence artificielle</dt><dd data-translate="eco-3-1">Les assistants m’aident à restructurer le code. Je relis les modifications et teste les fonctionnalités concernées.</dd>
           </dl></div></div>
         </details>
       </div>
@@ -705,8 +767,10 @@
   </a>
 
   <script type="text/javascript" src="assets/swiper-bundle.min.js"></script>
-  <script src="assets/ptj.js?v=02dcf224"></script>
-  <script src="assets/language-system.js?v=0a1fb03d"></script>
+  <script src="assets/ptj.js?v=3f369b04"></script>
+  <script src="assets/catalog.js?v=355089ce"></script>
+  <script src="assets/projects.js?v=d99e0101"></script>
+  <script src="assets/language-system.js?v=93137f3d"></script>
 
   <script>
     window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };

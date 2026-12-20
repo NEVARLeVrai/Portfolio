@@ -174,7 +174,7 @@ dialog[open].leaving::backdrop {animation:veil .17s reverse both}
 .home .home__scroll-button {margin:0;justify-content:center}
 .home .home__scroll-name {color:white}
 .home .typing,.home .typing-2 {display:inline-block;width:100%}
-.home .typing.start-typing,.home .typing-2.start-typing {animation:enter .35s ease-out}
+
 
 .site-footer {border-top:1px solid var(--edge);background:var(--first-color-second);color:var(--ink);padding-inline:4%;font-size:14px;line-height:1.55}
 .dark-theme .site-footer {color:var(--text-color)}
@@ -371,8 +371,28 @@ span.mini > .keyline {width:17px;height:17px;transition:transform .22s}
 body.secret-font {--body-font:"minecraft enchantment",sans-serif}
 
 .ecosystem.skills-list {grid-template-columns:1fr}
-.ecosystem dt a {color:inherit;text-decoration:underline;text-decoration-color:var(--first-color);text-underline-offset:.2em}
-.ecosystem dt a:hover {text-decoration-thickness:2px}
 #credits-dialog dt {font-weight:600}
 #credits-dialog dd {margin:0 0 .85rem;color:var(--text-color)}
 #credits-dialog .button {width:100%;margin-top:.7rem;justify-content:center;text-align:center}
+
+#Projets [hidden] {display:none}
+.project-heading,#repository-list {width:min(768px,calc(100% - 2.5rem));margin-inline:auto}
+.origins {display:grid;grid-template-columns:repeat(4,1fr);gap:.45rem;margin-bottom:1.6rem}
+.origins button,.more-repos {padding:.72rem .5rem;min-height:44px;font-weight:600;border-radius:.5rem;background:var(--paper);color:var(--ink);border:1px solid var(--edge);overflow-wrap:anywhere}
+.origins button:is(:hover,[aria-pressed=true]),.more-repos:hover {background:var(--first-color);color:white;border-color:transparent}
+.gallery .portfolio__data .related {display:flex;gap:1rem;margin:0 0 1rem}
+.gallery .portfolio__data .related a {width:auto;padding:0;color:var(--ink);background:none;text-decoration:underline;text-underline-offset:.2rem;font-size:.95rem}
+.no-source {display:block;margin-bottom:1rem;color:var(--text-color)}
+#repository-list {margin-top:3rem}
+#repository-list h3 {text-align:center;margin-bottom:1.5rem;color:var(--ink)}
+.repo-items {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.5rem}
+.repo {display:flex;flex-direction:column;gap:.45rem;color:var(--text-color);line-height:1.5;overflow-wrap:anywhere}
+.repo img {display:block;width:100%;aspect-ratio:2/1;border-radius:.8rem;object-fit:contain;background:var(--paper);margin-bottom:.4rem}
+.repo strong {font-size:1.12rem;color:var(--ink)}
+.repo:hover strong {text-decoration:underline;text-underline-offset:.24em}
+.repo small {margin-top:auto;color:var(--ink);font-weight:600}
+.more-repos {display:block;margin:1.8rem auto 0;padding-inline:1.6rem}
+@media(max-width:680px){
+ .origins {grid-template-columns:repeat(2,minmax(0,1fr));font-size:.92rem}
+ .repo-items {grid-template-columns:1fr}
+}

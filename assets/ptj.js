@@ -1,21 +1,41 @@
-window.addEventListener('load', () => {
-  setTimeout(() => {
-      const loader = document.getElementById('loader-wrapper');
-      loader.classList.add('loader-hidden');
-      loader.addEventListener('transitionend', () => {
-          loader.style.display = 'none';
-          document.querySelector('.typing').classList.add('start-typing');
-          document.querySelector('.typing-2').classList.add('start-typing');
-      });
-  }, 0);
-});
-
 document.getElementById('copyright-year').textContent = new Date().getFullYear();
 document.getElementById('toggleFontButton').onclick = () => {
   document.body.classList.toggle('secret-font');
 };
 
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
+// Reveal the actual text without reflowing lines or splitting words for screen readers.
+function typeIntro(element, delay, duration) {
+  const box = element.getBoundingClientRect();
+  const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+  const range = document.createRange();
+  const frames = [];
+  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+    for (let i = 0; i < node.length; i++) {
+      range.setStart(node, i);
+      range.setEnd(node, i + 1);
+      const rect = range.getBoundingClientRect();
+      if (!rect.width) continue;
+      const x = rect.right - box.left;
+      const y = Math.max(0, rect.top - box.top);
+      const bottom = rect.bottom - box.top;
+      frames.push({clipPath:'polygon(0 0,100% 0,100% '+y+'px,'+x+'px '+y+'px,'+x+'px '+bottom+'px,0 '+bottom+'px)'});
+    }
+  }
+  if (frames.length) element.animate(frames, {duration,delay,fill:'backwards',easing:'linear'});
+}
+window.addEventListener('load', async () => {
+  const loader = document.getElementById('loader-wrapper');
+  loader.classList.add('loader-hidden');
+  if (motion.matches || location.hash || !Element.prototype.animate) return;
+  await document.fonts.ready;
+  typeIntro(document.querySelector('.typing'), 250, 950);
+  typeIntro(document.querySelector('.typing-2'), 1200, 1700);
+  const stop = () => document.querySelectorAll('.typing,.typing-2').forEach(el => el.getAnimations().forEach(a => a.cancel()));
+  document.addEventListener('portfolio:language', stop);
+  window.addEventListener('resize', stop, {once:true});
+}, {once:true});
+
 const theme = document.querySelector('#theme-button');
 function applyTheme(dark) {
   document.body.classList.toggle('dark-theme', dark);
@@ -94,12 +114,17 @@ document.querySelectorAll('.gallery').forEach(gallery => {
   const count = originals.length;
   const output = gallery.querySelector('output');
   const index = gallery.querySelector('.gallery-index');
+  const isCert = !!gallery.closest("#Certifications");
+  if (count === 1) {
+    gallery.querySelector(".gallery-nav").hidden = true;
+    index.hidden = true;
+  }
   const short = ['Pix', 'Cisco', 'SecNum', 'Secours'];
   const jumps = originals.map((slide, i) => {
     const button = document.createElement('button');
     button.type = 'button';
-    if (count === 4) button.textContent = short[i];
-    button.onclick = () => slider.slideToLoop(i);
+    if (isCert) button.textContent = short[i];
+    button.onclick = () => count > 2 ? slider.slideToLoop(i) : slider.slideTo(i);
     index.append(button);
     return button;
   });
@@ -109,7 +134,7 @@ document.querySelectorAll('.gallery').forEach(gallery => {
     output.textContent = (current + 1) + '/' + count;
     jumps.forEach((button, i) => {
       const title = originals[i].querySelector('h3').textContent;
-      if (count === 4 && i === 3) {
+      if (isCert && i === 3) {
         button.textContent = ({en:'First aid', de:'Erste Hilfe', es:'Auxilios'})[document.documentElement.lang] || short[i];
       }
       button.title = title;
@@ -121,21 +146,17 @@ document.querySelectorAll('.gallery').forEach(gallery => {
       slide.inert = !active;
       const frame = slide.querySelector('iframe');
       if (!frame) return;
-      // Preserve a warm player on either side. Reset a departing player to stop audio.
-      const warm = near && Math.abs(i - swiper.activeIndex) <= 1;
-      if (!warm || (!active && frame.dataset.active === 'true')) {
+      if (!active || !near || gallery.hidden) {
         frame.classList.remove('ready');
         frame.removeAttribute('src');
-      }
-      frame.dataset.active = String(active);
-      if (warm && !frame.hasAttribute('src')) {
+      } else if (!frame.hasAttribute('src')) {
         frame.onload = () => { if (frame.hasAttribute('src')) frame.classList.add('ready'); };
         frame.src = frame.dataset.video;
       }
     });
   }
   const slider = new Swiper(container, {
-    loop:true, spaceBetween:24, speed:motion.matches ? 0 : 360,
+    loop:count > 2, rewind:count === 2, spaceBetween:24, speed:motion.matches ? 0 : 360,
     a11y:false, preventInteractionOnTransition:false,
     on:{init(){refresh(this);}, slideChange(){if(this.initialized)refresh(this);}}
   });
@@ -148,8 +169,12 @@ document.querySelectorAll('.gallery').forEach(gallery => {
   new IntersectionObserver(([entry]) => {
     near = entry.isIntersecting;
     refresh(slider);
-  }, {rootMargin:'700px 0px'}).observe(gallery);
-  const resize = () => requestAnimationFrame(() => { refresh(slider); });
+  }, {threshold:0.01}).observe(container);
+  const resize = () => requestAnimationFrame(() => {
+    if (!gallery.hidden) slider.update();
+    refresh(slider);
+  });
+  gallery.addEventListener('originchange', resize);
   document.addEventListener('portfolio:language',resize);
   document.fonts.ready.then(resize);
 });
