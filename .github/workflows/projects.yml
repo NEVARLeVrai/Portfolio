@@ -1,0 +1,46 @@
+name: Refresh public projects
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - assets/catalog.js
+      - scripts/projects.mjs
+      - .github/workflows/projects.yml
+
+permissions:
+  contents: write
+
+concurrency: refresh-project-feed
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect public repository metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/projects.mjs > "$RUNNER_TEMP/projects.json"
+      - name: Publish only changed data to the separate feed branch
+        run: |
+          if git ls-remote --exit-code origin refs/heads/project-feed; then
+            git fetch --depth=1 origin refs/heads/project-feed
+            git switch --detach FETCH_HEAD
+          else
+            git switch --orphan project-feed
+          fi
+          cp "$RUNNER_TEMP/projects.json" projects.json
+          git add projects.json
+          if git diff --cached --quiet; then
+            echo "Public projects are up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public project metadata"
+          git push origin HEAD:refs/heads/project-feed
