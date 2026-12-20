@@ -18,26 +18,15 @@ let inView = false;
 function updateRain() {
   if (!inView || document.hidden || motion.matches || navigator.connection?.saveData) {
     rain.pause();
-    if (motion.matches || navigator.connection?.saveData) {
-      rain.style.visibility = 'hidden';
-      still.src = 'assets/img/rain-still.webp';
-    }
+    rain.style.visibility = 'hidden';
     return;
   }
-  if (!rain.canPlayType('video/mp4; codecs="av01.0.04M.08"') || rain.error) {
-    still.src = 'assets/img/MatrixRainCodes.webp';
-    return;
-  }
+  if (rain.error || !rain.canPlayType('video/mp4; codecs="av01.0.04M.08"')) return;
   if (!rain.src) rain.src = 'assets/img/rain.mp4';
-  rain.play().catch(error => {
-    if (error.name === 'NotSupportedError' && !motion.matches) still.src = 'assets/img/MatrixRainCodes.webp';
-  });
+  rain.play().catch(() => { rain.style.visibility = 'hidden'; });
 }
 rain.onplaying = () => { rain.style.visibility = 'visible'; };
-rain.onerror = () => {
-  rain.style.visibility = 'hidden';
-  updateRain();
-};
+rain.onerror = () => { rain.style.visibility = 'hidden'; };
 new IntersectionObserver(([entry]) => {
   inView = entry.isIntersecting;
   updateRain();

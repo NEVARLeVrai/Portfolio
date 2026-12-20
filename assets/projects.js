@@ -5,11 +5,14 @@
   const config = window.portfolioCatalog;
   const featured = new Set([...section.querySelectorAll('a[href^="https://github.com/"]')]
     .map(link => link.pathname.slice(1).toLowerCase()));
-  const cacheKey = 'portfolio-repositories-v4';
+  const cacheKey = 'portfolio-repositories-v5';
   let records = config.snapshot;
   let cached;
   try { cached = JSON.parse(localStorage.getItem(cacheKey)); } catch {}
-  if (Array.isArray(cached?.data)) records = cached.data;
+  const valid = rows => Array.isArray(rows) && rows.length > 0 && rows.every(row =>
+    typeof row?.id === 'string' && /^[\w.-]+\/[\w.-]+$/.test(row.id) &&
+    typeof row.date === 'string' && typeof row.fork === 'boolean');
+  if (valid(cached?.data)) records = cached.data;
 
   function updateHeading(key) {
     const group = section.querySelector('[data-origin="org"] span');
@@ -93,43 +96,22 @@
     }
   }
 
-  async function pages(path) {
-    const data = [];
-    for (let page = 1; page <= 10; page++) {
-      const res = await fetch('https://api.github.com/' + path + '?per_page=100&page=' + page,
-        {credentials:'omit', signal:AbortSignal.timeout(8000)});
-      if (!res.ok) throw Error('GitHub ' + res.status);
-      const rows = await res.json();
-      data.push(...rows);
-      if (rows.length < 100) return data;
+  async function refresh() {
+    // One static request per visit, independent of the visitor's GitHub API quota.
+    try {
+      const response = await fetch('https://raw.githubusercontent.com/NEVARLeVrai/Portfolio/refs/heads/project-feed/projects.json',
+        {credentials:'omit', cache:'no-cache', signal:AbortSignal.timeout(8000)});
+      if (!response.ok) return;
+      const data = await response.json();
+      if (!valid(data)) return;
+      records = data;
+      render();
+      try { localStorage.setItem(cacheKey, JSON.stringify({data})); } catch {}
+    } catch {
+      // The last valid catalogue or the bundled snapshot is already displayed.
     }
-    throw Error('Incomplete GitHub data');
   }
 
-  async function refresh() {
-    if (cached?.data?.length && Date.now() - cached.at < 86400000) return;
-    let complete = true;
-    const organisations = await pages('users/NEVARLeVrai/orgs').catch(() => {
-      complete = false;
-      return [];
-    });
-    const owners = new Set([...Object.keys(config.owners), ...organisations.map(org => org.login)]);
-    const batches = await Promise.all([...owners].map(async owner => {
-      try {
-        const endpoint = config.owners[owner] === 'person' ? 'users/' : 'orgs/';
-        const rows = await pages(endpoint + encodeURIComponent(owner) + '/repos');
-        return rows.filter(r => !r.private && (!r.archived || config.entries[r.full_name]) && !r.disabled && r.size && r.owner.login === owner)
-          .map(r => ({id:r.full_name,description:r.description,language:r.language,date:r.pushed_at || '',fork:r.fork}));
-      } catch {
-        complete = false;
-        return records.filter(r => r.id.startsWith(owner + '/'));
-      }
-    }));
-    records = batches.flat();
-    render();
-    if (!complete) return;
-    try { localStorage.setItem(cacheKey, JSON.stringify({at:Date.now(),data:records})); } catch {}
-  }
   controls.forEach(button => button.onclick = () => select(button.dataset.origin));
   document.addEventListener('portfolio:language', () => {
     section.querySelectorAll('[data-repository]').forEach(slide => {
@@ -152,7 +134,7 @@
   const observer = new IntersectionObserver(([entry]) => {
     if (!entry.isIntersecting) return;
     observer.disconnect();
-    refresh().catch(() => {});
+    refresh();
   }, {rootMargin:'350px'});
   observer.observe(section);
   render();

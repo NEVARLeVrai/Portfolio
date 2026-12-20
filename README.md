@@ -45,7 +45,11 @@ The portfolio is a single static page built with **HTML, CSS and JavaScript**. I
 
 The gallery separates open source, personal, academic and professional work. Each group starts with hand-picked projects from `index.html`. Projects with a video keep a local poster and stream the MP4 from the corresponding GitHub repository at a pinned commit. All other slides use the GitHub repository preview and fall back to the repository name if the image cannot load. Related repositories can share a single slide.
 
-Additional projects appear in the same carousel after the featured slides. They use public GitHub data. The browser discovers public organisations, fetches repositories as the gallery approaches the viewport and caches the result locally for 24 hours. No token is required. When a request fails, the gallery falls back to cached records or the bundled snapshot.
+Additional projects appear in the same carousel after the featured slides. They use public GitHub data. GitHub Actions checks public repositories every six hours and when the catalogue configuration changes. It uses the temporary workflow token and publishes only changed metadata to the separate `project-feed` branch. A failed check leaves the previous file intact.
+
+When the gallery approaches the viewport, the browser requests a single static JSON file. It keeps the last valid response locally and uses the bundled snapshot on a first offline visit. No GitHub API token or API quota is needed in the browser.
+
+To refresh immediately, open **Actions**, select **Refresh public projects** and choose **Run workflow**. For a local preview of the feed, run `node scripts/projects.mjs` with Node.js 22 or later. Unauthenticated local runs use the public API quota.
 
 - Map GitHub accounts to groups in `owners`. New organisations default to the open source group.
 - Use `hidden` for repositories that should stay out of the gallery. The automatic list skips unselected archives, empty or disabled repositories, unselected forks and repositories already linked in a slide.
