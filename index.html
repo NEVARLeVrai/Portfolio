@@ -554,6 +554,36 @@
         <div class="portfolio__container swiper-container">
           <div class="swiper-wrapper">
           <article class="portfolio__content grid swiper-slide">
+            <img class="project-cover" alt="" loading="lazy" src="https://opengraph.githubassets.com/1/BUT-DW-Projects-SOARES/SAE-501-UniShare-Main">
+            <div class="portfolio__data">
+              <h3 class="portfolio__title" data-translate="project-unishare-title">UniShare</h3>
+              <p class="portfolio__description"><span data-translate="project-unishare-desc">Les enseignants comparent leurs emplois du temps pour proposer un trajet ou réserver une place entre Strasbourg et Haguenau.</span></p>
+              <div class="project-links">
+                <button type="button" class="button" aria-haspopup="dialog" aria-controls="sources-unishare" data-translate="project-code">Code source</button>
+              </div>
+            </div>
+          </article>
+          <article class="portfolio__content grid swiper-slide">
+            <img class="project-cover" alt="" loading="lazy" src="https://opengraph.githubassets.com/1/BUT-DW-Projects-SOARES/SAE-501-Gestion-Projets-Main">
+            <div class="portfolio__data">
+              <h3 class="portfolio__title" data-translate="project-kanban-title">Gestion de projets collaboratifs</h3>
+              <p class="portfolio__description"><span data-translate="project-kanban-desc">Une équipe peut inviter des membres, planifier ses sprints et suivre les tâches sur un tableau Kanban.</span></p>
+              <div class="project-links">
+                <button type="button" class="button" aria-haspopup="dialog" aria-controls="sources-kanban" data-translate="project-code">Code source</button>
+              </div>
+            </div>
+          </article>
+          <article class="portfolio__content grid swiper-slide">
+            <img class="project-cover" alt="" loading="lazy" src="https://opengraph.githubassets.com/1/BUT-DW-Projects-SOARES/SAE-401-BorneToStras-Main">
+            <div class="portfolio__data">
+              <h3 class="portfolio__title" data-translate="project-borne-title">BorneToStras</h3>
+              <p class="portfolio__description"><span data-translate="project-borne-desc">BorneToStras utilise les données publiques de Strasbourg pour localiser les bornes de recharge et préparer un itinéraire en voiture électrique.</span></p>
+              <div class="project-links">
+                <button type="button" class="button" aria-haspopup="dialog" aria-controls="sources-borne" data-translate="project-code">Code source</button>
+              </div>
+            </div>
+          </article>
+          <article class="portfolio__content grid swiper-slide">
             <img class="project-cover" alt="" loading="lazy" src="https://opengraph.githubassets.com/1/BUT-DW-Projects-SOARES/SAE-301">
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-sae-title">OmniMusique</h3>
@@ -658,6 +688,48 @@
         </div>
       </dialog>
 
+      <dialog id="sources-unishare" aria-labelledby="sources-unishare-title" aria-describedby="sources-unishare-desc">
+        <div class="dialog-body">
+          <div class="dialog-heading">
+            <span class="tile"><i class="keyline kl-code-xml" aria-hidden="true"></i></span>
+            <h3 id="sources-unishare-title" data-translate="project-unishare-title">UniShare</h3>
+            <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i class="keyline kl-x" aria-hidden="true"></i></button>
+          </div>
+          <p id="sources-unishare-desc" data-translate="mirror-choice">Les deux dépôts sont synchronisés depuis GitLab Unistra. Choisissez le projet d’équipe ou ma copie de travail.</p>
+          <div class="source-options">
+            <a class="button" href="https://github.com/BUT-DW-Projects-SOARES/SAE-501-UniShare-Main" target="_blank" rel="noopener" data-translate="team-code">Projet d’équipe</a>
+            <a class="button" href="https://github.com/BUT-DW-Projects-SOARES/SAE-501-UniShare-Daniels" target="_blank" rel="noopener" data-translate="my-version">Ma version</a>
+          </div>
+        </div>
+      </dialog>
+      <dialog id="sources-kanban" aria-labelledby="sources-kanban-title" aria-describedby="sources-kanban-desc">
+        <div class="dialog-body">
+          <div class="dialog-heading">
+            <span class="tile"><i class="keyline kl-code-xml" aria-hidden="true"></i></span>
+            <h3 id="sources-kanban-title" data-translate="project-kanban-title">Gestion de projets collaboratifs</h3>
+            <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i class="keyline kl-x" aria-hidden="true"></i></button>
+          </div>
+          <p id="sources-kanban-desc" data-translate="mirror-choice">Les deux dépôts sont synchronisés depuis GitLab Unistra. Choisissez le projet d’équipe ou ma copie de travail.</p>
+          <div class="source-options">
+            <a class="button" href="https://github.com/BUT-DW-Projects-SOARES/SAE-501-Gestion-Projets-Main" target="_blank" rel="noopener" data-translate="team-code">Projet d’équipe</a>
+            <a class="button" href="https://github.com/BUT-DW-Projects-SOARES/SAE-501-Gestion-Projets-Daniels" target="_blank" rel="noopener" data-translate="my-version">Ma version</a>
+          </div>
+        </div>
+      </dialog>
+      <dialog id="sources-borne" aria-labelledby="sources-borne-title" aria-describedby="sources-borne-desc">
+        <div class="dialog-body">
+          <div class="dialog-heading">
+            <span class="tile"><i class="keyline kl-code-xml" aria-hidden="true"></i></span>
+            <h3 id="sources-borne-title" data-translate="project-borne-title">BorneToStras</h3>
+            <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i class="keyline kl-x" aria-hidden="true"></i></button>
+          </div>
+          <p id="sources-borne-desc" data-translate="mirror-choice">Les deux dépôts sont synchronisés depuis GitLab Unistra. Choisissez le projet d’équipe ou ma copie de travail.</p>
+          <div class="source-options">
+            <a class="button" href="https://github.com/BUT-DW-Projects-SOARES/SAE-401-BorneToStras-Main" target="_blank" rel="noopener" data-translate="team-code">Projet d’équipe</a>
+            <a class="button" href="https://github.com/BUT-DW-Projects-SOARES/SAE-401-BorneToStras-Daniels" target="_blank" rel="noopener" data-translate="my-version">Ma version</a>
+          </div>
+        </div>
+      </dialog>
       <dialog id="sources-criee" aria-labelledby="sources-criee-title" aria-describedby="sources-criee-desc">
         <div class="dialog-body">
           <div class="dialog-heading">
