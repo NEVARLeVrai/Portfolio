@@ -129,6 +129,14 @@ document.querySelectorAll('.gallery').forEach(gallery => {
     index.replaceChildren(...jumps);
   }
   rebuildIndex();
+  gallery.querySelectorAll('.play-demo').forEach(button => {
+    const video = button.closest('article').querySelector('video');
+    button.onclick = () => {
+      video.scrollIntoView({block:'center', behavior:motion.matches ? 'instant' : 'smooth'});
+      video.focus({preventScroll:true});
+      video.play().catch(() => video.focus({preventScroll:true}));
+    };
+  });
   let near = false;
   function refresh(swiper) {
     const current = swiper.realIndex;
@@ -151,15 +159,8 @@ document.querySelectorAll('.gallery').forEach(gallery => {
     [...swiper.slides].forEach((slide, i) => {
       const active = i === swiper.activeIndex;
       slide.inert = !active;
-      const frame = slide.querySelector('iframe');
-      if (!frame) return;
-      if (!active || !near || gallery.hidden) {
-        frame.classList.remove('ready');
-        frame.removeAttribute('src');
-      } else if (!frame.hasAttribute('src')) {
-        frame.onload = () => { if (frame.hasAttribute('src')) frame.classList.add('ready'); };
-        frame.src = frame.dataset.video;
-      }
+      const video = slide.querySelector('video');
+      if (video && (!active || !near || gallery.hidden)) video.pause();
     });
   }
   const slider = new Swiper(container, {
@@ -174,6 +175,7 @@ document.querySelectorAll('.gallery').forEach(gallery => {
   gallery.querySelector('[data-label=prev]').onclick = () => move(-1);
   gallery.querySelector('[data-label=next]').onclick = () => move(1);
   gallery.addEventListener('keydown', e => {
+    if (e.target.matches('video')) return;
     if (e.key === 'ArrowRight') move(1);
     if (e.key === 'ArrowLeft') move(-1);
   });

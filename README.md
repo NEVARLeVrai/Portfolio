@@ -28,7 +28,7 @@ The site supports **French, English, German and Spanish**. The language and them
 
 ## 🛠️ How the site works
 
-The portfolio is a single static page built with **HTML, CSS and JavaScript**. It runs without a build step. Swiper handles the galleries, and the browser loads only the active demonstration when its gallery approaches the viewport. Local WebP previews keep the slides visible while the videos load.
+The portfolio is a single static page built with **HTML, CSS and JavaScript**. It runs without a build step. Swiper handles the galleries, and the native video players request playback on demand. Local WebP previews keep the slides visible while the videos load.
 
 | File | Purpose |
 | --- | --- |
@@ -43,7 +43,7 @@ The portfolio is a single static page built with **HTML, CSS and JavaScript**. I
 
 ## Managing the project gallery
 
-The gallery separates open source, personal, academic and professional work. Each group starts with hand-picked projects from `index.html`. Projects with a video keep their local poster and Drive player. All other slides use the GitHub repository preview and fall back to the repository name if the image cannot load. Related repositories can share a single slide.
+The gallery separates open source, personal, academic and professional work. Each group starts with hand-picked projects from `index.html`. Projects with a video keep a local poster and stream the MP4 from the corresponding GitHub repository at a pinned commit. All other slides use the GitHub repository preview and fall back to the repository name if the image cannot load. Related repositories can share a single slide.
 
 Additional projects appear in the same carousel after the featured slides. They use public GitHub data. The browser discovers public organisations, fetches repositories as the gallery approaches the viewport and caches the result locally for 24 hours. No token is required. When a request fails, the gallery falls back to cached records or the bundled snapshot.
 
