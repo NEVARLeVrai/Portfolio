@@ -23,7 +23,7 @@
     <link rel="stylesheet" href="assets/swiper-bundle.min.css" />
 
     <link rel="stylesheet" href="assets/newcss.css?v=3dd8d2a2" />
-    <link rel="stylesheet" href="assets/interface.css?v=885d16c3">
+    <link rel="stylesheet" href="assets/interface.css?v=486021de">
     <!-- Vercel Web Analytics -->
     <script>
       window.va = window.va || function () { 
@@ -574,7 +574,9 @@
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-celeste-title">Crédit Céleste</h3>
               <p class="portfolio__description"><span data-translate="project-purpose-0">Gestion et vente de véhicules d’occasion</span> · C# · SQL Server</p>
-              <div class="project-links"><a href="https://github.com/TLAD-Projets-BTS-SIO/CreditCeleste" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a class="button" href="https://github.com/BTS-SIO-SLAM-SOARES/CreditCeleste-Daniels" target="_blank" rel="noopener"><span data-translate="my-version">Ma version</span></a> <a class="button" href="https://github.com/TLAD-Projets-BTS-SIO/ClientCC" target="_blank" rel="noopener">ClientCC</a><button type="button" class="button play-demo"><span data-translate="demo">Démo</span></button></div>
+              <div class="project-links">
+                <button type="button" class="button" aria-haspopup="dialog" aria-controls="sources-celeste" data-translate="project-code">Code source</button>
+                <button type="button" class="button play-demo"><span data-translate="demo">Démo</span></button></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
@@ -582,7 +584,9 @@
             <div class="portfolio__data">
               <h3 class="portfolio__title" data-translate="project-criee-title">La Criée</h3>
               <p class="portfolio__description"><span data-translate="project-purpose-1">Vente de poissons aux enchères</span> · PHP · CodeIgniter · MySQL</p>
-              <div class="project-links"><a href="https://github.com/TLAD-Projets-BTS-SIO/Contexte-Criee" class="button button--flex button--small" target="_blank" rel="noopener"><span data-translate="project-code">Code source</span></a><a class="button" href="https://github.com/BTS-SIO-SLAM-SOARES/Contexte-Criee-Daniels" target="_blank" rel="noopener"><span data-translate="my-version">Ma version</span></a><button type="button" class="button play-demo"><span data-translate="demo">Démo</span></button></div>
+              <div class="project-links">
+                <button type="button" class="button" aria-haspopup="dialog" aria-controls="sources-criee" data-translate="project-code">Code source</button>
+                <button type="button" class="button play-demo"><span data-translate="demo">Démo</span></button></div>
             </div>
           </article>
           <article class="portfolio__content grid swiper-slide">
@@ -637,6 +641,37 @@
           <button type="button" class="icon-action" data-label="next" aria-label="Suivant"><i aria-hidden="true" class="keyline kl-arrow-right"></i></button>
         </div>
       </div>
+
+      <dialog id="sources-celeste" aria-labelledby="sources-celeste-title" aria-describedby="sources-celeste-desc">
+        <div class="dialog-body">
+          <div class="dialog-heading">
+            <span class="tile"><i class="keyline kl-code-xml" aria-hidden="true"></i></span>
+            <h3 id="sources-celeste-title" data-translate="project-celeste-title">Crédit Céleste</h3>
+            <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i class="keyline kl-x" aria-hidden="true"></i></button>
+          </div>
+          <p id="sources-celeste-desc" data-translate="sources-celeste">Le dépôt de l’équipe contient le programme principal. ClientCC regroupe le code de la classe Client. Ma version est disponible séparément.</p>
+          <div class="source-options">
+            <a class="button" href="https://github.com/TLAD-Projets-BTS-SIO/CreditCeleste" target="_blank" rel="noopener" data-translate="team-code">Projet d’équipe</a>
+            <a class="button" href="https://github.com/BTS-SIO-SLAM-SOARES/CreditCeleste-Daniels" target="_blank" rel="noopener" data-translate="my-version">Ma version</a>
+            <a class="button" href="https://github.com/TLAD-Projets-BTS-SIO/ClientCC" target="_blank" rel="noopener" data-translate="client-class">Classe Client (ClientCC)</a>
+          </div>
+        </div>
+      </dialog>
+
+      <dialog id="sources-criee" aria-labelledby="sources-criee-title" aria-describedby="sources-criee-desc">
+        <div class="dialog-body">
+          <div class="dialog-heading">
+            <span class="tile"><i class="keyline kl-code-xml" aria-hidden="true"></i></span>
+            <h3 id="sources-criee-title" data-translate="project-criee-title">La Criée</h3>
+            <button type="button" class="icon-action" data-label="close" aria-label="Fermer"><i class="keyline kl-x" aria-hidden="true"></i></button>
+          </div>
+          <p id="sources-criee-desc" data-translate="sources-criee">Consultez le projet de vente aux enchères de poissons réalisé en équipe ou explorez ma version du site.</p>
+          <div class="source-options">
+            <a class="button" href="https://github.com/TLAD-Projets-BTS-SIO/Contexte-Criee" target="_blank" rel="noopener" data-translate="team-code">Projet d’équipe</a>
+            <a class="button" href="https://github.com/BTS-SIO-SLAM-SOARES/Contexte-Criee-Daniels" target="_blank" rel="noopener" data-translate="my-version">Ma version</a>
+          </div>
+        </div>
+      </dialog>
     </section>
 
     <section class="section" id="Méthode" aria-labelledby="method-heading">
@@ -745,7 +780,7 @@
   <script src="assets/ptj.js?v=b568bd5e"></script>
   <script src="assets/catalog.js?v=b45b3868"></script>
   <script src="assets/projects.js?v=d1af26cf"></script>
-  <script src="assets/language-system.js?v=a2b13a8d"></script>
+  <script src="assets/language-system.js?v=287a46f5"></script>
 
   <script>
     window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
