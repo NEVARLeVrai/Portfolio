@@ -101,21 +101,21 @@
     "id": "N-Zik-Group/Better-Lyrics",
     "description": "Better-Lyrics is a library for parsing and managing TTML lyrics, including word-by-word synchronization support, used in the N-Zik project.",
     "language": "Kotlin",
-    "date": "2026-12-20T16:33:12Z",
+    "date": "2026-12-21T11:33:13Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/DiscordRPC",
     "description": "A standalone Discord Rich Presence (RPC) client for Android, built in Kotlin.",
     "language": "Kotlin",
-    "date": "2026-12-20T16:33:15Z",
+    "date": "2026-12-21T11:33:15Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/N-Zik",
     "description": "A multilingual YouTube Music frontend for Android, focused on performance, UI/UX refinements, feature expansion, and long-term support.",
     "language": "Kotlin",
-    "date": "2026-12-21T04:54:14Z",
+    "date": "2026-12-21T15:22:46Z",
     "fork": false
   },
   {
