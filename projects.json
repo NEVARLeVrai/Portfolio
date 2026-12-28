@@ -101,56 +101,56 @@
     "id": "N-Zik-Group/Better-Lyrics",
     "description": "Better-Lyrics is a library for parsing and managing TTML lyrics, including word-by-word synchronization support, used in the N-Zik project.",
     "language": "Kotlin",
-    "date": "2026-12-21T16:14:09Z",
+    "date": "2026-12-28T21:25:53Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/DiscordRPC",
     "description": "A standalone Discord Rich Presence (RPC) client for Android, built in Kotlin.",
     "language": "Kotlin",
-    "date": "2026-12-21T16:14:13Z",
+    "date": "2026-12-28T21:25:57Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/N-Zik",
     "description": "A multilingual YouTube Music frontend for Android, focused on performance, UI/UX refinements, feature expansion, and long-term support.",
     "language": "Kotlin",
-    "date": "2026-12-28T04:20:59Z",
+    "date": "2026-12-28T21:26:08Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/N-Zik-Desktop-Compagnon",
     "description": "A desktop companion for N-Zik with a familiar interface, local Wi-Fi pairing, and embedded VLC playback.",
     "language": "Kotlin",
-    "date": "2026-12-28T01:47:43Z",
+    "date": "2026-12-28T08:59:03Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/N-Zik-Theme-Store",
     "description": "Public theme catalog and community submissions for N-Zik.",
     "language": null,
-    "date": "2026-12-27T22:08:56Z",
+    "date": "2026-12-28T21:26:15Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/N-Zik-Website",
     "description": "Official website for N-Zik, a multilingual Android app for streaming music from YouTube Music.",
     "language": "HTML",
-    "date": "2026-12-21T20:34:45Z",
+    "date": "2026-12-28T21:26:12Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/N-Zik-Workspace",
     "description": "Shared AI agent guidelines, BMad setup, and contributor tooling for the N-Zik projects.",
     "language": null,
-    "date": "2026-12-21T16:16:08Z",
+    "date": "2026-12-28T21:26:19Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/Next-Visualizer",
     "description": "Kotlin library for rendering spectrum bars, waves and particle effects from audio sessions.",
     "language": "Kotlin",
-    "date": "2026-12-21T16:14:16Z",
+    "date": "2026-12-28T21:26:01Z",
     "fork": false
   },
   {
