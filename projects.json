@@ -115,14 +115,14 @@
     "id": "N-Zik-Group/N-Zik",
     "description": "A multilingual YouTube Music frontend for Android, focused on performance, UI/UX refinements, feature expansion, and long-term support.",
     "language": "Kotlin",
-    "date": "2026-12-27T22:09:19Z",
+    "date": "2026-12-28T04:20:59Z",
     "fork": false
   },
   {
     "id": "N-Zik-Group/N-Zik-Desktop-Compagnon",
     "description": "A desktop companion for N-Zik with a familiar interface, local Wi-Fi pairing, and embedded VLC playback.",
     "language": "Kotlin",
-    "date": "2026-12-27T20:15:27Z",
+    "date": "2026-12-28T01:47:43Z",
     "fork": false
   },
   {
